@@ -428,6 +428,7 @@ Design-system profiles link the actual manifest, design rules and token CSS file
 | [wpds](https://github.com/nexu-io/open-design/blob/53231d40b778d88eba23f35547bf99485d3ae9fc/skills/wpds/SKILL.md) (`opendesign.wpds`) | — | curated | candidate | source-inspected | — | unknown |
 | [writing-guidelines](https://github.com/nexu-io/open-design/blob/53231d40b778d88eba23f35547bf99485d3ae9fc/skills/writing-guidelines/SKILL.md) (`opendesign.writing-guidelines`) | — | curated | candidate | source-inspected | — | unknown |
 | [youtube-clipper](https://github.com/nexu-io/open-design/blob/53231d40b778d88eba23f35547bf99485d3ae9fc/skills/youtube-clipper/SKILL.md) (`opendesign.youtube-clipper`) | — | curated | candidate | source-inspected | — | unknown |
+| [Giky API Editorial Brand Illustration](https://github.com/shisan12323/giky-api-visual-planner/blob/7e894edac96bd933d539e4aea6cf74e843b023b6/skills/giky-brand-original-illustration/SKILL.md) (`giky-api.editorial-brand-illustration`) | — | curated | candidate | source-inspected | — | unknown |
 
 <a id="prompts"></a>
 ### 提示词

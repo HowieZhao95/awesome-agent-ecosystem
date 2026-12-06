@@ -57445,6 +57445,146 @@ const DATA = {
             "identities": [],
             "evidence": []
           }
+        },
+        {
+          "id": "giky-api.editorial-brand-illustration",
+          "name": "Giky API Editorial Brand Illustration",
+          "url": "https://github.com/shisan12323/giky-api-visual-planner/blob/7e894edac96bd933d539e4aea6cf74e843b023b6/skills/giky-brand-original-illustration/SKILL.md",
+          "source": "curated",
+          "relation": "curated",
+          "platform": "repository, website",
+          "subcat": "",
+          "note": "将文章观点转换成一份品牌插画构图、替代文本及生成前的费用审批清单。",
+          "stars": null,
+          "installs": null,
+          "verified": "2026-12-06",
+          "vmethod": "",
+          "purpose": "给营销或设计团队规划原创文章插画，在用户另行明确批准之前保持只读和未提交状态。",
+          "classification": {
+            "category": "skills",
+            "subtype": null,
+            "domains": [
+              "visual-design",
+              "marketing"
+            ],
+            "formats": [
+              "markdown"
+            ],
+            "conventions": [
+              "skill-md"
+            ],
+            "rationale": "上游是具体品牌插画任务的 Agent Skill；目录只引用该文件。"
+          },
+          "provenance": {
+            "relation": "curated",
+            "content_source": "giky-api.visual-planner",
+            "discovered_via": [],
+            "upstream": {
+              "kind": "git",
+              "url": "https://github.com/shisan12323/giky-api-visual-planner/blob/7e894edac96bd933d539e4aea6cf74e843b023b6/skills/giky-brand-original-illustration/SKILL.md",
+              "path": "skills/giky-brand-original-illustration/SKILL.md",
+              "selector": "giky-brand-original-illustration",
+              "ref": {
+                "kind": "commit",
+                "value": "7e894edac96bd933d539e4aea6cf74e843b023b6"
+              }
+            },
+            "derives_from": [],
+            "changes": null
+          },
+          "license": {
+            "status": "unknown",
+            "expression": null,
+            "scope": null,
+            "evidence": [],
+            "redistribution": "unknown"
+          },
+          "distribution": [
+            {
+              "kind": "repository",
+              "channel_source": "giky-api.visual-planner",
+              "url": "https://github.com/shisan12323/giky-api-visual-planner/tree/7e894edac96bd933d539e4aea6cf74e843b023b6/skills/giky-brand-original-illustration"
+            },
+            {
+              "kind": "website",
+              "channel_source": null,
+              "url": "https://gikyapi.com/"
+            }
+          ],
+          "previews": [],
+          "compatibility": {
+            "hosts": [
+              "Agent Skills-compatible host"
+            ],
+            "runtimes": [],
+            "dependencies": [
+              {
+                "kind": "tool",
+                "name": "Giky API hosted model catalog and selected generation client",
+                "version": null,
+                "source_id": null
+              }
+            ],
+            "constraints": [
+              "需要文章观点、目标读者、已批准配色及可使用的概念。输出提案和候选输入先留在本地，费用必须按实时模型规格核对。",
+              "生成需另行批准和自备鉴权；直接 REST 需用户自备 API key，使用预付费积分。目录不可用时只交未提交的方案，延后确认费用。"
+            ]
+          },
+          "components": [],
+          "lifecycle": {
+            "state": "candidate",
+            "reason": "公开上游可核对，许可证和再分发权未声明，留待目录人工审核。",
+            "replacement_id": null
+          },
+          "review": {
+            "status": "pending",
+            "by": null,
+            "at": null,
+            "evidence": []
+          },
+          "verification": {
+            "level": "source-inspected",
+            "tested_hosts": [],
+            "checked_at": "2026-12-06",
+            "by": "Giky API 提案方",
+            "evidence": [
+              {
+                "locator": "https://github.com/shisan12323/giky-api-visual-planner/blob/7e894edac96bd933d539e4aea6cf74e843b023b6/skills/giky-brand-original-illustration/SKILL.md",
+                "claim": "固定公开文件声明输入、生成前人工审批和费用核对流程。"
+              },
+              {
+                "locator": "https://gikyapi.com/docs/billing/",
+                "claim": "上游计费文档说明预付费积分；以实时模型和账户条件为准。"
+              }
+            ],
+            "limits": [
+              "合成示例：将一篇关于预约交接的文章画成三段相连的纸带，先交构图、无字提示和替代文本；未发送请求，未生成素材或产生费用。",
+              "2026-12-06 上海时间 18:25 公开模型目录回 HTTP 503；本提案不报当前价格。",
+              "未执行 Skill、模型、付费服务或宿主会话；不分发上游正文与素材。"
+            ]
+          },
+          "tested_hosts": [],
+          "usable_for_hosts": [],
+          "authors": {
+            "status": "unknown",
+            "identities": [],
+            "evidence": []
+          },
+          "publisher": {
+            "status": "known",
+            "identities": [
+              {
+                "name": "shisan12323",
+                "url": "https://github.com/shisan12323"
+              }
+            ],
+            "evidence": [
+              {
+                "locator": "https://github.com/shisan12323/giky-api-visual-planner",
+                "claim": "该 GitHub 账号是固定提交所属公开发布仓的 owner；不推断实际作者。"
+              }
+            ]
+          }
         }
       ]
     },

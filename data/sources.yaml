@@ -271,3 +271,21 @@ sources:
     last_checked: '2026-11-27'
     limitations:
     - The referenced OpenDesign course deck retains its own catalog identity.
+- id: giky-api.visual-planner
+  name: Giky API Visual Planner 公开来源
+  url: https://github.com/shisan12323/giky-api-visual-planner
+  roles:
+  - content-upstream
+  - distribution-channel
+  access: public
+  tracking:
+    scope:
+    - skills/giky-brand-original-illustration/SKILL.md
+    exclude: []
+    baseline: commit:7e894edac96bd933d539e4aea6cf74e843b023b6
+    cadence: manual
+    method: 核对指定路径、原始引用与许可；只保留链接与自写元数据。
+    promotion: 来源变化进入人工审核；不会自动发布、安装或晋升。
+    last_checked: '2026-12-06'
+    limitations:
+    - 所核对的公开提交未声明仓级许可证；不可据链接推断再分发许可。
