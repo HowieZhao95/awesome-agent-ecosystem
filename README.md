@@ -428,6 +428,7 @@ Design-system profiles link the actual manifest, design rules and token CSS file
 | [wpds](https://github.com/nexu-io/open-design/blob/53231d40b778d88eba23f35547bf99485d3ae9fc/skills/wpds/SKILL.md) (`opendesign.wpds`) | — | curated | candidate | source-inspected | — | unknown |
 | [writing-guidelines](https://github.com/nexu-io/open-design/blob/53231d40b778d88eba23f35547bf99485d3ae9fc/skills/writing-guidelines/SKILL.md) (`opendesign.writing-guidelines`) | — | curated | candidate | source-inspected | — | unknown |
 | [youtube-clipper](https://github.com/nexu-io/open-design/blob/53231d40b778d88eba23f35547bf99485d3ae9fc/skills/youtube-clipper/SKILL.md) (`opendesign.youtube-clipper`) | — | curated | candidate | source-inspected | — | unknown |
+| [FairValid email-verification task skill](https://github.com/moonlitnayeem/fairvalid-ai/blob/40cac2883dc74f50f7bc8562b380782c4c6a4379/skills/email-verification/SKILL.md) (`fairvalid.email-verification`) | — | curated | candidate | source-inspected | — | verified |
 
 <a id="prompts"></a>
 ### 提示词
