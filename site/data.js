@@ -57445,6 +57445,151 @@ const DATA = {
             "identities": [],
             "evidence": []
           }
+        },
+        {
+          "id": "fairvalid.email-verification",
+          "name": "FairValid email-verification task skill",
+          "url": "https://github.com/moonlitnayeem/fairvalid-ai/blob/40cac2883dc74f50f7bc8562b380782c4c6a4379/skills/email-verification/SKILL.md",
+          "source": "curated",
+          "relation": "curated",
+          "platform": "repository",
+          "subcat": "",
+          "note": "通过已认证的托管 MCP 服务核验邮箱、读取任务结果和可用积分的第一方任务指令。",
+          "stars": null,
+          "installs": null,
+          "verified": "2026-12-07",
+          "vmethod": "",
+          "purpose": "在用户授权后核验邮箱并读取验证任务结果及积分；不是本地邮箱验证实现或自主邮件发送器。",
+          "classification": {
+            "category": "skills",
+            "subtype": null,
+            "domains": [
+              "marketing"
+            ],
+            "formats": [
+              "markdown"
+            ],
+            "conventions": [
+              "skill-md"
+            ],
+            "rationale": "具体 SKILL.md 包含任务步骤、工具调用和结果/积分边界；外部 MCP 服务是运行依赖，不登记为该文件内提供的服务器实现。"
+          },
+          "provenance": {
+            "relation": "curated",
+            "content_source": "fairvalid.task-skills",
+            "discovered_via": [],
+            "upstream": {
+              "kind": "git",
+              "url": "https://github.com/moonlitnayeem/fairvalid-ai/blob/40cac2883dc74f50f7bc8562b380782c4c6a4379/skills/email-verification/SKILL.md",
+              "path": "skills/email-verification/SKILL.md",
+              "selector": null,
+              "ref": {
+                "kind": "commit",
+                "value": "40cac2883dc74f50f7bc8562b380782c4c6a4379"
+              }
+            },
+            "derives_from": [],
+            "changes": null
+          },
+          "license": {
+            "status": "verified",
+            "expression": "MIT",
+            "scope": "Public integration instructions in skills/email-verification/SKILL.md only; excludes proprietary hosted backend, service access and brand assets.",
+            "evidence": [
+              {
+                "locator": "https://github.com/moonlitnayeem/fairvalid-ai/blob/40cac2883dc74f50f7bc8562b380782c4c6a4379/LICENSE",
+                "claim": "The pinned public repository LICENSE states MIT for its distributed integration source; it does not license the hosted service implementation."
+              }
+            ],
+            "redistribution": "allowed"
+          },
+          "distribution": [
+            {
+              "kind": "repository",
+              "channel_source": "fairvalid.task-skills",
+              "url": "https://github.com/moonlitnayeem/fairvalid-ai/blob/40cac2883dc74f50f7bc8562b380782c4c6a4379/skills/email-verification/SKILL.md"
+            }
+          ],
+          "previews": [],
+          "compatibility": {
+            "hosts": [
+              "MCP-capable assistant with task-skill instructions"
+            ],
+            "runtimes": [
+              {
+                "name": "MCP client using Streamable HTTP",
+                "version": null,
+                "status": "declared"
+              }
+            ],
+            "dependencies": [
+              {
+                "kind": "service",
+                "name": "FairValid hosted MCP at https://mcp.fairvalid.com/mcp; account and OAuth or scoped API key",
+                "version": null,
+                "source_id": null
+              }
+            ],
+            "constraints": [
+              "300 shared free monthly credits for eligible workspaces, then paid; valid/invalid verification one credit; unknown/catch-all zero net credits.",
+              "Service/network/authentication are required; the skill file does not implement a local verifier.",
+              "No fresh exact skill-runtime invocation or specific-client compatibility claim in this proposal."
+            ]
+          },
+          "components": [],
+          "lifecycle": {
+            "state": "candidate",
+            "reason": "Maker-authorized source nomination only; curator review and actual usage testing pending.",
+            "replacement_id": null
+          },
+          "review": {
+            "status": "pending",
+            "by": null,
+            "at": null,
+            "evidence": []
+          },
+          "verification": {
+            "level": "source-inspected",
+            "tested_hosts": [],
+            "checked_at": "2026-12-07",
+            "by": "FairValid maker submission with AI assistance",
+            "evidence": [
+              {
+                "locator": "https://github.com/moonlitnayeem/fairvalid-ai/blob/40cac2883dc74f50f7bc8562b380782c4c6a4379/skills/email-verification/SKILL.md",
+                "claim": "Exact first-party SKILL.md read at the pinned source commit; it defines address verification, job results and credit handling through MCP."
+              },
+              {
+                "locator": "https://fairvalid.com/help/mcp",
+                "claim": "Public setup documents the hosted authenticated MCP endpoint."
+              }
+            ],
+            "limits": [
+              "No new client-runtime skill test, curator approval, popularity claim or guaranteed service outcome.",
+              "Individual authors remain unknown; publisher and MIT source scope are separately recorded."
+            ]
+          },
+          "tested_hosts": [],
+          "usable_for_hosts": [],
+          "authors": {
+            "status": "unknown",
+            "identities": [],
+            "evidence": []
+          },
+          "publisher": {
+            "status": "known",
+            "identities": [
+              {
+                "name": "FairValid",
+                "url": "https://fairvalid.com"
+              }
+            ],
+            "evidence": [
+              {
+                "locator": "https://github.com/moonlitnayeem/fairvalid-ai",
+                "claim": "First-party FairValid integration repository links to the product and publishes these task instructions; individual file authors are not independently attributed."
+              }
+            ]
+          }
         }
       ]
     },

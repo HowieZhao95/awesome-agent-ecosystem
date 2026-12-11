@@ -271,3 +271,23 @@ sources:
     last_checked: '2026-11-27'
     limitations:
     - The referenced OpenDesign course deck retains its own catalog identity.
+
+- id: fairvalid.task-skills
+  name: FairValid first-party task skills
+  url: https://github.com/moonlitnayeem/fairvalid-ai
+  roles:
+  - content-upstream
+  - distribution-channel
+  access: public
+  tracking:
+    scope: skills/email-verification/SKILL.md only; sibling FairMatch skill is not a second catalog record in this proposal
+    exclude: []
+    baseline: commit:40cac2883dc74f50f7bc8562b380782c4c6a4379
+    cadence: manual
+    method: Re-read the pinned task instructions, license and external MCP setup; compare source changes before any new review. Do not execute
+      tool calls or auto-install source during discovery.
+    promotion: Retain candidate/review pending until curator approval and actual client testing; source inspection alone is not usability proof.
+    last_checked: '2026-12-07'
+    limitations:
+    - MIT covers public integration instructions, not the proprietary hosted verification service.
+    - No fresh exact task-skill runtime invocation performed for this proposal; account, auth, credits and network service are external dependencies.
