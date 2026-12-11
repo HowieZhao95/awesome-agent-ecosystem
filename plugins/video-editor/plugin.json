@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "thusdesign-video-editor",
+  "version": "1.0.0",
+  "description": "在项目插件页里使用宿主的视频剪辑器打开原工程。",
+  "extensions": {
+    "ai.thusdesign": {
+      "schemaVersion": 1,
+      "provides": ["video.editor.v1"]
+    }
+  }
+}
