@@ -1,0 +1,5 @@
+{
+  "operation": "publish",
+  "root": "plugins/learning-results",
+  "licenseFile": "LICENSE"
+}

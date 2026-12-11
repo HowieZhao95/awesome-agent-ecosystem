@@ -1,0 +1,5 @@
+{
+  "operation": "publish",
+  "root": "plugins/project-automations",
+  "licenseFile": "LICENSE"
+}

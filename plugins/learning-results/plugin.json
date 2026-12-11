@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "thusdesign-learning-results",
+  "version": "1.0.0",
+  "description": "浏览学习成果，放到画布或打开源文件。",
+  "extensions": {
+    "ai.thusdesign": {
+      "schemaVersion": 1,
+      "contributes": {
+        "studioPages": [
+          {
+            "id": "results",
+            "title": "学习成果",
+            "view": "list",
+            "dataSource": "project.learningArtifacts",
+            "actions": [
+              "canvas.insertArtifact",
+              "project.openArtifactSource",
+              "video.openProject"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}
