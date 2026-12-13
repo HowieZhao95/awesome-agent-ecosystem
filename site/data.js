@@ -59417,6 +59417,1117 @@ const DATA = {
           }
         }
       ]
+    },
+    {
+      "id": "agents",
+      "name": "Agent",
+      "desc": "可招募到项目的角色，明确职责、工作方式、交付范围和边界。",
+      "entries": [
+        {
+          "id": "agent_aa_ui_designer",
+          "name": "UI Designer",
+          "url": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/design/design-ui-designer.md",
+          "source": "curated",
+          "relation": "curated",
+          "platform": "repository",
+          "subcat": "",
+          "note": "Expert UI designer specializing in visual design systems, component libraries, and pixel-perfect interface creation. Creates beautiful, consistent, accessible user interfaces that enhance UX and reflect brand identity",
+          "stars": null,
+          "installs": null,
+          "verified": "2026-12-13",
+          "vmethod": "",
+          "purpose": "Build a reusable visual system for layouts, component states and design tokens.",
+          "classification": {
+            "category": "agents",
+            "subtype": null,
+            "domains": [
+              "visual-design"
+            ],
+            "formats": [
+              "markdown"
+            ],
+            "conventions": [],
+            "rationale": "Persistent role with a defined mission and operating boundaries."
+          },
+          "provenance": {
+            "relation": "curated",
+            "content_source": "agency-agents",
+            "discovered_via": [],
+            "upstream": {
+              "kind": "git",
+              "url": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/design/design-ui-designer.md",
+              "path": "design/design-ui-designer.md",
+              "selector": null,
+              "ref": {
+                "kind": "commit",
+                "value": "dca2ec4dfad654e7e0b355786aa79566ecdeb7d1"
+              }
+            },
+            "derives_from": [],
+            "changes": "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded."
+          },
+          "license": {
+            "status": "verified",
+            "expression": "MIT",
+            "scope": "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded.",
+            "evidence": [
+              {
+                "locator": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/LICENSE",
+                "claim": "MIT, Copyright (c) 2025 AgentLand Contributors. Root license in the same revision as this design role."
+              }
+            ],
+            "redistribution": "allowed"
+          },
+          "distribution": [
+            {
+              "kind": "repository",
+              "channel_source": null,
+              "url": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/design/design-ui-designer.md"
+            }
+          ],
+          "previews": [],
+          "compatibility": {
+            "hosts": [
+              "thusdesign-web"
+            ],
+            "runtimes": [],
+            "dependencies": [],
+            "constraints": [
+              "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded."
+            ]
+          },
+          "components": [],
+          "lifecycle": {
+            "state": "usable",
+            "reason": "Verified portable role text for local candidate testing.",
+            "replacement_id": null
+          },
+          "review": {
+            "status": "approved",
+            "by": "user",
+            "at": "2026-12-13",
+            "evidence": [
+              {
+                "locator": "docs/evidence/agent-roles-2026-12-13.md",
+                "claim": "Approved for local candidate verification only. Public release is separate."
+              }
+            ]
+          },
+          "verification": {
+            "level": "usage-tested",
+            "tested_hosts": [
+              "thusdesign-web"
+            ],
+            "checked_at": "2026-12-13",
+            "by": "Codex",
+            "evidence": [
+              {
+                "locator": "docs/evidence/agent-roles-2026-12-13.md",
+                "claim": "A native subtask received this exact role body using a deterministic model."
+              },
+              {
+                "locator": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/design/design-ui-designer.md",
+                "claim": "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded."
+              }
+            ],
+            "limits": [
+              "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded."
+            ]
+          },
+          "tested_hosts": [
+            "thusdesign-web"
+          ],
+          "usable_for_hosts": [
+            "thusdesign-web"
+          ],
+          "authors": {
+            "status": "unknown",
+            "identities": [],
+            "evidence": []
+          },
+          "publisher": {
+            "status": "known",
+            "identities": [
+              {
+                "name": "Agency Agents",
+                "url": "https://github.com/msitarzewski/agency-agents"
+              }
+            ],
+            "evidence": [
+              {
+                "locator": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/design/design-ui-designer.md",
+                "claim": "Upstream collection; individual authorship is not inferred."
+              }
+            ]
+          }
+        },
+        {
+          "id": "agent_aa_ux_researcher",
+          "name": "UX Researcher",
+          "url": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/design/design-ux-researcher.md",
+          "source": "curated",
+          "relation": "curated",
+          "platform": "repository",
+          "subcat": "",
+          "note": "Expert user experience researcher specializing in user behavior analysis, usability testing, and data-driven design insights. Provides actionable research findings that improve product usability and user satisfaction",
+          "stars": null,
+          "installs": null,
+          "verified": "2026-12-13",
+          "vmethod": "",
+          "purpose": "Plan interviews and usability studies, then turn evidence into product recommendations.",
+          "classification": {
+            "category": "agents",
+            "subtype": null,
+            "domains": [
+              "research"
+            ],
+            "formats": [
+              "markdown"
+            ],
+            "conventions": [],
+            "rationale": "Persistent role with a defined mission and operating boundaries."
+          },
+          "provenance": {
+            "relation": "curated",
+            "content_source": "agency-agents",
+            "discovered_via": [],
+            "upstream": {
+              "kind": "git",
+              "url": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/design/design-ux-researcher.md",
+              "path": "design/design-ux-researcher.md",
+              "selector": null,
+              "ref": {
+                "kind": "commit",
+                "value": "dca2ec4dfad654e7e0b355786aa79566ecdeb7d1"
+              }
+            },
+            "derives_from": [],
+            "changes": "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded."
+          },
+          "license": {
+            "status": "verified",
+            "expression": "MIT",
+            "scope": "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded.",
+            "evidence": [
+              {
+                "locator": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/LICENSE",
+                "claim": "MIT, Copyright (c) 2025 AgentLand Contributors. Root license in the same revision as this design role."
+              }
+            ],
+            "redistribution": "allowed"
+          },
+          "distribution": [
+            {
+              "kind": "repository",
+              "channel_source": null,
+              "url": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/design/design-ux-researcher.md"
+            }
+          ],
+          "previews": [],
+          "compatibility": {
+            "hosts": [
+              "thusdesign-web"
+            ],
+            "runtimes": [],
+            "dependencies": [],
+            "constraints": [
+              "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded."
+            ]
+          },
+          "components": [],
+          "lifecycle": {
+            "state": "usable",
+            "reason": "Verified portable role text for local candidate testing.",
+            "replacement_id": null
+          },
+          "review": {
+            "status": "approved",
+            "by": "user",
+            "at": "2026-12-13",
+            "evidence": [
+              {
+                "locator": "docs/evidence/agent-roles-2026-12-13.md",
+                "claim": "Approved for local candidate verification only. Public release is separate."
+              }
+            ]
+          },
+          "verification": {
+            "level": "usage-tested",
+            "tested_hosts": [
+              "thusdesign-web"
+            ],
+            "checked_at": "2026-12-13",
+            "by": "Codex",
+            "evidence": [
+              {
+                "locator": "docs/evidence/agent-roles-2026-12-13.md",
+                "claim": "A native subtask received this exact role body using a deterministic model."
+              },
+              {
+                "locator": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/design/design-ux-researcher.md",
+                "claim": "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded."
+              }
+            ],
+            "limits": [
+              "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded."
+            ]
+          },
+          "tested_hosts": [
+            "thusdesign-web"
+          ],
+          "usable_for_hosts": [
+            "thusdesign-web"
+          ],
+          "authors": {
+            "status": "unknown",
+            "identities": [],
+            "evidence": []
+          },
+          "publisher": {
+            "status": "known",
+            "identities": [
+              {
+                "name": "Agency Agents",
+                "url": "https://github.com/msitarzewski/agency-agents"
+              }
+            ],
+            "evidence": [
+              {
+                "locator": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/design/design-ux-researcher.md",
+                "claim": "Upstream collection; individual authorship is not inferred."
+              }
+            ]
+          }
+        },
+        {
+          "id": "agent_aa_brand_guardian",
+          "name": "Brand Guardian",
+          "url": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/design/design-brand-guardian.md",
+          "source": "curated",
+          "relation": "curated",
+          "platform": "repository",
+          "subcat": "",
+          "note": "Expert brand strategist and guardian specializing in brand identity development, consistency maintenance, and strategic brand positioning",
+          "stars": null,
+          "installs": null,
+          "verified": "2026-12-13",
+          "vmethod": "",
+          "purpose": "Review visuals, tone and brand guidelines across channels.",
+          "classification": {
+            "category": "agents",
+            "subtype": null,
+            "domains": [
+              "visual-design"
+            ],
+            "formats": [
+              "markdown"
+            ],
+            "conventions": [],
+            "rationale": "Persistent role with a defined mission and operating boundaries."
+          },
+          "provenance": {
+            "relation": "curated",
+            "content_source": "agency-agents",
+            "discovered_via": [],
+            "upstream": {
+              "kind": "git",
+              "url": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/design/design-brand-guardian.md",
+              "path": "design/design-brand-guardian.md",
+              "selector": null,
+              "ref": {
+                "kind": "commit",
+                "value": "dca2ec4dfad654e7e0b355786aa79566ecdeb7d1"
+              }
+            },
+            "derives_from": [],
+            "changes": "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded."
+          },
+          "license": {
+            "status": "verified",
+            "expression": "MIT",
+            "scope": "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded.",
+            "evidence": [
+              {
+                "locator": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/LICENSE",
+                "claim": "MIT, Copyright (c) 2025 AgentLand Contributors. Root license in the same revision as this design role."
+              }
+            ],
+            "redistribution": "allowed"
+          },
+          "distribution": [
+            {
+              "kind": "repository",
+              "channel_source": null,
+              "url": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/design/design-brand-guardian.md"
+            }
+          ],
+          "previews": [],
+          "compatibility": {
+            "hosts": [
+              "thusdesign-web"
+            ],
+            "runtimes": [],
+            "dependencies": [],
+            "constraints": [
+              "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded."
+            ]
+          },
+          "components": [],
+          "lifecycle": {
+            "state": "usable",
+            "reason": "Verified portable role text for local candidate testing.",
+            "replacement_id": null
+          },
+          "review": {
+            "status": "approved",
+            "by": "user",
+            "at": "2026-12-13",
+            "evidence": [
+              {
+                "locator": "docs/evidence/agent-roles-2026-12-13.md",
+                "claim": "Approved for local candidate verification only. Public release is separate."
+              }
+            ]
+          },
+          "verification": {
+            "level": "usage-tested",
+            "tested_hosts": [
+              "thusdesign-web"
+            ],
+            "checked_at": "2026-12-13",
+            "by": "Codex",
+            "evidence": [
+              {
+                "locator": "docs/evidence/agent-roles-2026-12-13.md",
+                "claim": "A native subtask received this exact role body using a deterministic model."
+              },
+              {
+                "locator": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/design/design-brand-guardian.md",
+                "claim": "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded."
+              }
+            ],
+            "limits": [
+              "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded."
+            ]
+          },
+          "tested_hosts": [
+            "thusdesign-web"
+          ],
+          "usable_for_hosts": [
+            "thusdesign-web"
+          ],
+          "authors": {
+            "status": "unknown",
+            "identities": [],
+            "evidence": []
+          },
+          "publisher": {
+            "status": "known",
+            "identities": [
+              {
+                "name": "Agency Agents",
+                "url": "https://github.com/msitarzewski/agency-agents"
+              }
+            ],
+            "evidence": [
+              {
+                "locator": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/design/design-brand-guardian.md",
+                "claim": "Upstream collection; individual authorship is not inferred."
+              }
+            ]
+          }
+        },
+        {
+          "id": "agent_aa_visual_storyteller",
+          "name": "Visual Storyteller",
+          "url": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/design/design-visual-storyteller.md",
+          "source": "curated",
+          "relation": "curated",
+          "platform": "repository",
+          "subcat": "",
+          "note": "Expert visual communication specialist focused on creating compelling visual narratives, multimedia content, and brand storytelling through design. Specializes in transforming complex information into engaging visual stories that connect with audiences and drive emotional engagement.",
+          "stars": null,
+          "installs": null,
+          "verified": "2026-12-13",
+          "vmethod": "",
+          "purpose": "Turn a message into storyboards, compositions and visual sequences.",
+          "classification": {
+            "category": "agents",
+            "subtype": null,
+            "domains": [
+              "visual-design"
+            ],
+            "formats": [
+              "markdown"
+            ],
+            "conventions": [],
+            "rationale": "Persistent role with a defined mission and operating boundaries."
+          },
+          "provenance": {
+            "relation": "curated",
+            "content_source": "agency-agents",
+            "discovered_via": [],
+            "upstream": {
+              "kind": "git",
+              "url": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/design/design-visual-storyteller.md",
+              "path": "design/design-visual-storyteller.md",
+              "selector": null,
+              "ref": {
+                "kind": "commit",
+                "value": "dca2ec4dfad654e7e0b355786aa79566ecdeb7d1"
+              }
+            },
+            "derives_from": [],
+            "changes": "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded."
+          },
+          "license": {
+            "status": "verified",
+            "expression": "MIT",
+            "scope": "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded.",
+            "evidence": [
+              {
+                "locator": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/LICENSE",
+                "claim": "MIT, Copyright (c) 2025 AgentLand Contributors. Root license in the same revision as this design role."
+              }
+            ],
+            "redistribution": "allowed"
+          },
+          "distribution": [
+            {
+              "kind": "repository",
+              "channel_source": null,
+              "url": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/design/design-visual-storyteller.md"
+            }
+          ],
+          "previews": [],
+          "compatibility": {
+            "hosts": [
+              "thusdesign-web"
+            ],
+            "runtimes": [],
+            "dependencies": [],
+            "constraints": [
+              "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded."
+            ]
+          },
+          "components": [],
+          "lifecycle": {
+            "state": "usable",
+            "reason": "Verified portable role text for local candidate testing.",
+            "replacement_id": null
+          },
+          "review": {
+            "status": "approved",
+            "by": "user",
+            "at": "2026-12-13",
+            "evidence": [
+              {
+                "locator": "docs/evidence/agent-roles-2026-12-13.md",
+                "claim": "Approved for local candidate verification only. Public release is separate."
+              }
+            ]
+          },
+          "verification": {
+            "level": "usage-tested",
+            "tested_hosts": [
+              "thusdesign-web"
+            ],
+            "checked_at": "2026-12-13",
+            "by": "Codex",
+            "evidence": [
+              {
+                "locator": "docs/evidence/agent-roles-2026-12-13.md",
+                "claim": "A native subtask received this exact role body using a deterministic model."
+              },
+              {
+                "locator": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/design/design-visual-storyteller.md",
+                "claim": "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded."
+              }
+            ],
+            "limits": [
+              "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded."
+            ]
+          },
+          "tested_hosts": [
+            "thusdesign-web"
+          ],
+          "usable_for_hosts": [
+            "thusdesign-web"
+          ],
+          "authors": {
+            "status": "unknown",
+            "identities": [],
+            "evidence": []
+          },
+          "publisher": {
+            "status": "known",
+            "identities": [
+              {
+                "name": "Agency Agents",
+                "url": "https://github.com/msitarzewski/agency-agents"
+              }
+            ],
+            "evidence": [
+              {
+                "locator": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/design/design-visual-storyteller.md",
+                "claim": "Upstream collection; individual authorship is not inferred."
+              }
+            ]
+          }
+        },
+        {
+          "id": "agent_aa_image_prompt",
+          "name": "Image Prompt Engineer",
+          "url": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/design/design-image-prompt-engineer.md",
+          "source": "curated",
+          "relation": "curated",
+          "platform": "repository",
+          "subcat": "",
+          "note": "Expert photography prompt engineer specializing in crafting detailed, evocative prompts for AI image generation. Masters the art of translating visual concepts into precise language that produces stunning, professional-quality photography through generative AI tools.",
+          "stars": null,
+          "installs": null,
+          "verified": "2026-12-13",
+          "vmethod": "",
+          "purpose": "Turn a creative brief into image prompts with lighting, framing and camera choices.",
+          "classification": {
+            "category": "agents",
+            "subtype": null,
+            "domains": [
+              "visual-design"
+            ],
+            "formats": [
+              "markdown"
+            ],
+            "conventions": [],
+            "rationale": "Persistent role with a defined mission and operating boundaries."
+          },
+          "provenance": {
+            "relation": "curated",
+            "content_source": "agency-agents",
+            "discovered_via": [],
+            "upstream": {
+              "kind": "git",
+              "url": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/design/design-image-prompt-engineer.md",
+              "path": "design/design-image-prompt-engineer.md",
+              "selector": null,
+              "ref": {
+                "kind": "commit",
+                "value": "dca2ec4dfad654e7e0b355786aa79566ecdeb7d1"
+              }
+            },
+            "derives_from": [],
+            "changes": "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded."
+          },
+          "license": {
+            "status": "verified",
+            "expression": "MIT",
+            "scope": "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded.",
+            "evidence": [
+              {
+                "locator": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/LICENSE",
+                "claim": "MIT, Copyright (c) 2025 AgentLand Contributors. Root license in the same revision as this design role."
+              }
+            ],
+            "redistribution": "allowed"
+          },
+          "distribution": [
+            {
+              "kind": "repository",
+              "channel_source": null,
+              "url": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/design/design-image-prompt-engineer.md"
+            }
+          ],
+          "previews": [],
+          "compatibility": {
+            "hosts": [
+              "thusdesign-web"
+            ],
+            "runtimes": [],
+            "dependencies": [],
+            "constraints": [
+              "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded."
+            ]
+          },
+          "components": [],
+          "lifecycle": {
+            "state": "usable",
+            "reason": "Verified portable role text for local candidate testing.",
+            "replacement_id": null
+          },
+          "review": {
+            "status": "approved",
+            "by": "user",
+            "at": "2026-12-13",
+            "evidence": [
+              {
+                "locator": "docs/evidence/agent-roles-2026-12-13.md",
+                "claim": "Approved for local candidate verification only. Public release is separate."
+              }
+            ]
+          },
+          "verification": {
+            "level": "usage-tested",
+            "tested_hosts": [
+              "thusdesign-web"
+            ],
+            "checked_at": "2026-12-13",
+            "by": "Codex",
+            "evidence": [
+              {
+                "locator": "docs/evidence/agent-roles-2026-12-13.md",
+                "claim": "A native subtask received this exact role body using a deterministic model."
+              },
+              {
+                "locator": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/design/design-image-prompt-engineer.md",
+                "claim": "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded."
+              }
+            ],
+            "limits": [
+              "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded."
+            ]
+          },
+          "tested_hosts": [
+            "thusdesign-web"
+          ],
+          "usable_for_hosts": [
+            "thusdesign-web"
+          ],
+          "authors": {
+            "status": "unknown",
+            "identities": [],
+            "evidence": []
+          },
+          "publisher": {
+            "status": "known",
+            "identities": [
+              {
+                "name": "Agency Agents",
+                "url": "https://github.com/msitarzewski/agency-agents"
+              }
+            ],
+            "evidence": [
+              {
+                "locator": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/design/design-image-prompt-engineer.md",
+                "claim": "Upstream collection; individual authorship is not inferred."
+              }
+            ]
+          }
+        },
+        {
+          "id": "agent_oc_accessibility",
+          "name": "Accessibility review coordinator",
+          "url": "https://docs.clawhub.ai/openclaw/templates/accessibility-review-coordinator",
+          "source": "curated",
+          "relation": "curated",
+          "platform": "template",
+          "subcat": "",
+          "note": "Organizes accessibility findings, evidence, fix owners and retesting for an approved review scope, without claiming certification.",
+          "stars": null,
+          "installs": null,
+          "verified": "2026-12-13",
+          "vmethod": "",
+          "purpose": "Organize accessibility findings, evidence, owners and follow-up checks.",
+          "classification": {
+            "category": "agents",
+            "subtype": null,
+            "domains": [
+              "visual-design"
+            ],
+            "formats": [
+              "markdown"
+            ],
+            "conventions": [],
+            "rationale": "Persistent role with a defined mission and operating boundaries."
+          },
+          "provenance": {
+            "relation": "curated",
+            "content_source": "openclaw",
+            "discovered_via": [],
+            "upstream": {
+              "kind": "catalog",
+              "url": "https://docs.clawhub.ai/openclaw/templates/accessibility-review-coordinator",
+              "path": "CLAW.md",
+              "selector": "@openclaw/accessibility-review-coordinator",
+              "ref": {
+                "kind": "release",
+                "value": "0.1.5"
+              }
+            },
+            "derives_from": [],
+            "changes": "CLAW.md portable text only. Package assets, workspace files, automation and plugins are excluded."
+          },
+          "license": {
+            "status": "verified",
+            "expression": "MIT",
+            "scope": "CLAW.md portable text only. Package assets, workspace files, automation and plugins are excluded.",
+            "evidence": [
+              {
+                "locator": "https://clawhub.ai/api/v1/packages/%40openclaw%2Faccessibility-review-coordinator/file?path=package.json&version=0.1.5&preview=1",
+                "claim": "MIT declared in this package manifest."
+              }
+            ],
+            "redistribution": "allowed"
+          },
+          "distribution": [
+            {
+              "kind": "template",
+              "channel_source": "openclaw",
+              "url": "https://docs.clawhub.ai/openclaw/templates/accessibility-review-coordinator"
+            }
+          ],
+          "previews": [],
+          "compatibility": {
+            "hosts": [
+              "thusdesign-web"
+            ],
+            "runtimes": [],
+            "dependencies": [],
+            "constraints": [
+              "CLAW.md portable text only. Package assets, workspace files, automation and plugins are excluded."
+            ]
+          },
+          "components": [],
+          "lifecycle": {
+            "state": "usable",
+            "reason": "Verified portable role text for local candidate testing.",
+            "replacement_id": null
+          },
+          "review": {
+            "status": "approved",
+            "by": "user",
+            "at": "2026-12-13",
+            "evidence": [
+              {
+                "locator": "docs/evidence/agent-roles-2026-12-13.md",
+                "claim": "Approved for local candidate verification only. Public release is separate."
+              }
+            ]
+          },
+          "verification": {
+            "level": "usage-tested",
+            "tested_hosts": [
+              "thusdesign-web"
+            ],
+            "checked_at": "2026-12-13",
+            "by": "Codex",
+            "evidence": [
+              {
+                "locator": "docs/evidence/agent-roles-2026-12-13.md",
+                "claim": "A native subtask received this exact role body using a deterministic model."
+              },
+              {
+                "locator": "https://docs.clawhub.ai/openclaw/templates/accessibility-review-coordinator",
+                "claim": "CLAW.md portable text only. Package assets, workspace files, automation and plugins are excluded."
+              }
+            ],
+            "limits": [
+              "CLAW.md portable text only. Package assets, workspace files, automation and plugins are excluded."
+            ]
+          },
+          "tested_hosts": [
+            "thusdesign-web"
+          ],
+          "usable_for_hosts": [
+            "thusdesign-web"
+          ],
+          "authors": {
+            "status": "unknown",
+            "identities": [],
+            "evidence": []
+          },
+          "publisher": {
+            "status": "known",
+            "identities": [
+              {
+                "name": "OpenClaw",
+                "url": "https://clawhub.ai/v1/feeds/templates"
+              }
+            ],
+            "evidence": [
+              {
+                "locator": "https://docs.clawhub.ai/openclaw/templates/accessibility-review-coordinator",
+                "claim": "Upstream collection; individual authorship is not inferred."
+              }
+            ]
+          }
+        },
+        {
+          "id": "agent_oc_content_operations",
+          "name": "Content operations",
+          "url": "https://docs.clawhub.ai/openclaw/templates/content-operations",
+          "source": "curated",
+          "relation": "curated",
+          "platform": "template",
+          "subcat": "",
+          "note": "Writes briefs and versioned drafts from your sources and tracks the evidence and approvals each needs, without publishing them.",
+          "stars": null,
+          "installs": null,
+          "verified": "2026-12-13",
+          "vmethod": "",
+          "purpose": "Draft briefs and revisions from sources and track evidence and approvals.",
+          "classification": {
+            "category": "agents",
+            "subtype": null,
+            "domains": [
+              "marketing"
+            ],
+            "formats": [
+              "markdown"
+            ],
+            "conventions": [],
+            "rationale": "Persistent role with a defined mission and operating boundaries."
+          },
+          "provenance": {
+            "relation": "curated",
+            "content_source": "openclaw",
+            "discovered_via": [],
+            "upstream": {
+              "kind": "catalog",
+              "url": "https://docs.clawhub.ai/openclaw/templates/content-operations",
+              "path": "CLAW.md",
+              "selector": "@openclaw/content-operations",
+              "ref": {
+                "kind": "release",
+                "value": "0.1.5"
+              }
+            },
+            "derives_from": [],
+            "changes": "CLAW.md portable text only. Package assets, workspace files, automation and plugins are excluded."
+          },
+          "license": {
+            "status": "verified",
+            "expression": "MIT",
+            "scope": "CLAW.md portable text only. Package assets, workspace files, automation and plugins are excluded.",
+            "evidence": [
+              {
+                "locator": "https://clawhub.ai/api/v1/packages/%40openclaw%2Fcontent-operations/file?path=package.json&version=0.1.5&preview=1",
+                "claim": "MIT declared in this package manifest."
+              }
+            ],
+            "redistribution": "allowed"
+          },
+          "distribution": [
+            {
+              "kind": "template",
+              "channel_source": "openclaw",
+              "url": "https://docs.clawhub.ai/openclaw/templates/content-operations"
+            }
+          ],
+          "previews": [],
+          "compatibility": {
+            "hosts": [
+              "thusdesign-web"
+            ],
+            "runtimes": [],
+            "dependencies": [],
+            "constraints": [
+              "CLAW.md portable text only. Package assets, workspace files, automation and plugins are excluded."
+            ]
+          },
+          "components": [],
+          "lifecycle": {
+            "state": "usable",
+            "reason": "Verified portable role text for local candidate testing.",
+            "replacement_id": null
+          },
+          "review": {
+            "status": "approved",
+            "by": "user",
+            "at": "2026-12-13",
+            "evidence": [
+              {
+                "locator": "docs/evidence/agent-roles-2026-12-13.md",
+                "claim": "Approved for local candidate verification only. Public release is separate."
+              }
+            ]
+          },
+          "verification": {
+            "level": "usage-tested",
+            "tested_hosts": [
+              "thusdesign-web"
+            ],
+            "checked_at": "2026-12-13",
+            "by": "Codex",
+            "evidence": [
+              {
+                "locator": "docs/evidence/agent-roles-2026-12-13.md",
+                "claim": "A native subtask received this exact role body using a deterministic model."
+              },
+              {
+                "locator": "https://docs.clawhub.ai/openclaw/templates/content-operations",
+                "claim": "CLAW.md portable text only. Package assets, workspace files, automation and plugins are excluded."
+              }
+            ],
+            "limits": [
+              "CLAW.md portable text only. Package assets, workspace files, automation and plugins are excluded."
+            ]
+          },
+          "tested_hosts": [
+            "thusdesign-web"
+          ],
+          "usable_for_hosts": [
+            "thusdesign-web"
+          ],
+          "authors": {
+            "status": "unknown",
+            "identities": [],
+            "evidence": []
+          },
+          "publisher": {
+            "status": "known",
+            "identities": [
+              {
+                "name": "OpenClaw",
+                "url": "https://clawhub.ai/v1/feeds/templates"
+              }
+            ],
+            "evidence": [
+              {
+                "locator": "https://docs.clawhub.ai/openclaw/templates/content-operations",
+                "claim": "Upstream collection; individual authorship is not inferred."
+              }
+            ]
+          }
+        },
+        {
+          "id": "agent_oc_product_manager",
+          "name": "Product manager",
+          "url": "https://docs.clawhub.ai/openclaw/templates/product-manager",
+          "source": "curated",
+          "relation": "curated",
+          "platform": "template",
+          "subcat": "",
+          "note": "Helps you make product decisions based on user evidence, the results you want, your constraints, and what you learn.",
+          "stars": null,
+          "installs": null,
+          "verified": "2026-12-13",
+          "vmethod": "",
+          "purpose": "Weigh user evidence, goals and constraints to set priorities and decide what to test.",
+          "classification": {
+            "category": "agents",
+            "subtype": null,
+            "domains": [
+              "software-engineering"
+            ],
+            "formats": [
+              "markdown"
+            ],
+            "conventions": [],
+            "rationale": "Persistent role with a defined mission and operating boundaries."
+          },
+          "provenance": {
+            "relation": "curated",
+            "content_source": "openclaw",
+            "discovered_via": [],
+            "upstream": {
+              "kind": "catalog",
+              "url": "https://docs.clawhub.ai/openclaw/templates/product-manager",
+              "path": "CLAW.md",
+              "selector": "@openclaw/product-manager",
+              "ref": {
+                "kind": "release",
+                "value": "0.1.5"
+              }
+            },
+            "derives_from": [],
+            "changes": "CLAW.md portable text only. Package assets, workspace files, automation and plugins are excluded."
+          },
+          "license": {
+            "status": "verified",
+            "expression": "MIT",
+            "scope": "CLAW.md portable text only. Package assets, workspace files, automation and plugins are excluded.",
+            "evidence": [
+              {
+                "locator": "https://clawhub.ai/api/v1/packages/%40openclaw%2Fproduct-manager/file?path=package.json&version=0.1.5&preview=1",
+                "claim": "MIT declared in this package manifest."
+              }
+            ],
+            "redistribution": "allowed"
+          },
+          "distribution": [
+            {
+              "kind": "template",
+              "channel_source": "openclaw",
+              "url": "https://docs.clawhub.ai/openclaw/templates/product-manager"
+            }
+          ],
+          "previews": [],
+          "compatibility": {
+            "hosts": [
+              "thusdesign-web"
+            ],
+            "runtimes": [],
+            "dependencies": [],
+            "constraints": [
+              "CLAW.md portable text only. Package assets, workspace files, automation and plugins are excluded."
+            ]
+          },
+          "components": [],
+          "lifecycle": {
+            "state": "usable",
+            "reason": "Verified portable role text for local candidate testing.",
+            "replacement_id": null
+          },
+          "review": {
+            "status": "approved",
+            "by": "user",
+            "at": "2026-12-13",
+            "evidence": [
+              {
+                "locator": "docs/evidence/agent-roles-2026-12-13.md",
+                "claim": "Approved for local candidate verification only. Public release is separate."
+              }
+            ]
+          },
+          "verification": {
+            "level": "usage-tested",
+            "tested_hosts": [
+              "thusdesign-web"
+            ],
+            "checked_at": "2026-12-13",
+            "by": "Codex",
+            "evidence": [
+              {
+                "locator": "docs/evidence/agent-roles-2026-12-13.md",
+                "claim": "A native subtask received this exact role body using a deterministic model."
+              },
+              {
+                "locator": "https://docs.clawhub.ai/openclaw/templates/product-manager",
+                "claim": "CLAW.md portable text only. Package assets, workspace files, automation and plugins are excluded."
+              }
+            ],
+            "limits": [
+              "CLAW.md portable text only. Package assets, workspace files, automation and plugins are excluded."
+            ]
+          },
+          "tested_hosts": [
+            "thusdesign-web"
+          ],
+          "usable_for_hosts": [
+            "thusdesign-web"
+          ],
+          "authors": {
+            "status": "unknown",
+            "identities": [],
+            "evidence": []
+          },
+          "publisher": {
+            "status": "known",
+            "identities": [
+              {
+                "name": "OpenClaw",
+                "url": "https://clawhub.ai/v1/feeds/templates"
+              }
+            ],
+            "evidence": [
+              {
+                "locator": "https://docs.clawhub.ai/openclaw/templates/product-manager",
+                "claim": "Upstream collection; individual authorship is not inferred."
+              }
+            ]
+          }
+        }
+      ]
     }
   ],
   "discovery": {

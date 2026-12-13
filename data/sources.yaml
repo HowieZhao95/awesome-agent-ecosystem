@@ -271,3 +271,35 @@ sources:
     last_checked: '2026-11-27'
     limitations:
     - The referenced OpenDesign course deck retains its own catalog identity.
+- id: agency-agents
+  agent_source: true
+  name: Agency Agents
+  url: https://github.com/msitarzewski/agency-agents
+  roles: [content-upstream]
+  access: public
+  tracking:
+    scope: [LICENSE, design/design-ui-designer.md, design/design-ux-researcher.md, design/design-brand-guardian.md, design/design-visual-storyteller.md, design/design-image-prompt-engineer.md]
+    discover: ['*/*.md']
+    exclude: ['.*/**', 'examples/**', 'integrations/**', 'scripts/**', 'strategy/**']
+    baseline: 'dca2ec4dfad654e7e0b355786aa79566ecdeb7d1'
+    cadence: weekly
+    method: Inspect the scoped Markdown and license at the exact Git commit.
+    promotion: Review the role text, license and candidate diff before publishing.
+    last_checked: '2026-12-13'
+    limitations: [Portable role excerpts only. No installation scripts or example commands.]
+- id: openclaw
+  agent_source: true
+  name: OpenClaw
+  url: https://clawhub.ai/v1/feeds/templates
+  roles: [content-upstream, distribution-channel]
+  access: public
+  tracking:
+    scope: ['@openclaw/accessibility-review-coordinator', '@openclaw/content-operations', '@openclaw/product-manager']
+    discover: ['@openclaw/*']
+    exclude: []
+    baseline: '0.1.5'
+    cadence: weekly
+    method: Bind each ClawHub official package version to its feed SHA-256 and verify the original tarball.
+    promotion: Review the portable role body and the package-specific license before publishing.
+    last_checked: '2026-12-13'
+    limitations: [Only the text body of CLAW.md. Workspace files and runtime integrations are not included.]

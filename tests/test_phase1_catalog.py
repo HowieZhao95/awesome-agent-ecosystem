@@ -113,7 +113,7 @@ class Phase1CatalogTests(unittest.TestCase):
     def test_taxonomy_has_the_requested_phase_one_categories_and_subtypes(self):
         doc = yaml.safe_load((ROOT / "data" / "categories.yaml").read_text(encoding="utf-8"))
         categories = {category["id"]: category for category in doc["categories"]}
-        self.assertEqual({"templates", "design-systems", "skills", "prompts", "plugins"}, set(categories))
+        self.assertEqual(["templates", "design-systems", "skills", "prompts", "plugins", "agents"], list(categories))
         self.assertEqual(
             {"prototype", "deck", "three-d", "dashboard", "motion-graphics", "document", "custom"},
             {subtype["id"] for subtype in categories["templates"]["subtypes"]},
@@ -315,6 +315,19 @@ class Phase1CatalogTests(unittest.TestCase):
                     level,
                     f"{resource['id']} lists tested_hosts but verification.level={level!r}",
                 )
+
+    def test_approved_agent_roles_have_native_host_evidence(self):
+        resources = read_yaml(ROOT, "resources")["resources"]
+        pins = json.loads((ROOT / "data/catalog-manifest.json").read_text())["agents"]
+        tested = {row["id"]: row["verification"]["tested_hosts"] for row in resources
+                  if row["id"] in pins}
+        self.assertEqual(tested, {role: ["thusdesign-web"] for role in pins})
+        for role in (row for row in resources if row["id"] in pins):
+            pin = pins[role["id"]]
+            locator = role["verification"]["evidence"][0]["locator"]
+            self.assertTrue(locator.startswith("docs/evidence/") and ".." not in Path(locator).parts)
+            evidence = (ROOT / locator).read_text()
+            self.assertIn(f'| `{role["id"]}` | `{pin["instructionsSha256"][:8]}` |', evidence)
 
     def test_validator_rejects_wrong_source_role_and_unlocked_git_reference(self):
         temp, root = fixture_root()

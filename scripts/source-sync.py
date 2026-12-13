@@ -14,6 +14,7 @@ import requests
 import yaml
 
 from source_tools.core import LOCKED_SOURCES, SnapshotError, review_diff, snapshot_archive, snapshot_directory, snapshot_discovery, validate_locked_ref
+from source_tools.agents import agency_candidates, openclaw_snapshot, discovered
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -54,7 +55,7 @@ def catalog_paths(source: str, resources_file: Path) -> list[dict]:
     if source == "legacy":
         return []
     resources = _load_yaml(resources_file)["resources"]
-    source_id = {"opendesign": "opendesign", "remotion": "remotion-dev.skills"}[source]
+    source_id = "remotion-dev.skills" if source == "remotion" else source
     rows = []
     for item in resources:
         upstream = item.get("provenance", {}).get("upstream", {})
@@ -72,7 +73,7 @@ def catalog_paths(source: str, resources_file: Path) -> list[dict]:
 
 
 def source_record(source: str, sources_file: Path) -> dict:
-    source_id = {"opendesign": "opendesign", "remotion": "remotion-dev.skills", "legacy": "discover.awesome-agent-ecosystem"}[source]
+    source_id = {"remotion": "remotion-dev.skills", "legacy": "discover.awesome-agent-ecosystem"}.get(source, source)
     for record in _load_yaml(sources_file)["sources"]:
         if record["id"] == source_id:
             return record
@@ -108,6 +109,11 @@ def _download_archive(url: str, ref: str, repo: str, directory: Path) -> Path:
 
 
 def run(args) -> dict:
+    if args.source == "openclaw":
+        if args.archive or args.discovery_id or not (args.directory or args.url):
+            raise SnapshotError("use the official feed or a directory of pinned template archives")
+        snapshot = openclaw_snapshot(source_record(args.source, args.sources), args.ref, args.url, args.directory)
+        return {"snapshot": snapshot, "diff": _compare_with_baseline(args.baseline, snapshot) if args.baseline else None}
     if args.source not in LOCKED_SOURCES:
         raise SnapshotError("only selected public content sources are supported")
     ref = validate_locked_ref(args.ref)
@@ -135,18 +141,30 @@ def run(args) -> dict:
         raise SnapshotError("an input is required")
     if args.discovery_id:
         raise SnapshotError("--discovery-id is only valid with --source legacy")
-    catalog = catalog_paths(args.source, args.resources)
     patterns = source_scope(args.source, args.sources)
+    if args.source == "agency-agents" and getattr(args, "weekly", False):
+        tracking = declared_source["tracking"]
+        snapshot = snapshot_archive(args.archive, args.source, ref, patterns + tracking["discover"])
+        agency_candidates(snapshot, args.archive, patterns, tracking=tracking)
+        snapshot["complete"] = True
+        return {"snapshot": snapshot, "diff": None}
+    catalog = catalog_paths(args.source, args.resources)
     if args.directory:
+        if args.source == "agency-agents":
+            raise SnapshotError("agency roles require a pinned GitHub archive")
         snapshot = snapshot_directory(args.directory, args.source, ref, patterns)
         snapshot["ref_binding"] = "caller-supplied SHA; local directory content is fingerprinted, commit identity is unverified"
     elif args.archive:
         snapshot = snapshot_archive(args.archive, args.source, ref, patterns)
+        if args.source == "agency-agents":
+            agency_candidates(snapshot, args.archive, patterns)
         snapshot["ref_binding"] = "archive root matched repository name and full commit SHA"
     else:
         with tempfile.TemporaryDirectory(prefix="source-sync-") as temp:
             archive = _download_archive(args.url, ref, repo, Path(temp))
             snapshot = snapshot_archive(archive, args.source, ref, patterns)
+            if args.source == "agency-agents":
+                agency_candidates(snapshot, archive, patterns)
             snapshot["ref_binding"] = "official GitHub URL and archive root matched repository name and full commit SHA"
     paths = snapshot["files"]
     linked = []
@@ -174,14 +192,52 @@ def run(args) -> dict:
     return report
 
 
+def review_agent(source, snapshot, key, *, archive=None, directory=None):
+    """Re-read a single candidate at the exact version reviewed in the bot PR."""
+    record = snapshot["files"].get(key, {})
+    meta = record.get("metadata", {})
+    name = source["id"]
+    tracking = source["tracking"]
+    if (not snapshot.get("complete") or snapshot.get("failures") or snapshot["source"] != name
+            or meta.get("status") != "review" or not discovered(tracking, key)):
+        raise SnapshotError("select a reviewable role from the weekly report")
+    if name == "agency-agents":
+        ref = validate_locked_ref(snapshot["ref"])
+        repo = LOCKED_SOURCES[name]["repo"]
+        scope = ["LICENSE", key]
+        with tempfile.TemporaryDirectory(prefix="agent-review-") as temp:
+            path = archive or _download_archive(
+                f"https://codeload.github.com/{repo}/tar.gz/{ref}", ref, repo, Path(temp))
+            checked = snapshot_archive(path, name, ref, scope)
+            agency_candidates(checked, path, scope)
+        if checked["files"]["LICENSE"]["sha256"] != snapshot["files"]["LICENSE"]["sha256"]:
+            raise SnapshotError("license differs from the reviewed version")
+        origin = {"path": key, "licenseSha256": checked["files"]["LICENSE"]["sha256"]}
+    elif name == "openclaw":
+        selected = {**source, "tracking": {**tracking, "scope": [key]}}
+        checked = openclaw_snapshot(selected, meta["version"], source["url"], directory)
+        origin = {"package": key, **{k: checked["agents"][key][k] for k in ("path", "packageSha256", "licenseSha256")}}
+    else:
+        raise SnapshotError("not a registered role source")
+    role = checked["agents"][key]
+    if (checked["files"][key]["sha256"] != record["sha256"] or role["sha256"] != meta["instructionsSha256"]
+            or any(meta.get(k) != role.get(k) for k in ("fileSha256", "licenseSha256", "path") if k in meta)):
+        raise SnapshotError("role differs from the reviewed version")
+    pin = {"source": name, **origin, "version": role["version"], "mime": "text/markdown",
+           "size": role["size"], "fileSha256": role["fileSha256"], "instructionsSha256": role["sha256"]}
+    return {"profile": role, "pin": pin, **({"notice": checked["notice"]} if "notice" in checked else {})}
+
+
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--source", required=True, choices=sorted(LOCKED_SOURCES))
-    parser.add_argument("--ref", required=True, help="full immutable commit SHA")
+    parser.add_argument("--source", required=True, choices=[*sorted(LOCKED_SOURCES), "openclaw"])
+    select = parser.add_mutually_exclusive_group(required=True)
+    select.add_argument("--ref", help="full commit SHA or exact OpenClaw package version")
+    select.add_argument("--review-agent", help="review one path or package from its weekly report")
     inputs = parser.add_mutually_exclusive_group()
     inputs.add_argument("--directory", type=Path)
     inputs.add_argument("--archive", type=Path)
-    inputs.add_argument("--url", help="official GitHub archive URL at --ref")
+    inputs.add_argument("--url", help="official GitHub archive URL or ClawHub official template feed")
     parser.add_argument("--baseline", type=Path, help="prior metadata snapshot; never overwritten")
     parser.add_argument("--resources", type=Path, default=ROOT / "data/resources.yaml")
     parser.add_argument("--discovery", type=Path, default=ROOT / "data/discovery/legacy-v2.yaml")
@@ -190,17 +246,23 @@ def main(argv=None) -> int:
     parser.add_argument("--output", type=Path, required=True, help="review evidence JSON outside canonical data")
     args = parser.parse_args(argv)
     try:
+        if args.review_agent:
+            if args.url or args.discovery_id or args.source not in {"agency-agents", "openclaw"}:
+                raise SnapshotError("use the registered role source and its weekly report")
+            args.baseline = args.baseline or ROOT / "docs/evidence/source-sync" / f"{args.source}.json"
         _validate_output(args.output, args.baseline)
-        if args.source == "legacy":
-            if args.directory or args.archive or args.url or not args.discovery_id:
-                raise SnapshotError("legacy source requires --discovery-id and does not take archive/directory/URL input")
-        elif not (args.directory or args.archive or args.url):
-            raise SnapshotError("a directory, archive, or URL input is required")
-        report = run(args)
+        if args.review_agent:
+            report = review_agent(source_record(args.source, args.sources), _load_baseline(args.baseline),
+                                  args.review_agent, directory=args.directory, archive=args.archive)
+        else:
+            report = run(args)
         args.output.parent.mkdir(parents=True, exist_ok=True)
         temp = args.output.with_suffix(args.output.suffix + ".tmp")
         temp.write_text(json.dumps(report, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
         temp.replace(args.output)
+        if args.review_agent:
+            print(json.dumps({"output": str(args.output), "instructionsSha256": report["pin"]["instructionsSha256"]}))
+            return 0
         print(json.dumps({"output": str(args.output), "files": len(report["snapshot"]["files"]), "complete": report["snapshot"]["complete"], "change_count": len((report.get("diff") or {}).get("changes", []))}, ensure_ascii=False))
         return 0 if report["snapshot"]["complete"] else 2
     except (SnapshotError, OSError, ValueError, requests.RequestException) as exc:

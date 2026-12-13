@@ -9,6 +9,7 @@ a PR for one-person review; this script never publishes asset content.
 from __future__ import annotations
 
 import argparse
+from collections import Counter
 import importlib.util
 import json
 import os
@@ -16,7 +17,6 @@ import sys
 import tempfile
 from pathlib import Path
 from types import SimpleNamespace
-from urllib.parse import urlparse
 
 import requests
 import yaml
@@ -26,7 +26,8 @@ ROOT = Path(__file__).resolve().parents[1]
 SCRIPTS_DIR = ROOT / "scripts"
 if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
-from source_tools.core import refresh_catalog_manifest
+from source_tools.agents import FEED
+from source_tools.core import LOCKED_SOURCES, SnapshotError, refresh_catalog_manifest, review_diff
 SOURCE_SYNC_SPEC = importlib.util.spec_from_file_location(
     "source_sync", ROOT / "scripts/source-sync.py"
 )
@@ -34,6 +35,8 @@ SOURCE_SYNC = importlib.util.module_from_spec(SOURCE_SYNC_SPEC)
 SOURCE_SYNC_SPEC.loader.exec_module(SOURCE_SYNC)
 
 AUTOMATED_SOURCE_MAP = {
+    "agency-agents": {"record_id": "agency-agents", **LOCKED_SOURCES["agency-agents"], "watch_ref": "main"},
+    "openclaw": {"record_id": "openclaw", "url": FEED},
     "opendesign": {
         "record_id": "opendesign",
         "repo": "nexu-io/open-design",
@@ -53,7 +56,7 @@ def resolve_commit(repo: str, ref: str, token: str | None = None, *, get=request
     headers = {"Accept": "application/vnd.github+json", "User-Agent": "awesome-agent-ecosystem-source-sync"}
     if token:
         headers["Authorization"] = f"Bearer {token}"
-    response = get(f"https://api.github.com/repos/{repo}/commits/{ref}", headers=headers, timeout=60)
+    response = get(f"https://api.github.com/repos/{repo}/commits/{ref}", headers=headers, timeout=60, allow_redirects=False)
     response.raise_for_status()
     sha = str(response.json().get("sha", ""))
     if not SOURCE_SYNC.validate_locked_ref(sha):
@@ -80,13 +83,48 @@ def automated_source_ids(sources_document: dict) -> list[str]:
 
 def _download_archive(repo: str, sha: str, directory: Path, token: str | None) -> Path:
     headers = {"User-Agent": "awesome-agent-ecosystem-source-sync"}
-    if token:
-        headers["Authorization"] = f"Bearer {token}"
-    response = requests.get(archive_url(repo, sha), headers=headers, timeout=180)
+    response = requests.get(archive_url(repo, sha), headers=headers, timeout=180, allow_redirects=False)
     response.raise_for_status()
+    if response.status_code != 200:
+        raise RuntimeError("unexpected archive redirect")
     archive = directory / "upstream.tar.gz"
     archive.write_bytes(response.content)
     return archive
+
+
+def agent_report(snapshot: dict, root: Path) -> dict:
+    """Compare against the last reviewed report, or the approved release on the first run."""
+    source = snapshot["source"]
+    previous = root / "docs/evidence/source-sync" / f"{source}.json"
+    if previous.exists():
+        prior = json.loads(previous.read_text())
+        baseline = prior["snapshot"]
+        if baseline.get("source") != source or not baseline.get("complete"):
+            raise RuntimeError(f"invalid previous report: {source}")
+        if baseline["files"] == snapshot["files"]:
+            return prior  # Never open another PR for timestamps or unrelated Git commits.
+    else:
+        manifest = json.loads((root / "data/catalog-manifest.json").read_text())
+        files = {}
+        for pin in manifest.get("agents", {}).values():
+            if pin["source"] != source:
+                continue
+            key = pin.get("package", pin["path"])
+            files[key] = {"sha256": pin.get("packageSha256", pin["fileSha256"]),
+                          "metadata": {"version": pin["version"]}}
+            if source == "agency-agents":
+                files["LICENSE"] = {"sha256": pin["licenseSha256"]}
+        baseline = {"ref": "approved", "files": files}
+    if source == "openclaw":
+        for name, item in snapshot["files"].items():
+            old = baseline["files"].get(name)
+            if old and old["metadata"]["version"] == item["metadata"]["version"] and old["sha256"] != item["sha256"]:
+                raise SnapshotError(f"package changed without a new version: {name}")
+    diff = review_diff(baseline, snapshot)
+    for change in diff["changes"]:
+        change.pop("old_metadata", None)
+        change.pop("new_metadata", None)
+    return {"snapshot": snapshot, "diff": diff}
 
 
 def run_one(
@@ -98,18 +136,21 @@ def run_one(
     downloader=_download_archive,
 ) -> dict:
     config = AUTOMATED_SOURCE_MAP[source_key]
-    sha = resolver(config["repo"], config["watch_ref"], token)
-    baseline = root / config["baseline"]
-    if not baseline.is_file():
+    baseline = root / config["baseline"] if "baseline" in config else None
+    if baseline and not baseline.is_file():
         raise RuntimeError(f"missing locked baseline for {source_key}: {baseline}")
     with tempfile.TemporaryDirectory(prefix=f"source-sync-{source_key}-") as temp:
-        archive = downloader(config["repo"], sha, Path(temp), token)
+        sha = archive = None
+        if "repo" in config:
+            sha = resolver(config["repo"], config["watch_ref"], token)
+            archive = downloader(config["repo"], sha, Path(temp), None)
         args = SimpleNamespace(
             source=source_key,
+            weekly=True,
             ref=sha,
             directory=None,
             archive=archive,
-            url=None,
+            url=config.get("url"),
             baseline=baseline,
             resources=root / "data/resources.yaml",
             discovery=root / "data/discovery/legacy-v2.yaml",
@@ -117,7 +158,8 @@ def run_one(
             discovery_id=[],
             output=root / "docs/evidence/source-sync" / f"{source_key}.json",
         )
-        return SOURCE_SYNC.run(args)
+        report = SOURCE_SYNC.run(args)
+        return report if baseline else agent_report(report["snapshot"], root)
 
 
 def collect_reports(source_keys: list[str], *, runner=run_one) -> dict[str, dict]:
@@ -161,6 +203,21 @@ def write_catalog_candidates(reports: dict[str, dict], output_dir: Path, manifes
     return changed
 
 
+def agent_summary(reports, changed):
+    # Only fixed source IDs and counts may enter a workflow output or a PR body.
+    lines = []
+    for key in ("agency-agents", "openclaw"):
+        if key not in changed:
+            continue
+        report = reports[key]
+        counts = Counter(item["kind"] for item in report["diff"]["changes"])
+        blocked = sum(row["metadata"].get("status") == "blocked"
+                      for row in report["snapshot"]["files"].values())
+        lines.append(f"{key} 新增 {counts['added']}，更新 {counts['changed']}，"
+                     f"移除 {counts['removed']}，改名 {counts['rename']}，当前受限 {blocked} 项")
+    return " / ".join(lines) or "本周 Agent 来源无变化"
+
+
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--source", action="append", choices=sorted(AUTOMATED_SOURCE_MAP))
@@ -173,6 +230,11 @@ def main(argv=None) -> int:
             raise RuntimeError("no weekly locked sources are configured")
         reports = collect_reports(source_keys, runner=lambda source: run_one(source, token=os.environ.get("GITHUB_TOKEN")))
         changed = write_catalog_candidates(reports, args.output_dir, ROOT / "data/catalog-manifest.json")
+        summary = agent_summary(reports, changed)
+        print(summary)
+        if output := os.environ.get("GITHUB_OUTPUT"):
+            with open(output, "a", encoding="utf-8") as stream:
+                print(f"agent_summary={summary}", file=stream)
         print(json.dumps({"sources": source_keys, "changed": changed, "output_dir": str(args.output_dir)}, ensure_ascii=False))
         return 0
     except (OSError, RuntimeError, ValueError, requests.RequestException) as exc:

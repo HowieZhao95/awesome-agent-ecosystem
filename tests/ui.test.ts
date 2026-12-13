@@ -5,11 +5,11 @@ import { JSDOM } from 'jsdom';
 import React, { act } from 'react';
 import { createRoot, type Root } from 'react-dom/client';
 import type { Catalog, HostAdapter } from '../src/contracts.ts';
-import { CatalogApp } from '../src/ui/index.tsx';
+import { CatalogApp, type CatalogAppProps } from '../src/ui/index.tsx';
 
 const catalog = JSON.parse(await readFile(new URL('../site/catalog.json', import.meta.url), 'utf8')) as Catalog;
 
-async function mount(props: { catalog?: Catalog; host?: HostAdapter; status?: 'loading' | 'error' | 'ready'; error?: string; onRetry?: () => void; messages?: Record<string, string> }, hash = '') {
+async function mount(props: CatalogAppProps, hash = '') {
   const dom = new JSDOM('<!doctype html><html><body><div id="root"></div></body></html>', { url: `https://catalog.test/${hash}` });
   Object.assign(globalThis, {
     window: dom.window,
@@ -27,12 +27,12 @@ async function mount(props: { catalog?: Catalog; host?: HostAdapter; status?: 'l
   return { dom, container, root, close: () => { act(() => root.unmount()); dom.window.close(); } };
 }
 
-test('shows all five resource categories and filters cards when a category is selected', async () => {
+test('shows six resource categories and filters cards when a category is selected', async () => {
   const ui = await mount({ catalog });
   try {
     const nav = ui.container.querySelector('[aria-label="资源类别"]');
     assert.ok(nav);
-    for (const label of ['设计模板', '设计系统', 'Skills', '提示词', '插件']) {
+    for (const label of ['设计模板', '设计系统', 'Skills', '提示词', '插件', 'Agent']) {
       assert.ok([...nav.querySelectorAll('button')].some((button) => button.textContent?.includes(label)), `missing category ${label}`);
     }
     const button = [...nav.querySelectorAll('button')].find((item) => item.dataset.category === 'plugins')!;
@@ -45,8 +45,10 @@ test('shows all five resource categories and filters cards when a category is se
 test('labels registered resources, discovery entries, and total directory items separately', async () => {
   const ui = await mount({ catalog });
   try {
-    assert.ok(ui.container.textContent?.includes('1169 个目录条目'));
-    assert.ok(ui.container.textContent?.includes('374 个已登记资源 · 795 条发现线索'));
+    const registered = catalog.resources.resources.length;
+    const discovered = 795; // Distinct directory entries exclude mapped discovery aliases.
+    assert.ok(ui.container.textContent?.includes(`${registered + discovered} 个目录条目`));
+    assert.ok(ui.container.textContent?.includes(`${registered} 个已登记资源 · ${discovered} 条发现线索`));
     assert.ok(ui.container.textContent?.includes('个关联发现入口'));
     assert.ok(!ui.container.textContent?.includes('26 个平台来源'), 'platform records are shown on their source page, not counted as browse items');
   } finally { ui.close(); }
@@ -387,6 +389,96 @@ test('routes external links and preview requests through the host adapter', asyn
     await act(async () => hostPreview.click());
     assert.deepEqual(openedPreviews, [resource.previews[0]?.url]);
   } finally { ui.close(); }
+});
+
+test('allows native host Skill reinstall when public availability is empty without claiming verification', async () => {
+  const resource = catalog.resources.resources.find((item) => item.classification.category === 'skills')!;
+  const called: string[] = [];
+  const host = {
+    hostId: 'thusdesign-web',
+    account: { status: async () => 'signed-in' as const, login: async () => {} },
+    assetStatus: async () => ({ added: true, installed: true, applied: false, builtIn: false, requiresConfiguration: false, nativeActions: ['install'] as const }),
+    operations: { add: async () => {}, install: async () => { called.push('install'); }, apply: async () => {}, configure: async () => {} },
+    theme: { get: () => 'light' as const, set: () => {} },
+    i18n: { locale: 'zh-CN', translate: (key: string) => key },
+    links: { open: () => {} },
+    preview: { open: () => {} },
+  } satisfies HostAdapter;
+  const ui = await mount({ catalog, host }, `#/resource/${encodeURIComponent(resource.id)}`);
+  try {
+    await act(async () => { await new Promise((resolve) => setTimeout(resolve, 0)); });
+    const reinstall = ui.container.querySelector<HTMLButtonElement>('button[data-action="install"]');
+    assert.ok(reinstall, 'the existing host install path stays available even when public availability is empty');
+    assert.equal(reinstall.textContent, '重新安装');
+    const verificationLabels = { unverified: '未验证', 'source-inspected': '已检查来源', 'usage-tested': '已实测' };
+    assert.equal(ui.container.querySelector('[data-verification-badge]')?.textContent, verificationLabels[resource.verification.level]);
+    await act(async () => { reinstall.click(); await new Promise((resolve) => setTimeout(resolve, 0)); });
+    assert.deepEqual(called, ['install']);
+  } finally { ui.close(); }
+});
+
+test('does not label an original native host action as unavailable while preserving public verification', async () => {
+  const resource = catalog.resources.resources.find((item) => item.classification.category === 'skills')!;
+  const host: HostAdapter = {
+    hostId: 'thusdesign-web',
+    account: { status: async () => 'signed-in', login: async () => {} },
+    assetStatus: async () => ({ added: false, installed: false, applied: false, builtIn: true, requiresConfiguration: false, nativeActions: ['apply'] }),
+    operations: { add: async () => {}, install: async () => {}, apply: async () => {}, configure: async () => {} },
+    theme: { get: () => 'light', set: () => {} },
+    i18n: { locale: 'zh-CN', translate: (key) => key },
+    links: { open: () => {} }, preview: { open: () => {} },
+  };
+  const ui = await mount({ catalog, host }, `#/resource/${encodeURIComponent(resource.id)}`);
+  try {
+    const apply = ui.container.querySelector<HTMLButtonElement>('button[data-action="apply"]');
+    assert.ok(apply && !apply.disabled, 'the original product action is available');
+    assert.ok(ui.container.querySelector('.pas-host-availability') === null, 'the native action must not be described as unavailable');
+    const verificationLabels = { unverified: '未验证', 'source-inspected': '已检查来源', 'usage-tested': '已实测' };
+    assert.equal(ui.container.querySelector('[data-verification-badge]')?.textContent, verificationLabels[resource.verification.level]);
+  } finally { ui.close(); }
+});
+
+test('keeps install unavailable for a built-in resource even if catalog availability or native action is present', async () => {
+  const hostId = 'thusdesign-web';
+  const available = structuredClone(catalog);
+  const resource = available.resources.resources.find((item) => item.classification.category === 'plugins')!;
+  available.availability = { ...(available.availability ?? {}), [resource.id]: [hostId] };
+  const host: HostAdapter = {
+    hostId,
+    account: { status: async () => 'signed-in', login: async () => {} },
+    assetStatus: async () => ({ added: true, installed: false, applied: false, builtIn: true, requiresConfiguration: false, nativeActions: ['install'] }),
+    operations: { add: async () => {}, install: async () => {}, apply: async () => {}, configure: async () => {} },
+    theme: { get: () => 'light', set: () => {} },
+    i18n: { locale: 'zh-CN', translate: (key) => key },
+    links: { open: () => {} },
+    preview: { open: () => {} },
+  };
+  const ui = await mount({ catalog: available, host }, `#/resource/${encodeURIComponent(resource.id)}`);
+  await act(async () => { await new Promise((resolve) => setTimeout(resolve, 0)); });
+  const installButton = ui.container.querySelector('button[data-action="install"]');
+  ui.close();
+  assert.equal(installButton, null);
+});
+
+test('renders a host-provided supplement for strict resources but never discovery projections', async () => {
+  const resource = catalog.resources.resources[0]!;
+  let received: unknown;
+  const renderResourceSupplement = (item: typeof resource) => { received = item; return React.createElement('aside', { 'data-resource-supplement': true }, 'Legacy review and product actions'); };
+  const detail = await mount({ catalog, renderResourceSupplement }, `#/resource/${encodeURIComponent(resource.id)}`);
+  try {
+    assert.equal(received, resource);
+    assert.ok(detail.container.querySelector('[data-resource-supplement]'));
+    assert.ok(detail.container.textContent?.includes('Legacy review and product actions'));
+  } finally { detail.close(); }
+
+  const discovery = catalog.discovery?.entries.find((entry) => !entry.mapped_resource_id);
+  assert.ok(discovery);
+  received = undefined;
+  const candidate = await mount({ catalog, renderResourceSupplement }, `#/resource/${encodeURIComponent(discovery.id)}`);
+  try {
+    assert.equal(received, undefined);
+    assert.equal(candidate.container.querySelector('[data-resource-supplement]'), null);
+  } finally { candidate.close(); }
 });
 
 test('withdrawn resources suppress every host action even when the host grants availability', async () => {

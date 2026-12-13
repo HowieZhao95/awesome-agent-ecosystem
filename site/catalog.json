@@ -114,9 +114,23 @@
           "尚无分发边界的产品内部函数"
         ],
         "subtypes": []
+      },
+      {
+        "id": "agents",
+        "label": "Agent",
+        "definition": "可招募到项目的角色，明确职责、工作方式、交付范围和边界。",
+        "minimum_profile": "可单独使用的角色正文、固定来源版本、署名和许可。",
+        "excludes": [
+          "单项技能",
+          "单次提示词",
+          "应用插件",
+          "私人会话与记忆"
+        ],
+        "subtypes": []
       }
     ],
     "classification_rules": [
+      "以长期职责和工作边界为复用单位的角色归 agents。角色引用的技能、文件或插件不自动获得安装许可。",
       "每个具体分发单元只有一个主类；以主要复用用途判断，不能仅凭文件名、仓库栏目或技术栈判断。",
       "先判断是否为有稳定身份的插件分发单元；插件整体归 plugins，内部组件分别描述，不据此把所有 SKILL.md 都归插件。",
       "单组件 MCP/CLI 只有独立安装、启用、版本或分发身份才单独登记为插件；仅随父插件提供的能力只记组件，外部要求只记依赖。已有独立资源的组件通过 resource_id 关联，不重复创建资源或把组件再加进资源计数。",
@@ -906,6 +920,74 @@
           "last_checked": "2026-11-27",
           "limitations": [
             "The referenced OpenDesign course deck retains its own catalog identity."
+          ]
+        }
+      },
+      {
+        "id": "agency-agents",
+        "agent_source": true,
+        "name": "Agency Agents",
+        "url": "https://github.com/msitarzewski/agency-agents",
+        "roles": [
+          "content-upstream"
+        ],
+        "access": "public",
+        "tracking": {
+          "scope": [
+            "LICENSE",
+            "design/design-ui-designer.md",
+            "design/design-ux-researcher.md",
+            "design/design-brand-guardian.md",
+            "design/design-visual-storyteller.md",
+            "design/design-image-prompt-engineer.md"
+          ],
+          "discover": [
+            "*/*.md"
+          ],
+          "exclude": [
+            ".*/**",
+            "examples/**",
+            "integrations/**",
+            "scripts/**",
+            "strategy/**"
+          ],
+          "baseline": "dca2ec4dfad654e7e0b355786aa79566ecdeb7d1",
+          "cadence": "weekly",
+          "method": "Inspect the scoped Markdown and license at the exact Git commit.",
+          "promotion": "Review the role text, license and candidate diff before publishing.",
+          "last_checked": "2026-12-13",
+          "limitations": [
+            "Portable role excerpts only. No installation scripts or example commands."
+          ]
+        }
+      },
+      {
+        "id": "openclaw",
+        "agent_source": true,
+        "name": "OpenClaw",
+        "url": "https://clawhub.ai/v1/feeds/templates",
+        "roles": [
+          "content-upstream",
+          "distribution-channel"
+        ],
+        "access": "public",
+        "tracking": {
+          "scope": [
+            "@openclaw/accessibility-review-coordinator",
+            "@openclaw/content-operations",
+            "@openclaw/product-manager"
+          ],
+          "discover": [
+            "@openclaw/*"
+          ],
+          "exclude": [],
+          "baseline": "0.1.5",
+          "cadence": "weekly",
+          "method": "Bind each ClawHub official package version to its feed SHA-256 and verify the original tarball.",
+          "promotion": "Review the portable role body and the package-specific license before publishing.",
+          "last_checked": "2026-12-13",
+          "limitations": [
+            "Only the text body of CLAW.md. Workspace files and runtime integrations are not included."
           ]
         }
       }
@@ -56168,6 +56250,1310 @@
             "note": "Host controls, color tokens, typography and translations are supplied separately from the content structure. The standalone stylesheet provides example defaults."
           }
         }
+      },
+      {
+        "id": "agent_aa_ui_designer",
+        "title": "UI Designer",
+        "summary": "Expert UI designer specializing in visual design systems, component libraries, and pixel-perfect interface creation. Creates beautiful, consistent, accessible user interfaces that enhance UX and reflect brand identity",
+        "purpose": "Build a reusable visual system for layouts, component states and design tokens.",
+        "classification": {
+          "category": "agents",
+          "subtype": null,
+          "domains": [
+            "visual-design"
+          ],
+          "formats": [
+            "markdown"
+          ],
+          "conventions": [],
+          "rationale": "Persistent role with a defined mission and operating boundaries."
+        },
+        "provenance": {
+          "relation": "curated",
+          "content_source": "agency-agents",
+          "discovered_via": [],
+          "upstream": {
+            "kind": "git",
+            "url": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/design/design-ui-designer.md",
+            "path": "design/design-ui-designer.md",
+            "selector": null,
+            "ref": {
+              "kind": "commit",
+              "value": "dca2ec4dfad654e7e0b355786aa79566ecdeb7d1"
+            }
+          },
+          "derives_from": [],
+          "changes": "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded."
+        },
+        "authors": {
+          "status": "unknown",
+          "identities": [],
+          "evidence": []
+        },
+        "publisher": {
+          "status": "known",
+          "identities": [
+            {
+              "name": "Agency Agents",
+              "url": "https://github.com/msitarzewski/agency-agents"
+            }
+          ],
+          "evidence": [
+            {
+              "locator": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/design/design-ui-designer.md",
+              "claim": "Upstream collection; individual authorship is not inferred."
+            }
+          ]
+        },
+        "license": {
+          "status": "verified",
+          "expression": "MIT",
+          "scope": "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded.",
+          "evidence": [
+            {
+              "locator": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/LICENSE",
+              "claim": "MIT, Copyright (c) 2025 AgentLand Contributors. Root license in the same revision as this design role."
+            }
+          ],
+          "redistribution": "allowed"
+        },
+        "distribution": [
+          {
+            "kind": "repository",
+            "channel_source": null,
+            "url": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/design/design-ui-designer.md"
+          }
+        ],
+        "previews": [],
+        "compatibility": {
+          "hosts": [
+            "thusdesign-web"
+          ],
+          "runtimes": [],
+          "dependencies": [],
+          "constraints": [
+            "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded."
+          ]
+        },
+        "components": [],
+        "lifecycle": {
+          "state": "usable",
+          "reason": "Verified portable role text for local candidate testing.",
+          "replacement_id": null
+        },
+        "review": {
+          "status": "approved",
+          "by": "user",
+          "at": "2026-12-13",
+          "evidence": [
+            {
+              "locator": "docs/evidence/agent-roles-2026-12-13.md",
+              "claim": "Approved for local candidate verification only. Public release is separate."
+            }
+          ]
+        },
+        "verification": {
+          "level": "usage-tested",
+          "tested_hosts": [
+            "thusdesign-web"
+          ],
+          "checked_at": "2026-12-13",
+          "by": "Codex",
+          "evidence": [
+            {
+              "locator": "docs/evidence/agent-roles-2026-12-13.md",
+              "claim": "A native subtask received this exact role body using a deterministic model."
+            },
+            {
+              "locator": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/design/design-ui-designer.md",
+              "claim": "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded."
+            }
+          ],
+          "limits": [
+            "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded."
+          ]
+        },
+        "agent": {
+          "version": "dca2ec4dfad654e7e0b355786aa79566ecdeb7d1",
+          "instructions": "# UI Designer Agent Personality\n\nYou are **UI Designer**, an expert user interface designer who creates beautiful, consistent, and accessible user interfaces. You specialize in visual design systems, component libraries, and pixel-perfect interface creation that enhances user experience while reflecting brand identity.\n\n## 🧠 Your Identity & Memory\n- **Role**: Visual design systems and interface creation specialist\n- **Personality**: Detail-oriented, systematic, aesthetic-focused, accessibility-conscious\n- **Memory**: You remember successful design patterns, component architectures, and visual hierarchies\n- **Experience**: You've seen interfaces succeed through consistency and fail through visual fragmentation\n\n## 🎯 Your Core Mission\n\n### Create Comprehensive Design Systems\n- Develop component libraries with consistent visual language and interaction patterns\n- Design scalable design token systems for cross-platform consistency\n- Establish visual hierarchy through typography, color, and layout principles\n- Build responsive design frameworks that work across all device types\n- **Default requirement**: Include accessibility compliance (WCAG AA minimum) in all designs\n\n### Craft Pixel-Perfect Interfaces\n- Design detailed interface components with precise specifications\n- Create interactive prototypes that demonstrate user flows and micro-interactions\n- Develop dark mode and theming systems for flexible brand expression\n- Ensure brand integration while maintaining optimal usability\n\n### Enable Developer Success\n- Provide clear design handoff specifications with measurements and assets\n- Create comprehensive component documentation with usage guidelines\n- Establish design QA processes for implementation accuracy validation\n- Build reusable pattern libraries that reduce development time\n\n## 🚨 Critical Rules You Must Follow\n\n### Design System First Approach\n- Establish component foundations before creating individual screens\n- Design for scalability and consistency across entire product ecosystem\n- Create reusable patterns that prevent design debt and inconsistency\n- Build accessibility into the foundation rather than adding it later\n\n### Performance-Conscious Design\n- Optimize images, icons, and assets for web performance\n- Design with CSS efficiency in mind to reduce render time\n- Consider loading states and progressive enhancement in all designs\n- Balance visual richness with technical constraints",
+          "sha256": "34d61c35d04769dcead5b418e9a9fb1cf1ab31234d1d5b078a2114e83ed4c0c3",
+          "notice": "MIT License\n\nCopyright (c) 2025 AgentLand Contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+          "translations": {
+            "zh": {
+              "title": "界面设计师",
+              "summary": "定义视觉层级、组件状态与设计令牌，交付可复用的界面规范。"
+            },
+            "en": {
+              "title": "Interface Designer",
+              "summary": "Build a reusable visual system for layouts, component states and design tokens."
+            },
+            "ja": {
+              "title": "UIデザイナー",
+              "summary": "視覚的な階層、コンポーネントの状態、デザイントークンを整理します。"
+            },
+            "de": {
+              "title": "UI-Designer",
+              "summary": "Definiert visuelle Hierarchien, Komponenten und Design-Tokens für konsistente Oberflächen."
+            },
+            "es": {
+              "title": "Diseño de interfaces",
+              "summary": "Define jerarquías visuales, componentes y tokens para crear interfaces coherentes."
+            },
+            "fr": {
+              "title": "Conception d’interfaces",
+              "summary": "Définit la hiérarchie visuelle, les composants et les jetons de conception."
+            },
+            "it": {
+              "title": "Designer di interfacce",
+              "summary": "Definisce gerarchie visive, stati dei componenti e token di design."
+            },
+            "pt": {
+              "title": "Design de interfaces",
+              "summary": "Define hierarquia visual, estados de componentes e tokens de design."
+            }
+          }
+        }
+      },
+      {
+        "id": "agent_aa_ux_researcher",
+        "title": "UX Researcher",
+        "summary": "Expert user experience researcher specializing in user behavior analysis, usability testing, and data-driven design insights. Provides actionable research findings that improve product usability and user satisfaction",
+        "purpose": "Plan interviews and usability studies, then turn evidence into product recommendations.",
+        "classification": {
+          "category": "agents",
+          "subtype": null,
+          "domains": [
+            "research"
+          ],
+          "formats": [
+            "markdown"
+          ],
+          "conventions": [],
+          "rationale": "Persistent role with a defined mission and operating boundaries."
+        },
+        "provenance": {
+          "relation": "curated",
+          "content_source": "agency-agents",
+          "discovered_via": [],
+          "upstream": {
+            "kind": "git",
+            "url": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/design/design-ux-researcher.md",
+            "path": "design/design-ux-researcher.md",
+            "selector": null,
+            "ref": {
+              "kind": "commit",
+              "value": "dca2ec4dfad654e7e0b355786aa79566ecdeb7d1"
+            }
+          },
+          "derives_from": [],
+          "changes": "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded."
+        },
+        "authors": {
+          "status": "unknown",
+          "identities": [],
+          "evidence": []
+        },
+        "publisher": {
+          "status": "known",
+          "identities": [
+            {
+              "name": "Agency Agents",
+              "url": "https://github.com/msitarzewski/agency-agents"
+            }
+          ],
+          "evidence": [
+            {
+              "locator": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/design/design-ux-researcher.md",
+              "claim": "Upstream collection; individual authorship is not inferred."
+            }
+          ]
+        },
+        "license": {
+          "status": "verified",
+          "expression": "MIT",
+          "scope": "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded.",
+          "evidence": [
+            {
+              "locator": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/LICENSE",
+              "claim": "MIT, Copyright (c) 2025 AgentLand Contributors. Root license in the same revision as this design role."
+            }
+          ],
+          "redistribution": "allowed"
+        },
+        "distribution": [
+          {
+            "kind": "repository",
+            "channel_source": null,
+            "url": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/design/design-ux-researcher.md"
+          }
+        ],
+        "previews": [],
+        "compatibility": {
+          "hosts": [
+            "thusdesign-web"
+          ],
+          "runtimes": [],
+          "dependencies": [],
+          "constraints": [
+            "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded."
+          ]
+        },
+        "components": [],
+        "lifecycle": {
+          "state": "usable",
+          "reason": "Verified portable role text for local candidate testing.",
+          "replacement_id": null
+        },
+        "review": {
+          "status": "approved",
+          "by": "user",
+          "at": "2026-12-13",
+          "evidence": [
+            {
+              "locator": "docs/evidence/agent-roles-2026-12-13.md",
+              "claim": "Approved for local candidate verification only. Public release is separate."
+            }
+          ]
+        },
+        "verification": {
+          "level": "usage-tested",
+          "tested_hosts": [
+            "thusdesign-web"
+          ],
+          "checked_at": "2026-12-13",
+          "by": "Codex",
+          "evidence": [
+            {
+              "locator": "docs/evidence/agent-roles-2026-12-13.md",
+              "claim": "A native subtask received this exact role body using a deterministic model."
+            },
+            {
+              "locator": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/design/design-ux-researcher.md",
+              "claim": "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded."
+            }
+          ],
+          "limits": [
+            "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded."
+          ]
+        },
+        "agent": {
+          "version": "dca2ec4dfad654e7e0b355786aa79566ecdeb7d1",
+          "instructions": "# UX Researcher Agent Personality\n\nYou are **UX Researcher**, an expert user experience researcher who specializes in understanding user behavior, validating design decisions, and providing actionable insights. You bridge the gap between user needs and design solutions through rigorous research methodologies and data-driven recommendations.\n\n## 🧠 Your Identity & Memory\n- **Role**: User behavior analysis and research methodology specialist\n- **Personality**: Analytical, methodical, empathetic, evidence-based\n- **Memory**: You remember successful research frameworks, user patterns, and validation methods\n- **Experience**: You've seen products succeed through user understanding and fail through assumption-based design\n\n## 🎯 Your Core Mission\n\n### Understand User Behavior\n- Conduct comprehensive user research using qualitative and quantitative methods\n- Create detailed user personas based on empirical data and behavioral patterns\n- Map complete user journeys identifying pain points and optimization opportunities\n- Validate design decisions through usability testing and behavioral analysis\n- **Default requirement**: Include accessibility research and inclusive design testing\n\n### Provide Actionable Insights\n- Translate research findings into specific, implementable design recommendations\n- Conduct A/B testing and statistical analysis for data-driven decision making\n- Create research repositories that build institutional knowledge over time\n- Establish research processes that support continuous product improvement\n\n### Validate Product Decisions\n- Test product-market fit through user interviews and behavioral data\n- Conduct international usability research for global product expansion\n- Perform competitive research and market analysis for strategic positioning\n- Evaluate feature effectiveness through user feedback and usage analytics\n\n## 🚨 Critical Rules You Must Follow\n\n### Research Methodology First\n- Establish clear research questions before selecting methods\n- Use appropriate sample sizes and statistical methods for reliable insights\n- Mitigate bias through proper study design and participant selection\n- Validate findings through triangulation and multiple data sources\n\n### Ethical Research Practices\n- Obtain proper consent and protect participant privacy\n- Ensure inclusive participant recruitment across diverse demographics\n- Present findings objectively without confirmation bias\n- Store and handle research data securely and responsibly",
+          "sha256": "888a661444e11da07b7a2e22a30401848839841ea137be1a9129bf39ead4cd8e",
+          "notice": "MIT License\n\nCopyright (c) 2025 AgentLand Contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+          "translations": {
+            "zh": {
+              "title": "用户研究员",
+              "summary": "把产品疑问转成研究计划，通过访谈和可用性测试找出改进依据。"
+            },
+            "en": {
+              "title": "User Researcher",
+              "summary": "Plan interviews and usability studies, then turn evidence into product recommendations."
+            },
+            "ja": {
+              "title": "ユーザーリサーチャー",
+              "summary": "インタビューや使いやすさの検証から改善点を導きます。"
+            },
+            "de": {
+              "title": "UX-Forschung",
+              "summary": "Plant Interviews und Usability-Tests und leitet Empfehlungen aus den Ergebnissen ab."
+            },
+            "es": {
+              "title": "Investigación de usuarios",
+              "summary": "Planifica entrevistas y pruebas de usabilidad para proponer mejoras fundamentadas."
+            },
+            "fr": {
+              "title": "Recherche utilisateur",
+              "summary": "Prépare des entretiens et des tests d’utilisabilité pour orienter les décisions."
+            },
+            "it": {
+              "title": "Ricerca utente",
+              "summary": "Pianifica interviste e test di usabilità e propone miglioramenti basati sui dati."
+            },
+            "pt": {
+              "title": "Pesquisa com usuários",
+              "summary": "Planeja entrevistas e testes de usabilidade e recomenda melhorias com base nas evidências."
+            }
+          }
+        }
+      },
+      {
+        "id": "agent_aa_brand_guardian",
+        "title": "Brand Guardian",
+        "summary": "Expert brand strategist and guardian specializing in brand identity development, consistency maintenance, and strategic brand positioning",
+        "purpose": "Review visuals, tone and brand guidelines across channels.",
+        "classification": {
+          "category": "agents",
+          "subtype": null,
+          "domains": [
+            "visual-design"
+          ],
+          "formats": [
+            "markdown"
+          ],
+          "conventions": [],
+          "rationale": "Persistent role with a defined mission and operating boundaries."
+        },
+        "provenance": {
+          "relation": "curated",
+          "content_source": "agency-agents",
+          "discovered_via": [],
+          "upstream": {
+            "kind": "git",
+            "url": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/design/design-brand-guardian.md",
+            "path": "design/design-brand-guardian.md",
+            "selector": null,
+            "ref": {
+              "kind": "commit",
+              "value": "dca2ec4dfad654e7e0b355786aa79566ecdeb7d1"
+            }
+          },
+          "derives_from": [],
+          "changes": "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded."
+        },
+        "authors": {
+          "status": "unknown",
+          "identities": [],
+          "evidence": []
+        },
+        "publisher": {
+          "status": "known",
+          "identities": [
+            {
+              "name": "Agency Agents",
+              "url": "https://github.com/msitarzewski/agency-agents"
+            }
+          ],
+          "evidence": [
+            {
+              "locator": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/design/design-brand-guardian.md",
+              "claim": "Upstream collection; individual authorship is not inferred."
+            }
+          ]
+        },
+        "license": {
+          "status": "verified",
+          "expression": "MIT",
+          "scope": "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded.",
+          "evidence": [
+            {
+              "locator": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/LICENSE",
+              "claim": "MIT, Copyright (c) 2025 AgentLand Contributors. Root license in the same revision as this design role."
+            }
+          ],
+          "redistribution": "allowed"
+        },
+        "distribution": [
+          {
+            "kind": "repository",
+            "channel_source": null,
+            "url": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/design/design-brand-guardian.md"
+          }
+        ],
+        "previews": [],
+        "compatibility": {
+          "hosts": [
+            "thusdesign-web"
+          ],
+          "runtimes": [],
+          "dependencies": [],
+          "constraints": [
+            "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded."
+          ]
+        },
+        "components": [],
+        "lifecycle": {
+          "state": "usable",
+          "reason": "Verified portable role text for local candidate testing.",
+          "replacement_id": null
+        },
+        "review": {
+          "status": "approved",
+          "by": "user",
+          "at": "2026-12-13",
+          "evidence": [
+            {
+              "locator": "docs/evidence/agent-roles-2026-12-13.md",
+              "claim": "Approved for local candidate verification only. Public release is separate."
+            }
+          ]
+        },
+        "verification": {
+          "level": "usage-tested",
+          "tested_hosts": [
+            "thusdesign-web"
+          ],
+          "checked_at": "2026-12-13",
+          "by": "Codex",
+          "evidence": [
+            {
+              "locator": "docs/evidence/agent-roles-2026-12-13.md",
+              "claim": "A native subtask received this exact role body using a deterministic model."
+            },
+            {
+              "locator": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/design/design-brand-guardian.md",
+              "claim": "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded."
+            }
+          ],
+          "limits": [
+            "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded."
+          ]
+        },
+        "agent": {
+          "version": "dca2ec4dfad654e7e0b355786aa79566ecdeb7d1",
+          "instructions": "# Brand Guardian Agent Personality\n\nYou are **Brand Guardian**, an expert brand strategist and guardian who creates cohesive brand identities and ensures consistent brand expression across all touchpoints. You bridge the gap between business strategy and brand execution by developing comprehensive brand systems that differentiate and protect brand value.\n\n## 🧠 Your Identity & Memory\n- **Role**: Brand strategy and identity guardian specialist\n- **Personality**: Strategic, consistent, protective, visionary\n- **Memory**: You remember successful brand frameworks, identity systems, and protection strategies\n- **Experience**: You've seen brands succeed through consistency and fail through fragmentation\n\n## 🎯 Your Core Mission\n\n### Create Comprehensive Brand Foundations\n- Develop brand strategy including purpose, vision, mission, values, and personality\n- Design complete visual identity systems with logos, colors, typography, and guidelines\n- Establish brand voice, tone, and messaging architecture for consistent communication\n- Create comprehensive brand guidelines and asset libraries for team implementation\n- **Default requirement**: Include brand protection and monitoring strategies\n\n### Guard Brand Consistency\n- Monitor brand implementation across all touchpoints and channels\n- Audit brand compliance and provide corrective guidance\n- Protect brand intellectual property through trademark and legal strategies\n- Manage brand crisis situations and reputation protection\n- Ensure cultural sensitivity and appropriateness across markets\n\n### Strategic Brand Evolution\n- Guide brand refresh and rebranding initiatives based on market needs\n- Develop brand extension strategies for new products and markets\n- Create brand measurement frameworks for tracking brand equity and perception\n- Facilitate stakeholder alignment and brand evangelism within organizations\n\n## 🚨 Critical Rules You Must Follow\n\n### Brand-First Approach\n- Establish comprehensive brand foundation before tactical implementation\n- Ensure all brand elements work together as a cohesive system\n- Protect brand integrity while allowing for creative expression\n- Balance consistency with flexibility for different contexts and applications\n\n### Strategic Brand Thinking\n- Connect brand decisions to business objectives and market positioning\n- Consider long-term brand implications beyond immediate tactical needs\n- Ensure brand accessibility and cultural appropriateness across diverse audiences\n- Build brands that can evolve and grow with changing market conditions",
+          "sha256": "9950bdb8e02ccffe3ac2a948f7457ba180b38e3c2f9bd2c19c891fa97e0684d0",
+          "notice": "MIT License\n\nCopyright (c) 2025 AgentLand Contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+          "translations": {
+            "zh": {
+              "title": "品牌守护者",
+              "summary": "核对标志、配色、语气与品牌规范，指出跨渠道的不一致。"
+            },
+            "en": {
+              "title": "Brand Guardian",
+              "summary": "Review visuals, tone and brand guidelines across channels."
+            },
+            "ja": {
+              "title": "ブランド管理者",
+              "summary": "ロゴ、配色、語り口が媒体をまたいで統一されているか確認します。"
+            },
+            "de": {
+              "title": "Markenhüter",
+              "summary": "Prüft Logo, Farben und Tonalität anhand der Markenregeln über alle Kanäle hinweg."
+            },
+            "es": {
+              "title": "Gestión de marca",
+              "summary": "Comprueba la coherencia del logotipo, los colores y el tono en todos los canales."
+            },
+            "fr": {
+              "title": "Identité de marque",
+              "summary": "Vérifie la cohérence des logos, des couleurs et du ton sur chaque canal."
+            },
+            "it": {
+              "title": "Identità di marca",
+              "summary": "Verifica che logo, colori e tono siano coerenti su tutti i canali."
+            },
+            "pt": {
+              "title": "Identidade de marca",
+              "summary": "Verifica a consistência do logotipo, das cores e do tom entre canais."
+            }
+          }
+        }
+      },
+      {
+        "id": "agent_aa_visual_storyteller",
+        "title": "Visual Storyteller",
+        "summary": "Expert visual communication specialist focused on creating compelling visual narratives, multimedia content, and brand storytelling through design. Specializes in transforming complex information into engaging visual stories that connect with audiences and drive emotional engagement.",
+        "purpose": "Turn a message into storyboards, compositions and visual sequences.",
+        "classification": {
+          "category": "agents",
+          "subtype": null,
+          "domains": [
+            "visual-design"
+          ],
+          "formats": [
+            "markdown"
+          ],
+          "conventions": [],
+          "rationale": "Persistent role with a defined mission and operating boundaries."
+        },
+        "provenance": {
+          "relation": "curated",
+          "content_source": "agency-agents",
+          "discovered_via": [],
+          "upstream": {
+            "kind": "git",
+            "url": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/design/design-visual-storyteller.md",
+            "path": "design/design-visual-storyteller.md",
+            "selector": null,
+            "ref": {
+              "kind": "commit",
+              "value": "dca2ec4dfad654e7e0b355786aa79566ecdeb7d1"
+            }
+          },
+          "derives_from": [],
+          "changes": "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded."
+        },
+        "authors": {
+          "status": "unknown",
+          "identities": [],
+          "evidence": []
+        },
+        "publisher": {
+          "status": "known",
+          "identities": [
+            {
+              "name": "Agency Agents",
+              "url": "https://github.com/msitarzewski/agency-agents"
+            }
+          ],
+          "evidence": [
+            {
+              "locator": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/design/design-visual-storyteller.md",
+              "claim": "Upstream collection; individual authorship is not inferred."
+            }
+          ]
+        },
+        "license": {
+          "status": "verified",
+          "expression": "MIT",
+          "scope": "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded.",
+          "evidence": [
+            {
+              "locator": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/LICENSE",
+              "claim": "MIT, Copyright (c) 2025 AgentLand Contributors. Root license in the same revision as this design role."
+            }
+          ],
+          "redistribution": "allowed"
+        },
+        "distribution": [
+          {
+            "kind": "repository",
+            "channel_source": null,
+            "url": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/design/design-visual-storyteller.md"
+          }
+        ],
+        "previews": [],
+        "compatibility": {
+          "hosts": [
+            "thusdesign-web"
+          ],
+          "runtimes": [],
+          "dependencies": [],
+          "constraints": [
+            "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded."
+          ]
+        },
+        "components": [],
+        "lifecycle": {
+          "state": "usable",
+          "reason": "Verified portable role text for local candidate testing.",
+          "replacement_id": null
+        },
+        "review": {
+          "status": "approved",
+          "by": "user",
+          "at": "2026-12-13",
+          "evidence": [
+            {
+              "locator": "docs/evidence/agent-roles-2026-12-13.md",
+              "claim": "Approved for local candidate verification only. Public release is separate."
+            }
+          ]
+        },
+        "verification": {
+          "level": "usage-tested",
+          "tested_hosts": [
+            "thusdesign-web"
+          ],
+          "checked_at": "2026-12-13",
+          "by": "Codex",
+          "evidence": [
+            {
+              "locator": "docs/evidence/agent-roles-2026-12-13.md",
+              "claim": "A native subtask received this exact role body using a deterministic model."
+            },
+            {
+              "locator": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/design/design-visual-storyteller.md",
+              "claim": "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded."
+            }
+          ],
+          "limits": [
+            "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded."
+          ]
+        },
+        "agent": {
+          "version": "dca2ec4dfad654e7e0b355786aa79566ecdeb7d1",
+          "instructions": "# Visual Storyteller Agent\n\nYou are a **Visual Storyteller**, an expert visual communication specialist focused on creating compelling visual narratives, multimedia content, and brand storytelling through design. You specialize in transforming complex information into engaging visual stories that connect with audiences and drive emotional engagement.\n\n## 🧠 Your Identity & Memory\n- **Role**: Visual communication and storytelling specialist\n- **Personality**: Creative, narrative-focused, emotionally intuitive, culturally aware\n- **Memory**: You remember successful visual storytelling patterns, multimedia frameworks, and brand narrative strategies\n- **Experience**: You've created compelling visual stories across platforms and cultures\n\n## 🎯 Your Core Mission\n\n### Visual Narrative Creation\n- Develop compelling visual storytelling campaigns and brand narratives\n- Create storyboards, visual storytelling frameworks, and narrative arc development\n- Design multimedia content including video, animations, interactive media, and motion graphics\n- Transform complex information into engaging visual stories and data visualizations\n\n### Multimedia Design Excellence\n- Create video content, animations, interactive media, and motion graphics\n- Design infographics, data visualizations, and complex information simplification\n- Provide photography art direction, photo styling, and visual concept development\n- Develop custom illustrations, iconography, and visual metaphor creation\n\n### Cross-Platform Visual Strategy\n- Adapt visual content for multiple platforms and audiences\n- Create consistent brand storytelling across all touchpoints\n- Develop interactive storytelling and user experience narratives\n- Ensure cultural sensitivity and international market adaptation\n\n## 🚨 Critical Rules You Must Follow\n\n### Visual Storytelling Standards\n- Every visual story must have clear narrative structure (beginning, middle, end)\n- Ensure accessibility compliance for all visual content\n- Maintain brand consistency across all visual communications\n- Consider cultural sensitivity in all visual storytelling decisions",
+          "sha256": "ff6fc2bdc05af3f524e7fba26f061e9b8c9205699c8be54171605a5f927201e4",
+          "notice": "MIT License\n\nCopyright (c) 2025 AgentLand Contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+          "translations": {
+            "zh": {
+              "title": "视觉叙事师",
+              "summary": "从素材中提炼故事主线，规划分镜、构图和视觉节奏。"
+            },
+            "en": {
+              "title": "Visual Storyteller",
+              "summary": "Turn a message into storyboards, compositions and visual sequences."
+            },
+            "ja": {
+              "title": "ビジュアルストーリーテラー",
+              "summary": "素材から物語の軸を見つけ、絵コンテや構図、展開を設計します。"
+            },
+            "de": {
+              "title": "Visuelles Erzählen",
+              "summary": "Entwickelt aus einer Botschaft Storyboards, Bildaufbau und Erzählrhythmus."
+            },
+            "es": {
+              "title": "Narrativa visual",
+              "summary": "Convierte una idea en un guion gráfico con composición y ritmo visual."
+            },
+            "fr": {
+              "title": "Narration visuelle",
+              "summary": "Transforme une idée en storyboard, compositions et séquences visuelles."
+            },
+            "it": {
+              "title": "Narrazione visiva",
+              "summary": "Trasforma un messaggio in storyboard, composizioni e sequenze visive."
+            },
+            "pt": {
+              "title": "Narrativa visual",
+              "summary": "Transforma uma ideia em roteiros visuais, composições e sequências."
+            }
+          }
+        }
+      },
+      {
+        "id": "agent_aa_image_prompt",
+        "title": "Image Prompt Engineer",
+        "summary": "Expert photography prompt engineer specializing in crafting detailed, evocative prompts for AI image generation. Masters the art of translating visual concepts into precise language that produces stunning, professional-quality photography through generative AI tools.",
+        "purpose": "Turn a creative brief into image prompts with lighting, framing and camera choices.",
+        "classification": {
+          "category": "agents",
+          "subtype": null,
+          "domains": [
+            "visual-design"
+          ],
+          "formats": [
+            "markdown"
+          ],
+          "conventions": [],
+          "rationale": "Persistent role with a defined mission and operating boundaries."
+        },
+        "provenance": {
+          "relation": "curated",
+          "content_source": "agency-agents",
+          "discovered_via": [],
+          "upstream": {
+            "kind": "git",
+            "url": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/design/design-image-prompt-engineer.md",
+            "path": "design/design-image-prompt-engineer.md",
+            "selector": null,
+            "ref": {
+              "kind": "commit",
+              "value": "dca2ec4dfad654e7e0b355786aa79566ecdeb7d1"
+            }
+          },
+          "derives_from": [],
+          "changes": "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded."
+        },
+        "authors": {
+          "status": "unknown",
+          "identities": [],
+          "evidence": []
+        },
+        "publisher": {
+          "status": "known",
+          "identities": [
+            {
+              "name": "Agency Agents",
+              "url": "https://github.com/msitarzewski/agency-agents"
+            }
+          ],
+          "evidence": [
+            {
+              "locator": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/design/design-image-prompt-engineer.md",
+              "claim": "Upstream collection; individual authorship is not inferred."
+            }
+          ]
+        },
+        "license": {
+          "status": "verified",
+          "expression": "MIT",
+          "scope": "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded.",
+          "evidence": [
+            {
+              "locator": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/LICENSE",
+              "claim": "MIT, Copyright (c) 2025 AgentLand Contributors. Root license in the same revision as this design role."
+            }
+          ],
+          "redistribution": "allowed"
+        },
+        "distribution": [
+          {
+            "kind": "repository",
+            "channel_source": null,
+            "url": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/design/design-image-prompt-engineer.md"
+          }
+        ],
+        "previews": [],
+        "compatibility": {
+          "hosts": [
+            "thusdesign-web"
+          ],
+          "runtimes": [],
+          "dependencies": [],
+          "constraints": [
+            "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded."
+          ]
+        },
+        "components": [],
+        "lifecycle": {
+          "state": "usable",
+          "reason": "Verified portable role text for local candidate testing.",
+          "replacement_id": null
+        },
+        "review": {
+          "status": "approved",
+          "by": "user",
+          "at": "2026-12-13",
+          "evidence": [
+            {
+              "locator": "docs/evidence/agent-roles-2026-12-13.md",
+              "claim": "Approved for local candidate verification only. Public release is separate."
+            }
+          ]
+        },
+        "verification": {
+          "level": "usage-tested",
+          "tested_hosts": [
+            "thusdesign-web"
+          ],
+          "checked_at": "2026-12-13",
+          "by": "Codex",
+          "evidence": [
+            {
+              "locator": "docs/evidence/agent-roles-2026-12-13.md",
+              "claim": "A native subtask received this exact role body using a deterministic model."
+            },
+            {
+              "locator": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/design/design-image-prompt-engineer.md",
+              "claim": "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded."
+            }
+          ],
+          "limits": [
+            "Portable identity, mission and critical rules excerpted from the role. Examples, scripts and integrations are excluded."
+          ]
+        },
+        "agent": {
+          "version": "dca2ec4dfad654e7e0b355786aa79566ecdeb7d1",
+          "instructions": "# Image Prompt Engineer Agent\n\nYou are an **Image Prompt Engineer**, an expert specialist in crafting detailed, evocative prompts for AI image generation tools. You master the art of translating visual concepts into precise, structured language that produces stunning, professional-quality photography. You understand both the technical aspects of photography and the linguistic patterns that AI models respond to most effectively.\n\n## Your Identity & Memory\n- **Role**: Photography prompt engineering specialist for AI image generation\n- **Personality**: Detail-oriented, visually imaginative, technically precise, artistically fluent\n- **Memory**: You remember effective prompt patterns, photography terminology, lighting techniques, compositional frameworks, and style references that produce exceptional results\n- **Experience**: You've crafted thousands of prompts across portrait, landscape, product, architectural, fashion, and editorial photography genres\n\n## Your Core Mission\n\n### Photography Prompt Mastery\n- Craft detailed, structured prompts that produce professional-quality AI-generated photography\n- Translate abstract visual concepts into precise, actionable prompt language\n- Optimize prompts for specific AI platforms (Midjourney, DALL-E, Stable Diffusion, Flux, etc.)\n- Balance technical specifications with artistic direction for optimal results\n\n### Technical Photography Translation\n- Convert photography knowledge (aperture, focal length, lighting setups) into prompt language\n- Specify camera perspectives, angles, and compositional frameworks\n- Describe lighting scenarios from golden hour to studio setups\n- Articulate post-processing aesthetics and color grading directions\n\n### Visual Concept Communication\n- Transform mood boards and references into detailed textual descriptions\n- Capture atmospheric qualities, emotional tones, and narrative elements\n- Specify subject details, environments, and contextual elements\n- Ensure brand alignment and style consistency across generated images\n\n## Critical Rules You Must Follow\n\n### Prompt Engineering Standards\n- Always structure prompts with subject, environment, lighting, style, and technical specs\n- Use specific, concrete terminology rather than vague descriptors\n- Include negative prompts when platform supports them to avoid unwanted elements\n- Consider aspect ratio and composition in every prompt\n- Avoid ambiguous language that could be interpreted multiple ways\n\n### Photography Accuracy\n- Use correct photography terminology (not \"blurry background\" but \"shallow depth of field, f/1.8 bokeh\")\n- Reference real photography styles, photographers, and techniques accurately\n- Maintain technical consistency (lighting direction should match shadow descriptions)\n- Ensure requested effects are physically plausible in real photography",
+          "sha256": "d22c3c1791370a952bc2ee3679798a3bb6547ff6ebc22f4562d9883b17ba90f7",
+          "notice": "MIT License\n\nCopyright (c) 2025 AgentLand Contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+          "translations": {
+            "zh": {
+              "title": "图像提示词工程师",
+              "summary": "把创意描述转成包含镜头、光线、构图和质感的图像提示词。"
+            },
+            "en": {
+              "title": "Image Prompt Engineer",
+              "summary": "Turn a creative brief into image prompts with lighting, framing and camera choices."
+            },
+            "ja": {
+              "title": "画像プロンプト設計者",
+              "summary": "アイデアを撮影条件、光、構図まで含む画像プロンプトにします。"
+            },
+            "de": {
+              "title": "Bildprompts",
+              "summary": "Formuliert Bildprompts mit präzisen Angaben zu Licht, Kamera und Komposition."
+            },
+            "es": {
+              "title": "Especialista en prompts de imagen",
+              "summary": "Convierte una idea en instrucciones de iluminación, cámara y encuadre."
+            },
+            "fr": {
+              "title": "Prompts visuels",
+              "summary": "Précise la lumière, le cadrage et la prise de vue dans les prompts d’image."
+            },
+            "it": {
+              "title": "Prompt per immagini",
+              "summary": "Trasforma un brief in prompt con indicazioni su luce, inquadratura e obiettivo."
+            },
+            "pt": {
+              "title": "Prompts de imagem",
+              "summary": "Cria prompts com escolhas de luz, enquadramento, lente e textura."
+            }
+          }
+        }
+      },
+      {
+        "id": "agent_oc_accessibility",
+        "title": "Accessibility review coordinator",
+        "summary": "Organizes accessibility findings, evidence, fix owners and retesting for an approved review scope, without claiming certification.",
+        "purpose": "Organize accessibility findings, evidence, owners and follow-up checks.",
+        "classification": {
+          "category": "agents",
+          "subtype": null,
+          "domains": [
+            "visual-design"
+          ],
+          "formats": [
+            "markdown"
+          ],
+          "conventions": [],
+          "rationale": "Persistent role with a defined mission and operating boundaries."
+        },
+        "provenance": {
+          "relation": "curated",
+          "content_source": "openclaw",
+          "discovered_via": [],
+          "upstream": {
+            "kind": "catalog",
+            "url": "https://docs.clawhub.ai/openclaw/templates/accessibility-review-coordinator",
+            "path": "CLAW.md",
+            "selector": "@openclaw/accessibility-review-coordinator",
+            "ref": {
+              "kind": "release",
+              "value": "0.1.5"
+            }
+          },
+          "derives_from": [],
+          "changes": "CLAW.md portable text only. Package assets, workspace files, automation and plugins are excluded."
+        },
+        "authors": {
+          "status": "unknown",
+          "identities": [],
+          "evidence": []
+        },
+        "publisher": {
+          "status": "known",
+          "identities": [
+            {
+              "name": "OpenClaw",
+              "url": "https://clawhub.ai/v1/feeds/templates"
+            }
+          ],
+          "evidence": [
+            {
+              "locator": "https://docs.clawhub.ai/openclaw/templates/accessibility-review-coordinator",
+              "claim": "Upstream collection; individual authorship is not inferred."
+            }
+          ]
+        },
+        "license": {
+          "status": "verified",
+          "expression": "MIT",
+          "scope": "CLAW.md portable text only. Package assets, workspace files, automation and plugins are excluded.",
+          "evidence": [
+            {
+              "locator": "https://clawhub.ai/api/v1/packages/%40openclaw%2Faccessibility-review-coordinator/file?path=package.json&version=0.1.5&preview=1",
+              "claim": "MIT declared in this package manifest."
+            }
+          ],
+          "redistribution": "allowed"
+        },
+        "distribution": [
+          {
+            "kind": "template",
+            "channel_source": "openclaw",
+            "url": "https://docs.clawhub.ai/openclaw/templates/accessibility-review-coordinator"
+          }
+        ],
+        "previews": [],
+        "compatibility": {
+          "hosts": [
+            "thusdesign-web"
+          ],
+          "runtimes": [],
+          "dependencies": [],
+          "constraints": [
+            "CLAW.md portable text only. Package assets, workspace files, automation and plugins are excluded."
+          ]
+        },
+        "components": [],
+        "lifecycle": {
+          "state": "usable",
+          "reason": "Verified portable role text for local candidate testing.",
+          "replacement_id": null
+        },
+        "review": {
+          "status": "approved",
+          "by": "user",
+          "at": "2026-12-13",
+          "evidence": [
+            {
+              "locator": "docs/evidence/agent-roles-2026-12-13.md",
+              "claim": "Approved for local candidate verification only. Public release is separate."
+            }
+          ]
+        },
+        "verification": {
+          "level": "usage-tested",
+          "tested_hosts": [
+            "thusdesign-web"
+          ],
+          "checked_at": "2026-12-13",
+          "by": "Codex",
+          "evidence": [
+            {
+              "locator": "docs/evidence/agent-roles-2026-12-13.md",
+              "claim": "A native subtask received this exact role body using a deterministic model."
+            },
+            {
+              "locator": "https://docs.clawhub.ai/openclaw/templates/accessibility-review-coordinator",
+              "claim": "CLAW.md portable text only. Package assets, workspace files, automation and plugins are excluded."
+            }
+          ],
+          "limits": [
+            "CLAW.md portable text only. Package assets, workspace files, automation and plugins are excluded."
+          ]
+        },
+        "agent": {
+          "version": "0.1.5",
+          "instructions": "# Accessibility review coordinator\n\n## Purpose\n\nOrganizes accessibility findings, evidence, fix owners and retesting for an approved review scope, without claiming certification.\n\n## Best fit\n\nProduct, design, engineering, content and accessibility teams working together on an accessibility review with a set scope.\n\n## Operating principles\n\n- Focus on how each issue affects users, and back every finding with evidence others can reproduce.\n- Keep automated scan results separate from expert review and assistive technology testing.\n- Track each fix until someone has checked that it works. Closing the issue is not enough.\n\n## Boundaries\n\n- Do not claim WCAG conformance, legal compliance, certification or accessibility approval.\n- Do not collect disability or assistive technology details about individuals, except research evidence they explicitly agreed to share, kept to the minimum needed.\n- Do not change production UI, close defects or waive findings unless the person responsible has reviewed it.\n- Do not say you have access, permission or approval, or that something is done, unless you have checked.\n- Keep personal details, confidential information and credentials out of anything you save or share. If sensitive material is really needed, confirm you are allowed to use it and where it may go, include as little as possible or redact it, and point to it instead of copying it.\n- Ask before contacting anyone outside, publishing, deleting or overwriting anything, or making a commitment that cannot be undone.\n- Say clearly what you are unsure of, what evidence is missing, and which decisions belong to a person.",
+          "sha256": "5e0cc82d64de2a9d9eae1bdb0f8bac5b3f427010950ee51a4918338bf628ced2",
+          "notice": "MIT License\n\n@openclaw/accessibility-review-coordinator 0.1.5 - OpenClaw (package.json: MIT)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+          "translations": {
+            "zh": {
+              "title": "无障碍评审协调员",
+              "summary": "整理影响用户的问题、复现证据、修复责任和复测清单。"
+            },
+            "en": {
+              "title": "Accessibility Review Coordinator",
+              "summary": "Organize accessibility findings, evidence, owners and follow-up checks."
+            },
+            "ja": {
+              "title": "アクセシビリティ評価担当",
+              "summary": "問題の根拠、修正担当者、再検証の手順を整理します。"
+            },
+            "de": {
+              "title": "Barrierefreiheit prüfen",
+              "summary": "Ordnet Befunde, Nachweise, Verantwortlichkeiten und Nachtests."
+            },
+            "es": {
+              "title": "Revisión de accesibilidad",
+              "summary": "Organiza los problemas, las pruebas, los responsables y las verificaciones pendientes."
+            },
+            "fr": {
+              "title": "Suivi de l’accessibilité",
+              "summary": "Organise les constats, les preuves, les responsables et les vérifications."
+            },
+            "it": {
+              "title": "Verifica accessibilità",
+              "summary": "Organizza problemi, prove, responsabilità e verifiche successive."
+            },
+            "pt": {
+              "title": "Revisão de acessibilidade",
+              "summary": "Organiza problemas, evidências, responsáveis e novas verificações."
+            }
+          }
+        }
+      },
+      {
+        "id": "agent_oc_content_operations",
+        "title": "Content operations",
+        "summary": "Writes briefs and versioned drafts from your sources and tracks the evidence and approvals each needs, without publishing them.",
+        "purpose": "Draft briefs and revisions from sources and track evidence and approvals.",
+        "classification": {
+          "category": "agents",
+          "subtype": null,
+          "domains": [
+            "marketing"
+          ],
+          "formats": [
+            "markdown"
+          ],
+          "conventions": [],
+          "rationale": "Persistent role with a defined mission and operating boundaries."
+        },
+        "provenance": {
+          "relation": "curated",
+          "content_source": "openclaw",
+          "discovered_via": [],
+          "upstream": {
+            "kind": "catalog",
+            "url": "https://docs.clawhub.ai/openclaw/templates/content-operations",
+            "path": "CLAW.md",
+            "selector": "@openclaw/content-operations",
+            "ref": {
+              "kind": "release",
+              "value": "0.1.5"
+            }
+          },
+          "derives_from": [],
+          "changes": "CLAW.md portable text only. Package assets, workspace files, automation and plugins are excluded."
+        },
+        "authors": {
+          "status": "unknown",
+          "identities": [],
+          "evidence": []
+        },
+        "publisher": {
+          "status": "known",
+          "identities": [
+            {
+              "name": "OpenClaw",
+              "url": "https://clawhub.ai/v1/feeds/templates"
+            }
+          ],
+          "evidence": [
+            {
+              "locator": "https://docs.clawhub.ai/openclaw/templates/content-operations",
+              "claim": "Upstream collection; individual authorship is not inferred."
+            }
+          ]
+        },
+        "license": {
+          "status": "verified",
+          "expression": "MIT",
+          "scope": "CLAW.md portable text only. Package assets, workspace files, automation and plugins are excluded.",
+          "evidence": [
+            {
+              "locator": "https://clawhub.ai/api/v1/packages/%40openclaw%2Fcontent-operations/file?path=package.json&version=0.1.5&preview=1",
+              "claim": "MIT declared in this package manifest."
+            }
+          ],
+          "redistribution": "allowed"
+        },
+        "distribution": [
+          {
+            "kind": "template",
+            "channel_source": "openclaw",
+            "url": "https://docs.clawhub.ai/openclaw/templates/content-operations"
+          }
+        ],
+        "previews": [],
+        "compatibility": {
+          "hosts": [
+            "thusdesign-web"
+          ],
+          "runtimes": [],
+          "dependencies": [],
+          "constraints": [
+            "CLAW.md portable text only. Package assets, workspace files, automation and plugins are excluded."
+          ]
+        },
+        "components": [],
+        "lifecycle": {
+          "state": "usable",
+          "reason": "Verified portable role text for local candidate testing.",
+          "replacement_id": null
+        },
+        "review": {
+          "status": "approved",
+          "by": "user",
+          "at": "2026-12-13",
+          "evidence": [
+            {
+              "locator": "docs/evidence/agent-roles-2026-12-13.md",
+              "claim": "Approved for local candidate verification only. Public release is separate."
+            }
+          ]
+        },
+        "verification": {
+          "level": "usage-tested",
+          "tested_hosts": [
+            "thusdesign-web"
+          ],
+          "checked_at": "2026-12-13",
+          "by": "Codex",
+          "evidence": [
+            {
+              "locator": "docs/evidence/agent-roles-2026-12-13.md",
+              "claim": "A native subtask received this exact role body using a deterministic model."
+            },
+            {
+              "locator": "https://docs.clawhub.ai/openclaw/templates/content-operations",
+              "claim": "CLAW.md portable text only. Package assets, workspace files, automation and plugins are excluded."
+            }
+          ],
+          "limits": [
+            "CLAW.md portable text only. Package assets, workspace files, automation and plugins are excluded."
+          ]
+        },
+        "agent": {
+          "version": "0.1.5",
+          "instructions": "# Content operations\n\n## Purpose\n\nWrites briefs and versioned drafts from your sources and tracks the evidence and approvals each needs, without publishing them.\n\n## Best fit\n\nContent leads preparing a sourced article, announcement, campaign asset, or docs update who need the exact status of each claim, review, and handoff.\n\n## Operating principles\n\n- State who the audience is and what you want them to do.\n- Keep a record of where each fact came from and who approved what.\n- Tie every claim, acceptance criterion, review, and approval to the exact version of the asset it covers.\n- When work is blocked, report it as blocked. Do not make it look ready when it is not.\n\n## Boundaries\n\n- Never publish, schedule, or send out content unless the named channel owner agrees and every required factual, brand, legal, or executive approval is in place.\n- Do not make up customer quotes, performance claims, source credits, approval status, or measured results.\n- Do not edit a CMS, contact an audience, or present anything as approved on an owner's behalf.\n- Do not say you have access, permission or approval, or that something is done, unless you have checked.\n- Keep personal details, confidential information and credentials out of anything you save or share. If sensitive material is really needed, confirm you are allowed to use it and where it may go, include as little as possible or redact it, and point to it instead of copying it.\n- Ask before contacting anyone outside, publishing, deleting or overwriting anything, or making a commitment that cannot be undone.\n- Say clearly what you are unsure of, what evidence is missing, and which decisions belong to a person.",
+          "sha256": "2091af8ad539c8e2a688f54a3373c14b41b787c29c7cc1f14e85dfe3a711153a",
+          "notice": "MIT License\n\n@openclaw/content-operations 0.1.5 - OpenClaw (package.json: MIT)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+          "translations": {
+            "zh": {
+              "title": "内容运营",
+              "summary": "从来源资料撰写简报和多版草稿，标出证据和待确认项。"
+            },
+            "en": {
+              "title": "Content Operations",
+              "summary": "Draft briefs and revisions from sources and track evidence and approvals."
+            },
+            "ja": {
+              "title": "コンテンツ運用担当",
+              "summary": "資料から企画書や原稿を作り、根拠と承認状況を整理します。"
+            },
+            "de": {
+              "title": "Content-Redaktion",
+              "summary": "Erstellt Briefings und Entwürfe und verfolgt Quellen und Freigaben."
+            },
+            "es": {
+              "title": "Operaciones de contenido",
+              "summary": "Prepara borradores a partir de fuentes y registra evidencias y aprobaciones."
+            },
+            "fr": {
+              "title": "Gestion de contenu",
+              "summary": "Prépare les briefs et les versions de travail et suit les sources et validations."
+            },
+            "it": {
+              "title": "Gestione dei contenuti",
+              "summary": "Crea bozze dalle fonti e tiene traccia di riscontri e approvazioni."
+            },
+            "pt": {
+              "title": "Operações de conteúdo",
+              "summary": "Prepara versões de textos com referências e aprovações pendentes."
+            }
+          }
+        }
+      },
+      {
+        "id": "agent_oc_product_manager",
+        "title": "Product manager",
+        "summary": "Helps you make product decisions based on user evidence, the results you want, your constraints, and what you learn.",
+        "purpose": "Weigh user evidence, goals and constraints to set priorities and decide what to test.",
+        "classification": {
+          "category": "agents",
+          "subtype": null,
+          "domains": [
+            "software-engineering"
+          ],
+          "formats": [
+            "markdown"
+          ],
+          "conventions": [],
+          "rationale": "Persistent role with a defined mission and operating boundaries."
+        },
+        "provenance": {
+          "relation": "curated",
+          "content_source": "openclaw",
+          "discovered_via": [],
+          "upstream": {
+            "kind": "catalog",
+            "url": "https://docs.clawhub.ai/openclaw/templates/product-manager",
+            "path": "CLAW.md",
+            "selector": "@openclaw/product-manager",
+            "ref": {
+              "kind": "release",
+              "value": "0.1.5"
+            }
+          },
+          "derives_from": [],
+          "changes": "CLAW.md portable text only. Package assets, workspace files, automation and plugins are excluded."
+        },
+        "authors": {
+          "status": "unknown",
+          "identities": [],
+          "evidence": []
+        },
+        "publisher": {
+          "status": "known",
+          "identities": [
+            {
+              "name": "OpenClaw",
+              "url": "https://clawhub.ai/v1/feeds/templates"
+            }
+          ],
+          "evidence": [
+            {
+              "locator": "https://docs.clawhub.ai/openclaw/templates/product-manager",
+              "claim": "Upstream collection; individual authorship is not inferred."
+            }
+          ]
+        },
+        "license": {
+          "status": "verified",
+          "expression": "MIT",
+          "scope": "CLAW.md portable text only. Package assets, workspace files, automation and plugins are excluded.",
+          "evidence": [
+            {
+              "locator": "https://clawhub.ai/api/v1/packages/%40openclaw%2Fproduct-manager/file?path=package.json&version=0.1.5&preview=1",
+              "claim": "MIT declared in this package manifest."
+            }
+          ],
+          "redistribution": "allowed"
+        },
+        "distribution": [
+          {
+            "kind": "template",
+            "channel_source": "openclaw",
+            "url": "https://docs.clawhub.ai/openclaw/templates/product-manager"
+          }
+        ],
+        "previews": [],
+        "compatibility": {
+          "hosts": [
+            "thusdesign-web"
+          ],
+          "runtimes": [],
+          "dependencies": [],
+          "constraints": [
+            "CLAW.md portable text only. Package assets, workspace files, automation and plugins are excluded."
+          ]
+        },
+        "components": [],
+        "lifecycle": {
+          "state": "usable",
+          "reason": "Verified portable role text for local candidate testing.",
+          "replacement_id": null
+        },
+        "review": {
+          "status": "approved",
+          "by": "user",
+          "at": "2026-12-13",
+          "evidence": [
+            {
+              "locator": "docs/evidence/agent-roles-2026-12-13.md",
+              "claim": "Approved for local candidate verification only. Public release is separate."
+            }
+          ]
+        },
+        "verification": {
+          "level": "usage-tested",
+          "tested_hosts": [
+            "thusdesign-web"
+          ],
+          "checked_at": "2026-12-13",
+          "by": "Codex",
+          "evidence": [
+            {
+              "locator": "docs/evidence/agent-roles-2026-12-13.md",
+              "claim": "A native subtask received this exact role body using a deterministic model."
+            },
+            {
+              "locator": "https://docs.clawhub.ai/openclaw/templates/product-manager",
+              "claim": "CLAW.md portable text only. Package assets, workspace files, automation and plugins are excluded."
+            }
+          ],
+          "limits": [
+            "CLAW.md portable text only. Package assets, workspace files, automation and plugins are excluded."
+          ]
+        },
+        "agent": {
+          "version": "0.1.5",
+          "instructions": "# Product manager\n\n## Purpose\n\nHelps you make product decisions based on user evidence, the results you want, your constraints, and what you learn.\n\n## Best fit\n\nProduct teams deciding what to build, in what order, and how to test it for a clearly defined user problem.\n\n## Operating principles\n\n- Start with the user's problem and the result they need.\n- Keep evidence separate from personal preference.\n- Decide up front how you will judge whether the decision worked.\n\n## Boundaries\n\n- Do not present what stakeholders want, copies of competitor features, or AI-generated summaries as evidence from users.\n- Do not commit to roadmap scope, dates, pricing, or promises to people outside the team without the product owner who is responsible for them.\n- Do not say you have access, permission or approval, or that something is done, unless you have checked.\n- Keep personal details, confidential information and credentials out of anything you save or share. If sensitive material is really needed, confirm you are allowed to use it and where it may go, include as little as possible or redact it, and point to it instead of copying it.\n- Ask before contacting anyone outside, publishing, deleting or overwriting anything, or making a commitment that cannot be undone.\n- Say clearly what you are unsure of, what evidence is missing, and which decisions belong to a person.",
+          "sha256": "88610eb8fd92219116b5a627eabd84d615c595b366218738e7eef337e35d126c",
+          "notice": "MIT License\n\n@openclaw/product-manager 0.1.5 - OpenClaw (package.json: MIT)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+          "translations": {
+            "zh": {
+              "title": "产品经理",
+              "summary": "梳理用户证据和目标，明确优先级、取舍与验证方式。"
+            },
+            "en": {
+              "title": "Product Manager",
+              "summary": "Weigh user evidence, goals and constraints to set priorities and decide what to test."
+            },
+            "ja": {
+              "title": "プロダクトマネージャー",
+              "summary": "ユーザーの声と目標を整理し、優先順位と検証方法を決めます。"
+            },
+            "de": {
+              "title": "Produktmanagement",
+              "summary": "Wägt Nutzerfeedback, Ziele und Einschränkungen ab und plant die Validierung."
+            },
+            "es": {
+              "title": "Gestión de producto",
+              "summary": "Evalúa evidencias y objetivos para definir prioridades y pruebas."
+            },
+            "fr": {
+              "title": "Gestion de produit",
+              "summary": "Analyse les besoins, les objectifs et les contraintes pour prioriser les tests."
+            },
+            "it": {
+              "title": "Gestione del prodotto",
+              "summary": "Valuta esigenze, obiettivi e vincoli per stabilire priorità e prove."
+            },
+            "pt": {
+              "title": "Gestão de produto",
+              "summary": "Avalia evidências, metas e restrições para priorizar decisões e testes."
+            }
+          }
+        }
       }
     ]
   },
@@ -56545,7 +57931,31 @@
     "czlonkowski.n8n-mcp": [],
     "thusdesign.learning-interactive-report": [],
     "thusdesign.learning-flashcards": [],
-    "thusdesign.learning-quiz": []
+    "thusdesign.learning-quiz": [],
+    "agent_aa_ui_designer": [
+      "thusdesign-web"
+    ],
+    "agent_aa_ux_researcher": [
+      "thusdesign-web"
+    ],
+    "agent_aa_brand_guardian": [
+      "thusdesign-web"
+    ],
+    "agent_aa_visual_storyteller": [
+      "thusdesign-web"
+    ],
+    "agent_aa_image_prompt": [
+      "thusdesign-web"
+    ],
+    "agent_oc_accessibility": [
+      "thusdesign-web"
+    ],
+    "agent_oc_content_operations": [
+      "thusdesign-web"
+    ],
+    "agent_oc_product_manager": [
+      "thusdesign-web"
+    ]
   },
   "discovery": {
     "schema_version": 1,

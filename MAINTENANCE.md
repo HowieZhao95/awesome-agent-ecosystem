@@ -5,7 +5,8 @@
 ## 当前执行范围
 
 - `.github/workflows/weekly-sync.yml` 只跟踪已登记且 cadence=weekly 的受控来源，走 `bot/weekly-sync` 来源差异 PR。历史市场/注册表导入和 stars 刷新脚本保留手动入口，不在 P0 定时链路里扫描开放来源或修改历史队列。
-- OpenDesign、Remotion 的选定范围由 `scripts/auto-source-sync.py` 在 `weekly-sync` 中解析最新 main commit、下载固定 SHA 归档、复用来源快照工具并写入 review-only 候选证据；weekly workflow 通过 PR 提交差异。它不修改资源正本、不自动晋级或覆盖 baseline；失败不覆盖旧候选。受限 ThusDesign 内容不被采集。其他来源的 `cadence: manual` 仍只走人工来源工具。
+- 每周一北京时间 09:00，沿用 `bot/weekly-sync` 汇总 OpenDesign、Remotion、Agency Agents 和 OpenClaw。仅有变化才创建或更新 PR。抓取或完整性检查失败时保留上一份有效结果。
+- Agent 周报只记录版本、文件摘要和检查结果。先看 [逐项审核步骤](docs/source-tools.md#agent-roles)，核实署名、许可、依赖、八语文案和实际宿主使用证据，再单独批准上架。合并周报不会替换已发布的角色，也不会写入用户的项目副本。
 - `scripts/validate.py` 校验新分类、来源和具体记录契约；`scripts/validate-discovery.py` 校验旧发现队列。
 - `scripts/build.py` 从三份 YAML 正本生成 README、`site/data.js` 和 `site/catalog.json`；生成可重复，不把运行时校验或用户审核状态补为已通过。
 - `scripts/update-stars.py` 仍按仓库去重、ETag 请求和显式 API 失败策略刷新历史发现热度；仓库热度不代表单资源采用度或质量验证。
@@ -43,24 +44,7 @@ npm run check:host
 
 `main` 分支保护要求 status check **`validate`**（来自 `.github/workflows/quality-gate.yml`）。未绿勾不得 merge。
 
-### 根因
-
-`weekly-sync.yml` 用 `peter-evans/create-pull-request` 开 PR。当 token 回落到默认 `github.token`（`GITHUB_TOKEN`）时，PR 作者是 `github-actions[bot]`。GitHub 安全策略下，**由 `GITHUB_TOKEN` 创建的 PR 不会再触发同仓 `pull_request` workflow**，于是 `quality-gate` / `validate` 缺席，保护规则卡住（见已合并的 weekly sync PR 处理过程）。
-
-### 推荐配置
-
-1. 在仓库 Actions secrets 配置 **`GH_TOKEN`**：使用 **非** `GITHUB_TOKEN` 的 fine-grained PAT（或 classic PAT），权限至少 `contents: write`、`pull-requests: write`，主体为维护者账号或专用 bot 用户。
-2. `weekly-sync.yml` 已写 `secrets.GH_TOKEN || github.token`：有有效 `GH_TOKEN` 时，weekly PR 以该用户身份创建，`pull_request` 会正常触发 `quality-gate`。
-3. **保持** `main` 上 required check `validate`；不要为 bot 关掉。
-4. **不要**用 `pull_request_target` 跑目录校验（密钥面过大）。
-
-### 兜底操作
-
-若 PR 作者仍是 `github-actions[bot]` 且 Checks 无 `validate`：维护者对该 PR **Close → Reopen**（或推一个空 commit）以人工身份重触发 `quality-gate`，确认绿勾后再 merge。无绿勾不 merge。
-
-### 验收
-
-下次 `weekly-sync` 或手动 `workflow_dispatch` 后：打开的 `bot/weekly-sync` PR 应自动出现 `quality-gate` / `validate`；作者不应再是仅因默认 token 导致的 `github-actions[bot]`（若仍是 bot，说明 `GH_TOKEN` 未生效或未配置）。
+工作流只在创建 PR 的步骤尝试使用已有的 `GH_TOKEN`。定时抓取不使用该凭据。按 GitHub 的 [工作流令牌规则](https://docs.github.com/en/actions/concepts/security/github_token)，回退到内置令牌时，PR 检查可能需要写入者批准运行。先检查 PR 上的提示并批准检查。若没有 `validate`，请由维护者重新打开 PR 触发检查。保留 main 的分支保护，不使用 `pull_request_target` 运行候选代码。
 
 ## 既有 PR 迁移注意
 

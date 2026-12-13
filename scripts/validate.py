@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Validate the draft v3 public catalog without mutating its source files."""
 import argparse
+import hashlib
 import json
 import re
 import sys
@@ -171,6 +172,29 @@ def _profile_file_errors(resource_id, profile_name, profile, allowed_roles, upst
 
 def _resource_profile_errors(resource_id, item, category, upstream):
     errors = []
+    if category == "agents" or "agent" in item:
+        role = item.get("agent")
+        where = f"resources.{resource_id}.agent"
+        if category != "agents" or not isinstance(role, dict):
+            return [f"{where}: requires an agent profile on an Agent resource"]
+        required = {"version", "instructions", "sha256", "notice", "translations"}
+        if set(role) != required:
+            errors.append(f"{where}: invalid profile fields")
+        body = role.get("instructions")
+        if (not isinstance(body, str) or not body.strip() or len(body.encode()) > 16384
+                or hashlib.sha256(body.encode()).hexdigest() != role.get("sha256")):
+            errors.append(f"{where}: invalid instructions digest or length")
+        for key in ("notice", "version"):
+            if not isinstance(role.get(key), str) or not role[key].strip():
+                errors.append(f"{where}: missing {key}")
+        translations = role.get("translations")
+        if not isinstance(translations, dict) or not translations:
+            errors.append(f"{where}: missing translations")
+        else:
+            for locale, copy in translations.items():
+                if (not isinstance(copy, dict) or set(copy) != {"title", "summary"}
+                        or not all(isinstance(v, str) and v.strip() for v in copy.values())):
+                    errors.append(f"{where}: invalid localized fields for {locale}")
     if "template" in item:
         if category != "templates":
             errors.append(f"resources.{resource_id}.template: only templates may declare this profile")
@@ -221,8 +245,8 @@ def validate_data(categories_doc, sources_doc, resources_doc):
 
     category_list = categories_doc.get("categories")
     categories = _ids(category_list, "categories", errors)
-    if len(categories) != 5:
-        errors.append("categories: phase-1 taxonomy must define five primary categories")
+    if set(categories) != {"templates", "design-systems", "skills", "prompts", "plugins", "agents"}:
+        errors.append("categories: expected all six primary categories")
 
     subtype_ids = {}
     for cid, cat in categories.items():
@@ -230,7 +254,7 @@ def validate_data(categories_doc, sources_doc, resources_doc):
     for cid, expected_count in (("templates", 7), ("prompts", 3)):
         if len(subtype_ids.get(cid, set())) != expected_count:
             errors.append(f"categories.{cid}: expected {expected_count} subtypes")
-    for cid in ("design-systems", "skills", "plugins"):
+    for cid in ("design-systems", "skills", "plugins", "agents"):
         if subtype_ids.get(cid):
             errors.append(f"categories.{cid}: must not define subtypes")
 
@@ -453,6 +477,30 @@ def validate_data(categories_doc, sources_doc, resources_doc):
     return errors
 
 
+def validate_agent_pins(roles, pins):
+    """Bind each approved public ID to exactly one immutable upstream identity."""
+    if set(pins) != set(roles):
+        return ["manifest and agent identities disagree"]
+    errors, identities = [], set()
+    for key, row in roles.items():
+        role, pin = row["agent"], pins[key]
+        source = row["provenance"]["content_source"]
+        upstream = row["provenance"]["upstream"]
+        identity = (source, pin.get("package") or pin.get("path"))
+        digests = ["fileSha256", "licenseSha256"]
+        if source == "openclaw":
+            digests.append("packageSha256")
+        if (identity in identities or pin.get("source") != source
+                or pin.get("path") != upstream.get("path")
+                or pin.get("package") != upstream.get("selector")
+                or pin.get("version") != upstream["ref"]["value"] or pin.get("version") != role.get("version")
+                or pin.get("instructionsSha256") != role.get("sha256")
+                or any(not re.fullmatch("[0-9a-f]{64}", pin.get(k, "")) for k in digests)):
+            errors.append(f"manifest and agent source disagree: {key}")
+        identities.add(identity)
+    return errors
+
+
 def validate_catalog(root=ROOT):
     root = Path(root)
     errors = []
@@ -460,11 +508,13 @@ def validate_catalog(root=ROOT):
     if errors:
         return errors
     errors = validate_data(*docs)
+    agents = {r["id"]: r for r in docs[2].get("resources", []) if isinstance(r.get("agent"), dict)}
     manifest_path = root / "data/catalog-manifest.json"
     if manifest_path.exists():
         from source_tools.core import validate_catalog_manifest
         try:
             manifest = json.loads(manifest_path.read_text())
+            errors.extend(validate_agent_pins(agents, manifest.get("agents", {})))
             source_id = manifest.get("source_id", "")
             if not isinstance(source_id, str) or not IDENTIFIER.fullmatch(source_id):
                 raise ValueError("invalid manifest source identity")
@@ -474,6 +524,8 @@ def validate_catalog(root=ROOT):
                 errors.append("catalog manifest resource must exist in the catalog")
         except (OSError, ValueError, KeyError, TypeError, AttributeError) as exc:
             errors.append(f"catalog manifest cannot be verified: {type(exc).__name__}")
+    elif agents:
+        errors.append("agent profiles require a pinned manifest")
     return errors
 
 
