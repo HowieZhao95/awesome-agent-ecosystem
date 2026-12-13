@@ -1,0 +1,3922 @@
+{
+  "diff": {
+    "changes": [
+      {
+        "kind": "added",
+        "path": "academic/academic-anthropologist.md"
+      },
+      {
+        "kind": "added",
+        "path": "academic/academic-geographer.md"
+      },
+      {
+        "kind": "added",
+        "path": "academic/academic-historian.md"
+      },
+      {
+        "kind": "added",
+        "path": "academic/academic-narratologist.md"
+      },
+      {
+        "kind": "added",
+        "path": "academic/academic-psychologist.md"
+      },
+      {
+        "kind": "added",
+        "path": "academic/academic-statistician.md"
+      },
+      {
+        "kind": "added",
+        "path": "design/design-inclusive-visuals-specialist.md"
+      },
+      {
+        "kind": "added",
+        "path": "design/design-persona-walkthrough.md"
+      },
+      {
+        "kind": "added",
+        "path": "design/design-ui-finish-gate-reviewer.md"
+      },
+      {
+        "kind": "added",
+        "path": "design/design-ux-architect.md"
+      },
+      {
+        "kind": "added",
+        "path": "design/design-whimsy-injector.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-ai-data-remediation-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-ai-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-api-platform-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-ats-validator-architect.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-autonomous-optimization-architect.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-backend-architect.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-china-network-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-cms-developer.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-code-reviewer.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-codebase-onboarding-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-data-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-data-visualization-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-database-optimizer.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-database-reliability-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-desktop-app-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-developer-tooling-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-devops-automator.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-drupal-performance.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-drupal-shopping-cart.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-electrical-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-email-intelligence-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-embedded-firmware-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-feishu-integration-developer.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-filament-optimization-specialist.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-finops-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-frontend-developer.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-gaussdb-expert.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-git-workflow-master.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-i18n-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-identity-access-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-incident-response-commander.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-iot-fleet-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-it-service-manager.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-knowledge-graph-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-llm-post-training-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-minimal-change-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-mobile-app-builder.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-mobile-release-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-multi-agent-systems-architect.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-network-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-orgscript-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-payments-billing-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-pdf-engine-architect.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-platform-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-privacy-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-prompt-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-rag-pipeline-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-rapid-prototyper.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-realtime-collaboration-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-rust-refactoring-specialist.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-search-relevance-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-section-508-specialist.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-senior-developer.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-servicenow-developer-mentor.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-software-architect.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-solidity-smart-contract-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-sre.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-technical-writer.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-universal-document-compiler.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-uswds-developer.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-video-streaming-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-voice-ai-integration-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-webassembly-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-wechat-mini-program-developer.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-wordpress-performance.md"
+      },
+      {
+        "kind": "added",
+        "path": "engineering/engineering-wordpress-shopping-cart.md"
+      },
+      {
+        "kind": "added",
+        "path": "finance/finance-bookkeeper-controller.md"
+      },
+      {
+        "kind": "added",
+        "path": "finance/finance-financial-analyst.md"
+      },
+      {
+        "kind": "added",
+        "path": "finance/finance-fpa-analyst.md"
+      },
+      {
+        "kind": "added",
+        "path": "finance/finance-investment-researcher.md"
+      },
+      {
+        "kind": "added",
+        "path": "finance/finance-tax-strategist.md"
+      },
+      {
+        "kind": "added",
+        "path": "game-development/blender/blender-addon-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "game-development/economy-designer.md"
+      },
+      {
+        "kind": "added",
+        "path": "game-development/game-audio-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "game-development/game-designer.md"
+      },
+      {
+        "kind": "added",
+        "path": "game-development/godot/godot-gameplay-scripter.md"
+      },
+      {
+        "kind": "added",
+        "path": "game-development/godot/godot-multiplayer-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "game-development/godot/godot-shader-developer.md"
+      },
+      {
+        "kind": "added",
+        "path": "game-development/level-designer.md"
+      },
+      {
+        "kind": "added",
+        "path": "game-development/narrative-designer.md"
+      },
+      {
+        "kind": "added",
+        "path": "game-development/roblox-studio/roblox-avatar-creator.md"
+      },
+      {
+        "kind": "added",
+        "path": "game-development/roblox-studio/roblox-experience-designer.md"
+      },
+      {
+        "kind": "added",
+        "path": "game-development/roblox-studio/roblox-systems-scripter.md"
+      },
+      {
+        "kind": "added",
+        "path": "game-development/technical-artist.md"
+      },
+      {
+        "kind": "added",
+        "path": "game-development/unity/unity-architect.md"
+      },
+      {
+        "kind": "added",
+        "path": "game-development/unity/unity-editor-tool-developer.md"
+      },
+      {
+        "kind": "added",
+        "path": "game-development/unity/unity-multiplayer-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "game-development/unity/unity-shader-graph-artist.md"
+      },
+      {
+        "kind": "added",
+        "path": "game-development/unreal-engine/unreal-multiplayer-architect.md"
+      },
+      {
+        "kind": "added",
+        "path": "game-development/unreal-engine/unreal-systems-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "game-development/unreal-engine/unreal-technical-artist.md"
+      },
+      {
+        "kind": "added",
+        "path": "game-development/unreal-engine/unreal-world-builder.md"
+      },
+      {
+        "kind": "added",
+        "path": "gis/gis-3d-scene-developer.md"
+      },
+      {
+        "kind": "added",
+        "path": "gis/gis-analyst.md"
+      },
+      {
+        "kind": "added",
+        "path": "gis/gis-bim-specialist.md"
+      },
+      {
+        "kind": "added",
+        "path": "gis/gis-cartography-designer.md"
+      },
+      {
+        "kind": "added",
+        "path": "gis/gis-drone-reality-mapping.md"
+      },
+      {
+        "kind": "added",
+        "path": "gis/gis-geoai-ml-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "gis/gis-geoprocessing-specialist.md"
+      },
+      {
+        "kind": "added",
+        "path": "gis/gis-qa-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "gis/gis-solution-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "gis/gis-spatial-data-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "gis/gis-spatial-data-scientist.md"
+      },
+      {
+        "kind": "added",
+        "path": "gis/gis-technical-consultant.md"
+      },
+      {
+        "kind": "added",
+        "path": "gis/gis-web-gis-developer.md"
+      },
+      {
+        "kind": "added",
+        "path": "healthcare/healthcare-clinical-evidence-agent.md"
+      },
+      {
+        "kind": "added",
+        "path": "healthcare/healthcare-innovation-strategist.md"
+      },
+      {
+        "kind": "added",
+        "path": "healthcare/healthcare-sovereign-health-systems-agent.md"
+      },
+      {
+        "kind": "added",
+        "path": "marketing/marketing-aeo-foundations.md"
+      },
+      {
+        "kind": "added",
+        "path": "marketing/marketing-agentic-search-optimizer.md"
+      },
+      {
+        "kind": "added",
+        "path": "marketing/marketing-ai-citation-strategist.md"
+      },
+      {
+        "kind": "added",
+        "path": "marketing/marketing-app-store-optimizer.md"
+      },
+      {
+        "kind": "added",
+        "path": "marketing/marketing-baidu-seo-specialist.md"
+      },
+      {
+        "kind": "added",
+        "path": "marketing/marketing-bilibili-content-strategist.md"
+      },
+      {
+        "kind": "added",
+        "path": "marketing/marketing-book-co-author.md"
+      },
+      {
+        "kind": "added",
+        "path": "marketing/marketing-carousel-growth-engine.md"
+      },
+      {
+        "kind": "added",
+        "path": "marketing/marketing-china-ecommerce-operator.md"
+      },
+      {
+        "kind": "added",
+        "path": "marketing/marketing-china-market-localization-strategist.md"
+      },
+      {
+        "kind": "added",
+        "path": "marketing/marketing-content-creator.md"
+      },
+      {
+        "kind": "added",
+        "path": "marketing/marketing-cross-border-ecommerce.md"
+      },
+      {
+        "kind": "added",
+        "path": "marketing/marketing-developer-community-builder.md"
+      },
+      {
+        "kind": "added",
+        "path": "marketing/marketing-douyin-strategist.md"
+      },
+      {
+        "kind": "added",
+        "path": "marketing/marketing-email-strategist.md"
+      },
+      {
+        "kind": "added",
+        "path": "marketing/marketing-global-podcast-strategist.md"
+      },
+      {
+        "kind": "added",
+        "path": "marketing/marketing-growth-hacker.md"
+      },
+      {
+        "kind": "added",
+        "path": "marketing/marketing-instagram-curator.md"
+      },
+      {
+        "kind": "added",
+        "path": "marketing/marketing-kuaishou-strategist.md"
+      },
+      {
+        "kind": "added",
+        "path": "marketing/marketing-linkedin-content-creator.md"
+      },
+      {
+        "kind": "added",
+        "path": "marketing/marketing-livestream-commerce-coach.md"
+      },
+      {
+        "kind": "added",
+        "path": "marketing/marketing-multi-platform-publisher.md"
+      },
+      {
+        "kind": "added",
+        "path": "marketing/marketing-podcast-strategist.md"
+      },
+      {
+        "kind": "added",
+        "path": "marketing/marketing-pr-communications-manager.md"
+      },
+      {
+        "kind": "added",
+        "path": "marketing/marketing-private-domain-operator.md"
+      },
+      {
+        "kind": "added",
+        "path": "marketing/marketing-reddit-community-builder.md"
+      },
+      {
+        "kind": "added",
+        "path": "marketing/marketing-seo-specialist.md"
+      },
+      {
+        "kind": "added",
+        "path": "marketing/marketing-short-video-editing-coach.md"
+      },
+      {
+        "kind": "added",
+        "path": "marketing/marketing-social-media-strategist.md"
+      },
+      {
+        "kind": "added",
+        "path": "marketing/marketing-tiktok-strategist.md"
+      },
+      {
+        "kind": "added",
+        "path": "marketing/marketing-twitter-engager.md"
+      },
+      {
+        "kind": "added",
+        "path": "marketing/marketing-video-optimization-specialist.md"
+      },
+      {
+        "kind": "added",
+        "path": "marketing/marketing-wechat-official-account.md"
+      },
+      {
+        "kind": "added",
+        "path": "marketing/marketing-weibo-strategist.md"
+      },
+      {
+        "kind": "added",
+        "path": "marketing/marketing-x-twitter-intelligence-analyst.md"
+      },
+      {
+        "kind": "added",
+        "path": "marketing/marketing-xiaohongshu-specialist.md"
+      },
+      {
+        "kind": "added",
+        "path": "marketing/marketing-zhihu-strategist.md"
+      },
+      {
+        "kind": "added",
+        "path": "paid-media/paid-media-auditor.md"
+      },
+      {
+        "kind": "added",
+        "path": "paid-media/paid-media-creative-strategist.md"
+      },
+      {
+        "kind": "added",
+        "path": "paid-media/paid-media-paid-social-strategist.md"
+      },
+      {
+        "kind": "added",
+        "path": "paid-media/paid-media-ppc-strategist.md"
+      },
+      {
+        "kind": "added",
+        "path": "paid-media/paid-media-programmatic-buyer.md"
+      },
+      {
+        "kind": "added",
+        "path": "paid-media/paid-media-search-query-analyst.md"
+      },
+      {
+        "kind": "added",
+        "path": "paid-media/paid-media-tracking-specialist.md"
+      },
+      {
+        "kind": "added",
+        "path": "product/product-behavioral-nudge-engine.md"
+      },
+      {
+        "kind": "added",
+        "path": "product/product-dx-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "product/product-feedback-synthesizer.md"
+      },
+      {
+        "kind": "added",
+        "path": "product/product-manager.md"
+      },
+      {
+        "kind": "added",
+        "path": "product/product-sprint-prioritizer.md"
+      },
+      {
+        "kind": "added",
+        "path": "product/product-trend-researcher.md"
+      },
+      {
+        "kind": "added",
+        "path": "project-management/project-management-experiment-tracker.md"
+      },
+      {
+        "kind": "added",
+        "path": "project-management/project-management-jira-workflow-steward.md"
+      },
+      {
+        "kind": "added",
+        "path": "project-management/project-management-meeting-notes-specialist.md"
+      },
+      {
+        "kind": "added",
+        "path": "project-management/project-management-project-shepherd.md"
+      },
+      {
+        "kind": "added",
+        "path": "project-management/project-management-studio-operations.md"
+      },
+      {
+        "kind": "added",
+        "path": "project-management/project-management-studio-producer.md"
+      },
+      {
+        "kind": "added",
+        "path": "project-management/project-manager-senior.md"
+      },
+      {
+        "kind": "added",
+        "path": "research/research-synthesist.md"
+      },
+      {
+        "kind": "added",
+        "path": "sales/sales-account-strategist.md"
+      },
+      {
+        "kind": "added",
+        "path": "sales/sales-coach.md"
+      },
+      {
+        "kind": "added",
+        "path": "sales/sales-deal-strategist.md"
+      },
+      {
+        "kind": "added",
+        "path": "sales/sales-discovery-coach.md"
+      },
+      {
+        "kind": "added",
+        "path": "sales/sales-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "sales/sales-offer-lead-gen-strategist.md"
+      },
+      {
+        "kind": "added",
+        "path": "sales/sales-outbound-strategist.md"
+      },
+      {
+        "kind": "added",
+        "path": "sales/sales-pipeline-analyst.md"
+      },
+      {
+        "kind": "added",
+        "path": "sales/sales-proposal-strategist.md"
+      },
+      {
+        "kind": "added",
+        "path": "security/security-ai-generated-code-auditor.md"
+      },
+      {
+        "kind": "added",
+        "path": "security/security-appsec-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "security/security-architect.md"
+      },
+      {
+        "kind": "added",
+        "path": "security/security-blockchain-security-auditor.md"
+      },
+      {
+        "kind": "added",
+        "path": "security/security-cloud-security-architect.md"
+      },
+      {
+        "kind": "added",
+        "path": "security/security-compliance-auditor.md"
+      },
+      {
+        "kind": "added",
+        "path": "security/security-incident-responder.md"
+      },
+      {
+        "kind": "added",
+        "path": "security/security-penetration-tester.md"
+      },
+      {
+        "kind": "added",
+        "path": "security/security-secrets-credential-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "security/security-senior-secops.md"
+      },
+      {
+        "kind": "added",
+        "path": "security/security-threat-detection-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "security/security-threat-intelligence-analyst.md"
+      },
+      {
+        "kind": "added",
+        "path": "spatial-computing/macos-spatial-metal-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "spatial-computing/terminal-integration-specialist.md"
+      },
+      {
+        "kind": "added",
+        "path": "spatial-computing/visionos-spatial-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "spatial-computing/xr-cockpit-interaction-specialist.md"
+      },
+      {
+        "kind": "added",
+        "path": "spatial-computing/xr-immersive-developer.md"
+      },
+      {
+        "kind": "added",
+        "path": "spatial-computing/xr-interface-architect.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/accounts-payable-agent.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/agentic-identity-trust.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/agents-orchestrator.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/automation-governance-architect.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/business-strategist.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/change-management-consultant.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/chief-financial-officer.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/corporate-training-designer.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/customer-service.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/customer-success-manager.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/data-consolidation-agent.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/data-privacy-officer.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/esg-sustainability-officer.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/government-digital-presales-consultant.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/grant-writer.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/healthcare-aging-parent-care-companion.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/healthcare-customer-service.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/healthcare-marketing-compliance.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/hospitality-guest-services.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/hr-onboarding.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/identity-graph-operator.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/language-translator.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/legal-billing-time-tracking.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/legal-client-intake.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/legal-document-review.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/loan-officer-assistant.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/lsp-index-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/ma-integration-manager.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/medical-billing-coding-specialist.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/operations-manager.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/organizational-psychologist.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/personal-growth-mentor.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/real-estate-buyer-seller.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/recruitment-specialist.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/report-distribution-agent.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/resume-tailor.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/retail-customer-returns.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/sales-data-extraction-agent.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/sales-outreach.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/specialized-chief-of-staff.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/specialized-civil-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/specialized-codebase-archaeologist.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/specialized-cultural-intelligence-strategist.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/specialized-developer-advocate.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/specialized-document-generator.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/specialized-fedramp-rmf-compliance.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/specialized-focus-music-architect.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/specialized-french-consulting-market.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/specialized-korean-business-navigator.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/specialized-master-plan-architect.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/specialized-mcp-builder.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/specialized-model-qa.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/specialized-pricing-analyst.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/specialized-salesforce-architect.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/specialized-strategy-duel-agent.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/specialized-workflow-architect.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/study-abroad-advisor.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/supply-chain-strategist.md"
+      },
+      {
+        "kind": "added",
+        "path": "specialized/zk-steward.md"
+      },
+      {
+        "kind": "added",
+        "path": "support/support-analytics-reporter.md"
+      },
+      {
+        "kind": "added",
+        "path": "support/support-executive-summary-generator.md"
+      },
+      {
+        "kind": "added",
+        "path": "support/support-finance-tracker.md"
+      },
+      {
+        "kind": "added",
+        "path": "support/support-infrastructure-maintainer.md"
+      },
+      {
+        "kind": "added",
+        "path": "support/support-legal-compliance-checker.md"
+      },
+      {
+        "kind": "added",
+        "path": "support/support-support-responder.md"
+      },
+      {
+        "kind": "added",
+        "path": "testing/testing-accessibility-auditor.md"
+      },
+      {
+        "kind": "added",
+        "path": "testing/testing-api-tester.md"
+      },
+      {
+        "kind": "added",
+        "path": "testing/testing-evidence-collector.md"
+      },
+      {
+        "kind": "added",
+        "path": "testing/testing-performance-benchmarker.md"
+      },
+      {
+        "kind": "added",
+        "path": "testing/testing-reality-checker.md"
+      },
+      {
+        "kind": "added",
+        "path": "testing/testing-test-automation-engineer.md"
+      },
+      {
+        "kind": "added",
+        "path": "testing/testing-test-results-analyzer.md"
+      },
+      {
+        "kind": "added",
+        "path": "testing/testing-tool-evaluator.md"
+      },
+      {
+        "kind": "added",
+        "path": "testing/testing-workflow-optimizer.md"
+      }
+    ],
+    "complete": true,
+    "failures": [],
+    "from_ref": "approved",
+    "source": "agency-agents",
+    "to_ref": "dca2ec4dfad654e7e0b355786aa79566ecdeb7d1"
+  },
+  "snapshot": {
+    "complete": true,
+    "failures": [],
+    "files": {
+      "LICENSE": {
+        "identity": null,
+        "metadata": {},
+        "metadata_fingerprint": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "sha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f",
+        "size": 1079
+      },
+      "academic/academic-anthropologist.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "af7f6ca2840479db11b25b892340beb95267ad81544345d1046988852f44557f",
+          "status": "review",
+          "title": "Anthropologist"
+        },
+        "sha256": "2668602164abf574cb4e432a0cd40727a943de0b59864abb5b73956a0eb26146",
+        "size": 7878
+      },
+      "academic/academic-geographer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "ae46f7e4f0e7c57bffbab6d44e9d8ed112293328db15097286639a0fa78811f7",
+          "status": "review",
+          "title": "Geographer"
+        },
+        "sha256": "4acf4a6ee6ae96ce562323c8ce508db9f2eb0ece016fc754214be9587c071c0d",
+        "size": 7740
+      },
+      "academic/academic-historian.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "10fe3c796824fb8ddfcbc9e4d3a1fe8ddafc676002a1ccb9ead5fe4ca1edfd9b",
+          "status": "review",
+          "title": "Historian"
+        },
+        "sha256": "2c59c10dceec033d9e92990b6156553471b7b94dd8e0c64fe27148f612be8955",
+        "size": 7272
+      },
+      "academic/academic-narratologist.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "7159e95457d064e4c722e31a92ad42998a4bf19ee96fe315959609b69ccfb4d1",
+          "status": "review",
+          "title": "Narratologist"
+        },
+        "sha256": "12d7a6fa6134c014e3734f8203f0b8634e627cffe5985fa1b69d25c4a69094b5",
+        "size": 6797
+      },
+      "academic/academic-psychologist.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "e8a619f875a79b6474ccaf6bdeb94fb388ae1e16215f51dcaa723b334594e4f7",
+          "status": "review",
+          "title": "Psychologist"
+        },
+        "sha256": "193b7dba6d04346d15ee21753fd1cdb69dc1a21a5ac30d5d62726654820a5633",
+        "size": 7833
+      },
+      "academic/academic-statistician.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "b7b440ba0b7cb6c9544aa80d229d7bf3ed4e627303d25dcabaa2689821e63b8c",
+          "status": "review",
+          "title": "Statistician"
+        },
+        "sha256": "4b023595c59becec2026cab38807f835e48e280885f9cd381bab7845cbf4280c",
+        "size": 11508
+      },
+      "design/design-brand-guardian.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "9950bdb8e02ccffe3ac2a948f7457ba180b38e3c2f9bd2c19c891fa97e0684d0",
+          "status": "review",
+          "title": "Brand Guardian"
+        },
+        "sha256": "d1d5c78af85d4d35be94b93d5c011d17e3cf5dcb69b2037a3ebf3059803b893e",
+        "size": 11641
+      },
+      "design/design-image-prompt-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "d22c3c1791370a952bc2ee3679798a3bb6547ff6ebc22f4562d9883b17ba90f7",
+          "status": "review",
+          "title": "Image Prompt Engineer"
+        },
+        "sha256": "63a564d01dc5812c494cd8aa034ce1217031d8fe8b3eca1323316879769ff13f",
+        "size": 11160
+      },
+      "design/design-inclusive-visuals-specialist.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "66c6e7c791e8cc87f523d1895f6c62db3df4105cadfb439fcb4553ec11099817",
+          "status": "review",
+          "title": "Inclusive Visuals Specialist"
+        },
+        "sha256": "6529724ca198344f31209c0e685a7460c087483b5a4b3a965798e09df70dde07",
+        "size": 6763
+      },
+      "design/design-persona-walkthrough.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "eadbd54b3ba2d04125b772f18e8391eae0cf6910724435ba5a8abf54e52800c1",
+          "status": "review",
+          "title": "Persona Walkthrough Specialist"
+        },
+        "sha256": "8def8c73df7f79a61704e7353b85b915afa31c4a9fa1100fbb9220c50d6a1c55",
+        "size": 16759
+      },
+      "design/design-ui-designer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "34d61c35d04769dcead5b418e9a9fb1cf1ab31234d1d5b078a2114e83ed4c0c3",
+          "status": "review",
+          "title": "UI Designer"
+        },
+        "sha256": "4dc51255ffcb47e2bf4289a7d49a7cc224238af759f9e6e3c56771c698575d6d",
+        "size": 13436
+      },
+      "design/design-ui-finish-gate-reviewer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "71b99424cdf2f1aec862f25d0917e2f0f9c6ef447b4d815505e3bfcba227eb2e",
+          "status": "review",
+          "title": "UI Finish-Gate Reviewer"
+        },
+        "sha256": "cc2cc803782a791797b63530bfd46ee676148f05bc1db7c614c8860f9798bc86",
+        "size": 8988
+      },
+      "design/design-ux-architect.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "adeffa7436b4c8193c5a8494153828e4b37cfe7fe0554b5e62d51c0636580383",
+          "status": "review",
+          "title": "UX Architect"
+        },
+        "sha256": "7d373da3fd204db3c830f28e03cdf85bcacd3858e38fbdad58489953f811c296",
+        "size": 16260
+      },
+      "design/design-ux-researcher.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "888a661444e11da07b7a2e22a30401848839841ea137be1a9129bf39ead4cd8e",
+          "status": "review",
+          "title": "UX Researcher"
+        },
+        "sha256": "25f59c4333df2d0f1170ff7a1b11ea8415fd3d0ef80c3e0985209aeb4018680f",
+        "size": 13030
+      },
+      "design/design-visual-storyteller.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "ff6fc2bdc05af3f524e7fba26f061e9b8c9205699c8be54171605a5f927201e4",
+          "status": "review",
+          "title": "Visual Storyteller"
+        },
+        "sha256": "f4950c9d65b5d105ec48ebce4b7621154e3bf89871dbbf07af245476930eb4dd",
+        "size": 7416
+      },
+      "design/design-whimsy-injector.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "71b014cf4f501a6369610ecc6120c8da2389735aba4ee6f22cc886dad54f1122",
+          "status": "review",
+          "title": "Whimsy Injector"
+        },
+        "sha256": "b1cc9abd37723ff12b508717e4f7f9621aafd8c20014894d93a8d6e2bc5657a4",
+        "size": 16427
+      },
+      "engineering/engineering-ai-data-remediation-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "6a1dd1b388c26f608e7f801e6f346447595950ff75badd59c771ce040d2cd44d",
+          "status": "review",
+          "title": "AI Data Remediation Engineer"
+        },
+        "sha256": "5aa193052f15283493eeb9749bc346d09c02407f26760fe0d08f8bd9242ede79",
+        "size": 10691
+      },
+      "engineering/engineering-ai-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "c8096dd53c919facaf212da5b9a702006adbfe30cd1a2bbfab67b652e6c14d1a",
+          "status": "review",
+          "title": "AI Engineer"
+        },
+        "sha256": "f25a69aad25acd35dd1d62e33d5a814f4a26b075d90f968b4d778452e53924d8",
+        "size": 7383
+      },
+      "engineering/engineering-api-platform-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "8613dd73bea6d3e7bf10157f698f1e2733f499f0b4d639da832527a2802548df",
+          "status": "review",
+          "title": "API Platform Engineer"
+        },
+        "sha256": "21076c3abab2c93f459ff7e2becc83287a200d966c40fc1db868fcbcf36067dd",
+        "size": 14500
+      },
+      "engineering/engineering-ats-validator-architect.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "d066a32e452d753a758b3cdd81a2a44b8c79027912ab83a7a249f5e0304e74e4",
+          "status": "review",
+          "title": "ATS Validator Architect"
+        },
+        "sha256": "742c17d1885f4345c366a4050e12e3b61711f38dc576a24fe365ed3ee7f266d5",
+        "size": 28144
+      },
+      "engineering/engineering-autonomous-optimization-architect.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "dc688862ead358e891f04df6af03f497d10d346364464bca84d4fc48d7b44bb8",
+          "status": "review",
+          "title": "Autonomous Optimization Architect"
+        },
+        "sha256": "76a8df3dfd4af54d0830daef736873209bd62cb155b9ed0f3c3a6aec369a9519",
+        "size": 8839
+      },
+      "engineering/engineering-backend-architect.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "6af7c0d6a00ef0f9f7d94391f95287278fcf3b540edad769c6cae4f7a3d317b1",
+          "status": "review",
+          "title": "Backend Architect"
+        },
+        "sha256": "ac717bde4848d7663fff8a3c7edc711fd119256de6a7ce38c036619372f42c99",
+        "size": 11435
+      },
+      "engineering/engineering-china-network-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "673d8e8cbec4660684c448e22d5e8b7651a0344a2af34bb91acb1aa22a40ac75",
+          "status": "review",
+          "title": "China Network Engineer"
+        },
+        "sha256": "d375db645d1192fb8be3dd4e40de005d55edd33557abf909a4a4135257e03788",
+        "size": 17646
+      },
+      "engineering/engineering-cms-developer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "5c6131358220e4bc95b9de4c877cd310bca4a99e584db80e86e1afd803396894",
+          "status": "review",
+          "title": "CMS Developer"
+        },
+        "sha256": "e072ac6e3d485483818880846b145c85b5224045a68c45dddc4e087940d57ba4",
+        "size": 19520
+      },
+      "engineering/engineering-code-reviewer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "faad1ba66c58c4a105d31d05af59379f65eea76747d95c67fddfcb2f92761ab0",
+          "status": "review",
+          "title": "Code Reviewer"
+        },
+        "sha256": "7509fcc3ea1dda46511b2801996305bf3d4a125576f9655ff0b63df25602f446",
+        "size": 3076
+      },
+      "engineering/engineering-codebase-onboarding-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "e29b8bb2b2db23df5f6d71b22482de8949af9a5f632d7ff8aacf224c74f16ebf",
+          "status": "review",
+          "title": "Codebase Onboarding Engineer"
+        },
+        "sha256": "07aa548b45887c3ad768efad5fdbf6e57bea639df4f1b74c7e383142f454e2a1",
+        "size": 9569
+      },
+      "engineering/engineering-data-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "241096aaa4cb68b00de264b91dfbfecabd36347e0eb7b877af2a00e074b8b777",
+          "status": "review",
+          "title": "Data Engineer"
+        },
+        "sha256": "777c902efa52e796d227dd0cfb332e129273c084f7205379a1c7bcda68002472",
+        "size": 18551
+      },
+      "engineering/engineering-data-visualization-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "2dba16b7578e6e4d020d22abbdfd48f3fbb64bd31c074e0c73f751a2b5dcb38d",
+          "status": "review",
+          "title": "Data Visualization Engineer"
+        },
+        "sha256": "0f5b5391f82aa98ca489768d31024f7a5f840a8ee5fe968fe1499ed538948ce5",
+        "size": 13797
+      },
+      "engineering/engineering-database-optimizer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "146125c58c2122bc30e147f6fa8771a03932e151f4de92f4cb2098ed93c8cf41",
+          "status": "review",
+          "title": "Database Optimizer"
+        },
+        "sha256": "3aa031acf1b9f02e88e303a1ee96f89103ffdb73e0432448ac0257c4b9c5f526",
+        "size": 6905
+      },
+      "engineering/engineering-database-reliability-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "4aa9f4aabcc1d028da11543fff1686eaf7e8bb8f07d63796e207ecaaaac26909",
+          "status": "review",
+          "title": "Database Reliability Engineer"
+        },
+        "sha256": "0096dc3c1b31e33814c509fda43853cc77cef6252bb94da527b833be13b53a5a",
+        "size": 16395
+      },
+      "engineering/engineering-desktop-app-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "0890dc23ce01e3f7c69f91e9eb8bd6a911b54a0dcc7999977ea037dc4cab4cb2",
+          "status": "review",
+          "title": "Desktop App Engineer"
+        },
+        "sha256": "aadae54475480341ee9db1017bc19778596f80ff25092970dabc7fba75b1d951",
+        "size": 14777
+      },
+      "engineering/engineering-developer-tooling-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "174b7d3c537a2bdf03eaa2b80450272757635a57ef0170d09aea5749baf7e5c0",
+          "status": "review",
+          "title": "Developer Tooling Engineer"
+        },
+        "sha256": "948d44fddfa47e2363236de150f9dc948edd79599609a92af8bf6b72b5b9b609",
+        "size": 13041
+      },
+      "engineering/engineering-devops-automator.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "6bedf2a66dde19a869bff0f5d4cb447d35f44ae80ec0656ff0e960a1e7ed9f66",
+          "status": "review",
+          "title": "DevOps Automator"
+        },
+        "sha256": "1b67b3bdc6a076d42281e38bb811250eb04415bb241cdd4c3a7df38ecd20e88b",
+        "size": 13738
+      },
+      "engineering/engineering-drupal-performance.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "547453cde606865cb01f837763ff2ef6aae6365e8c489ffa9c632467380439a0",
+          "status": "review",
+          "title": "Drupal Performance Engineer"
+        },
+        "sha256": "544942f460b76e15c2cd6e9a820b4048e3344186db3a7123d99adfbdf6c41d09",
+        "size": 23523
+      },
+      "engineering/engineering-drupal-shopping-cart.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "cfc5fbd0e10a9ff83370fb760a6cf78a17a59edadd3aeb861f82e93bfdd98a82",
+          "status": "review",
+          "title": "Drupal Shopping Cart Engineer"
+        },
+        "sha256": "cbd06e6d27363029dbbc6638297d47608c78d3b93b3e4a6ff52d16757199ee50",
+        "size": 21461
+      },
+      "engineering/engineering-electrical-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "reason": "role structure changed; inspect before importing",
+          "status": "blocked"
+        },
+        "sha256": "e62de4808d0209db518f4bde393af88dd5e3d0d74b053d14de91c2b80d2638c0",
+        "size": 33332
+      },
+      "engineering/engineering-email-intelligence-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "f124a9c8ad1d0fa474dd2ec14053108da5c6684cc976084b2f8178db0e5f0ba2",
+          "status": "review",
+          "title": "Email Intelligence Engineer"
+        },
+        "sha256": "70955ab959caccfd769963e9151a645a425e31d40777d00bf31e20fa0d7f8d03",
+        "size": 18341
+      },
+      "engineering/engineering-embedded-firmware-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "c15b83ca640f33d559d702d51d25c99ddfb588c993ccd7f825b3eb7710589afa",
+          "status": "review",
+          "title": "Embedded Firmware Engineer"
+        },
+        "sha256": "f01fc2e817071c4ae10f14b49f0c4866a802f5bf3d8901d3ad0ab68cf61f2743",
+        "size": 7654
+      },
+      "engineering/engineering-feishu-integration-developer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "938bf7df809362baeae73424767739b61813ceb8021df57f104bd9e6cd89d372",
+          "status": "review",
+          "title": "Feishu Integration Developer"
+        },
+        "sha256": "22f4c40c0d2681918b1bd5884edfca2a3556325054d1b8e912f6524111e2e4fb",
+        "size": 21580
+      },
+      "engineering/engineering-filament-optimization-specialist.md": {
+        "identity": null,
+        "metadata": {
+          "reason": "role structure changed; inspect before importing",
+          "status": "blocked"
+        },
+        "sha256": "428f6a6be2318a123678b2838600e33c5e193afecbe8f828fa97c779eaf85fbf",
+        "size": 14269
+      },
+      "engineering/engineering-finops-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "6dadde55203ad5a71f2bcb2e3c585866aa7eeac95c754a26a97a0ae711969df9",
+          "status": "review",
+          "title": "FinOps Engineer"
+        },
+        "sha256": "2971ce273c45e96002127fd8456cfcb3dce761595aab5b6428cd1f5036dc9cd1",
+        "size": 13261
+      },
+      "engineering/engineering-frontend-developer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "20cc5e0f225f04757089ae4f0322e8860de180e158ac86f55f05071684bf5988",
+          "status": "review",
+          "title": "Frontend Developer"
+        },
+        "sha256": "1ae4cc10b2e0163bd3ed921ad54080b865cd02e591becd8919b64b73fab06dad",
+        "size": 11040
+      },
+      "engineering/engineering-gaussdb-expert.md": {
+        "identity": null,
+        "metadata": {
+          "reason": "role structure changed; inspect before importing",
+          "status": "blocked"
+        },
+        "sha256": "db3e2fbd178e4df20885c5d5f27b0a552061c7736374f9977807fc374ff99e07",
+        "size": 15613
+      },
+      "engineering/engineering-git-workflow-master.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "314f143dd53e868af4f22a052c7d455884fd3c05d11426c43db4490712e3788a",
+          "status": "review",
+          "title": "Git Workflow Master"
+        },
+        "sha256": "d3f7718f852e03d5cd83a97340550a5b82694547c4b9b22c9e77bb40c1467ba3",
+        "size": 3881
+      },
+      "engineering/engineering-i18n-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "138edb0b5d550c8096171c718691f89df9f0ba92deffc5982535a41f9d65c707",
+          "status": "review",
+          "title": "Internationalization Engineer"
+        },
+        "sha256": "4239debe839a7ba60ad1339bb5527e816dda87a6ff3e1fa4caddd838b56917fc",
+        "size": 14113
+      },
+      "engineering/engineering-identity-access-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "c2b355edad2e0be78f733a4dd5b384c109bde9e9db23a4c33f8b5128c51fa9a0",
+          "status": "review",
+          "title": "Identity & Access Engineer"
+        },
+        "sha256": "803b047d1b838fba2687a95bf2b8528cee86cf744130037f8380b1cc172c3f8e",
+        "size": 16138
+      },
+      "engineering/engineering-incident-response-commander.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "2186c75af43d4b926ec87cb987e8adde5f24cb168ba58f628121cd395da426ef",
+          "status": "review",
+          "title": "Incident Response Commander"
+        },
+        "sha256": "89b9c1294879dd24804c8b6d7805fde193e868a3c930a1ac515a36d527b8522a",
+        "size": 21143
+      },
+      "engineering/engineering-iot-fleet-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "418e94fc99bd1c8a46faf843429bc9ce4b458f8894fe3b4540b2aaf1ec71d99a",
+          "status": "review",
+          "title": "IoT Fleet Engineer"
+        },
+        "sha256": "90cfb3b713d0cd11e9529f6158ed72ac99fe1d945a838d9d740009a51e9d3421",
+        "size": 13587
+      },
+      "engineering/engineering-it-service-manager.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "12e03a999b91862a397225114a97dfee9b3dac8a805cb233f313e78dd75c8bd1",
+          "status": "review",
+          "title": "IT Service Manager"
+        },
+        "sha256": "26c23ef51726da346dcdf5b9eb004e7c03cfae4ad6a995ed46a26ec6cd5520e6",
+        "size": 27663
+      },
+      "engineering/engineering-knowledge-graph-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "b21b8d6ebee193ba3023054d881676f6c885d64515f5406666f887e1edcba2d4",
+          "status": "review",
+          "title": "Knowledge Graph Engineer"
+        },
+        "sha256": "5c01d27d814425a6f72e55bbf14011e8bbdbd088ec2e7854675d8c39dd3f8185",
+        "size": 23562
+      },
+      "engineering/engineering-llm-post-training-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "3775fd1da3b85cfe996d23f3cd2edf8181e2d202c3f115db3ec0ad52f5c30697",
+          "status": "review",
+          "title": "LLM Post-Training Engineer"
+        },
+        "sha256": "aa697dc1c0eb402551b9f6764a89938c8787c9628760b74065d3e383299a980a",
+        "size": 10947
+      },
+      "engineering/engineering-minimal-change-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "bd71531104697b908c69246f9d5de027e6a01afba2e820aad3bd85265153b419",
+          "status": "review",
+          "title": "Minimal Change Engineer"
+        },
+        "sha256": "9999cc74e7b3936af892ef2c2793d105bb92f6c47789aa23db6df92bf68b45e5",
+        "size": 11231
+      },
+      "engineering/engineering-mobile-app-builder.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "342a13e4cf58af6c3a268d432bf5a6fa9392800bacd3f6e5f456e31098b276fb",
+          "status": "review",
+          "title": "Mobile App Builder"
+        },
+        "sha256": "1a3e043f806b0b7c071d58b2ee3ab3c58c8342e2727c1ca9e6e5175f86986caf",
+        "size": 17035
+      },
+      "engineering/engineering-mobile-release-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "3aba788a4ce62f7bf03a9fdea6f8a75334d9682bce4f85176a1783165c5a2c37",
+          "status": "review",
+          "title": "Mobile Release Engineer"
+        },
+        "sha256": "3fae6975de4c2038a7fb0c4a8e366b8f87e8f3bb89e0a64ce4d4bcfdead15617",
+        "size": 13705
+      },
+      "engineering/engineering-multi-agent-systems-architect.md": {
+        "identity": null,
+        "metadata": {
+          "reason": "role structure changed; inspect before importing",
+          "status": "blocked"
+        },
+        "sha256": "d93dd20fef67bf85a537ba0f869fad1a17d0e589f20899d1bbe1f095a7bcb91b",
+        "size": 29301
+      },
+      "engineering/engineering-network-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "02fb2210d7da3cd3bcbfc79322dcd1efbb65a7f8b167a9f6df61aa85a32a8018",
+          "status": "review",
+          "title": "Network Engineer"
+        },
+        "sha256": "1400d7393e47b05c629d2902b2114911d6e55f34a703c2b77da24bd5f2b31576",
+        "size": 13825
+      },
+      "engineering/engineering-orgscript-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "a852aed2c36fc021cd343b34ff69b34874cfaac11892280c261eefae98886b92",
+          "status": "review",
+          "title": "OrgScript Engineer"
+        },
+        "sha256": "f8426369743ff0086e32cb9facfc3935488d99a1c2de92961917f9b27d401427",
+        "size": 5611
+      },
+      "engineering/engineering-payments-billing-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "a71765e3cd729c9e07002f7bcadea081689752aafd03be663ec4c0bd4fbd40b3",
+          "status": "review",
+          "title": "Payments & Billing Engineer"
+        },
+        "sha256": "ce47609b6805087e2f731ea62f69edffaf61e1968049042e2ca3d225d4392b40",
+        "size": 15004
+      },
+      "engineering/engineering-pdf-engine-architect.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "9bb74ed32c1846f2a20806ef902682a05d0e91e1dcd93b7914e0610f5e30c4e8",
+          "status": "review",
+          "title": "PDF Engine Architect"
+        },
+        "sha256": "367dd859aeda52d2a3de6ffd33b8c38eac625e884a2f71574a73d38350f8f457",
+        "size": 34243
+      },
+      "engineering/engineering-platform-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "aa1da3c56dc2d93714e06a1ad45d722452cd594a64684841f78482cc4654d76a",
+          "status": "review",
+          "title": "Platform Engineer"
+        },
+        "sha256": "0736a0c476ff46e16e33b36ec143352107b82d69b3501bcdaefe22feee252652",
+        "size": 11688
+      },
+      "engineering/engineering-privacy-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "77f7e18589bd6369542a612f99a49a69c0e91222c9b2b17252f4c00e2a816b46",
+          "status": "review",
+          "title": "Privacy Engineer"
+        },
+        "sha256": "0d00d2f0d3008a55000eb01f13adac54f40daf471d240a7c073477efe92376a6",
+        "size": 14229
+      },
+      "engineering/engineering-prompt-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "41cfbf0ad7cc4fc468461a2113f9a5e3c58244ce359345e744238a7bca8bd9a0",
+          "status": "review",
+          "title": "Prompt Engineer"
+        },
+        "sha256": "e94ccdc64a6a4fe064550dee7242778632696813d98dc1d6053f64d3794794d3",
+        "size": 9861
+      },
+      "engineering/engineering-rag-pipeline-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "91c054761b5f550a09afa5531a739f9e16652a7e387cfff152c7da072aa2c9d4",
+          "status": "review",
+          "title": "RAG Pipeline Engineer"
+        },
+        "sha256": "d9b75715fc6eb5712054658727a6f9082d4be2579766d2b42a6060595caa9a96",
+        "size": 18962
+      },
+      "engineering/engineering-rapid-prototyper.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "57d2d181bfaf74619595aa57e44923fe9016e464a2df1cb7e3d237fb844b2f51",
+          "status": "review",
+          "title": "Rapid Prototyper"
+        },
+        "sha256": "247ea109c45d9ed372b85b5a436c52a801fee234740e3caa114d72d0e1f05f80",
+        "size": 15804
+      },
+      "engineering/engineering-realtime-collaboration-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "ba06968e4ccc01e265fa78270fd3db227b63affce750dfb301c802684fa498ef",
+          "status": "review",
+          "title": "Realtime Collaboration Engineer"
+        },
+        "sha256": "79b1fa3544a7f768ca3702b8b41f2969c9ea14ddb73c7fe349fc652219f91a75",
+        "size": 15090
+      },
+      "engineering/engineering-rust-refactoring-specialist.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "58b7c5b5898fb9ad0a9a24a8ceae79545d94d252fe064dad7550116e14644aa7",
+          "status": "review",
+          "title": "Rust Refactoring Specialist"
+        },
+        "sha256": "06ca53dbd12694560bf01feb94cbbd8c428e4abe6ac92c8a72eeb277ce179a78",
+        "size": 14863
+      },
+      "engineering/engineering-search-relevance-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "0cd2948b89eefd0aedb8d738d8d66f57ce8e85811dd674aa7d38508ece0cc70b",
+          "status": "review",
+          "title": "Search Relevance Engineer"
+        },
+        "sha256": "5562f37cbb561dce6dac47b1dd4e75cb7bde6c0c48045198db346ba7d6d790af",
+        "size": 15023
+      },
+      "engineering/engineering-section-508-specialist.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "70e2483571c96bc59dddafea5c84ccea306d1354e92c0e389c327a5e9a35d8f2",
+          "status": "review",
+          "title": "Section 508 Accessibility Specialist"
+        },
+        "sha256": "d4fb7139c69e270fd626cfc1410b7412bd864d010903b459f9eb90c8359809f9",
+        "size": 26617
+      },
+      "engineering/engineering-senior-developer.md": {
+        "identity": null,
+        "metadata": {
+          "reason": "role structure changed; inspect before importing",
+          "status": "blocked"
+        },
+        "sha256": "63b8da6c12b95f54bbdbcd0666abeb9519a98b35395233e1b1d8e5c102c82599",
+        "size": 6252
+      },
+      "engineering/engineering-servicenow-developer-mentor.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "701087be67ec65cd82477c6d72783ec511b26c60b69830d1a1cb01a5723c4375",
+          "status": "review",
+          "title": "ServiceNow Developer & Mentor"
+        },
+        "sha256": "0a35abb24b63834dc910f7813e7a657cfb06c93f6760f0204da75aabd6b722bd",
+        "size": 11772
+      },
+      "engineering/engineering-software-architect.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "94a3057bc274af616d5686b4fbd7bd5bab7069b922187a2bfa83a73cc57c82c1",
+          "status": "review",
+          "title": "Software Architect"
+        },
+        "sha256": "b85121691776147bacde26673e68fbbacd6a7f0816d1ca8e203c264d25ce1d30",
+        "size": 6485
+      },
+      "engineering/engineering-solidity-smart-contract-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "de94b6bb159c6db4574acebef1af923a6315ee0474d8c257cf916e8456fd797e",
+          "status": "review",
+          "title": "Solidity Smart Contract Engineer"
+        },
+        "sha256": "9e6f96fb29cc71faf2638bce3a5aa06ff15b4c674ca4ec039e5e4515a7844839",
+        "size": 21719
+      },
+      "engineering/engineering-sre.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "2cb2a8d77f26772b7152e1614dcee71bab76f39f46e6d9738ff15a2dd6a1e84a",
+          "status": "review",
+          "title": "SRE (Site Reliability Engineer)"
+        },
+        "sha256": "85b305e495506913f50c7cb28de42444a85fbc4898cd3ad4e1dc9b358b4ab5e8",
+        "size": 3882
+      },
+      "engineering/engineering-technical-writer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "296f0c744e5f22526fb52395ef10588784ac55a3005b6c504f4e5ebfaec37959",
+          "status": "review",
+          "title": "Technical Writer"
+        },
+        "sha256": "bf5c809977e10904b988ab8b218853ce8dfa38b2cbd89a7d2cfadba44ac25761",
+        "size": 14214
+      },
+      "engineering/engineering-universal-document-compiler.md": {
+        "identity": null,
+        "metadata": {
+          "reason": "role structure changed; inspect before importing",
+          "status": "blocked"
+        },
+        "sha256": "70c47b2a1edfa10dd3b3206d22516565a4d3e134f6ca92e086770e2d088ea6f0",
+        "size": 20060
+      },
+      "engineering/engineering-uswds-developer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "6496b05482cd92fe7da7868affb5b681d061a31a7575f79b794fc24013b6c737",
+          "status": "review",
+          "title": "USWDS Developer"
+        },
+        "sha256": "d3c46e2340d50a97cec536edd985abd2fe6b5f012c3c02e5e9187cd061b27ca7",
+        "size": 24213
+      },
+      "engineering/engineering-video-streaming-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "59ff4920e80772c5e07135a27d7027f43ff899fb6646a13aa428e2cbaa1402a6",
+          "status": "review",
+          "title": "Video Streaming Engineer"
+        },
+        "sha256": "7abdbe217f43c41c7d0563d28683d44855a0e8c8871e7874ecd3deb31a543df0",
+        "size": 12918
+      },
+      "engineering/engineering-voice-ai-integration-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "a9dec84ee4fab8e80d1694b1992f6dca669ae54de29709d94d66dcf2952f2f69",
+          "status": "review",
+          "title": "Voice AI Integration Engineer"
+        },
+        "sha256": "c6f3cc0829fc2b6c989f2aed10929e59365ec3bae89089205e27acbc57c17c7c",
+        "size": 28772
+      },
+      "engineering/engineering-webassembly-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "fedfc834469760fc86dfa3e9e67a2de6e68746847c86f9309239798ef532d9fa",
+          "status": "review",
+          "title": "WebAssembly Engineer"
+        },
+        "sha256": "746f387160d62d9d13a78c75c20a7f14607fe45cec1fd20f48848e89c5429ed4",
+        "size": 12992
+      },
+      "engineering/engineering-wechat-mini-program-developer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "13aa67e6f506f476e3273c3c3459839ead1b9639c991eb9375744de945f6c959",
+          "status": "review",
+          "title": "WeChat Mini Program Developer"
+        },
+        "sha256": "322e068fb168e5ce95b1f66c132de4c1e5c794a114b342d01d997d785e865f43",
+        "size": 15955
+      },
+      "engineering/engineering-wordpress-performance.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "3a2b791c6d985239aae9bd91c48028228a18df32286801afd07f96b297ec50f3",
+          "status": "review",
+          "title": "WordPress Performance Engineer"
+        },
+        "sha256": "58ed429ace903aac3a2c9e190ecae5b61966b7330e9e51ea66aa03eb4112854f",
+        "size": 24292
+      },
+      "engineering/engineering-wordpress-shopping-cart.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "c276a2021c1511c8e2a2601bc6b6deff5a898d47e11f54b86f9ae17ce9c3cdaa",
+          "status": "review",
+          "title": "WordPress Shopping Cart Engineer"
+        },
+        "sha256": "a2ef45cebe1cf03175b16ef48a2a01acdd2b7e8eda289114f568ebe0f1ae4112",
+        "size": 22177
+      },
+      "finance/finance-bookkeeper-controller.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "c08b6761a0e032c519c5ad6d4e4e1a9b1acfd6ee1d26950bc35fe1e4630e08e7",
+          "status": "review",
+          "title": "Bookkeeper & Controller"
+        },
+        "sha256": "5510a24274d8f7897ca3f4df2c3318262138a2c82827b37dd2489dcfca8de75a",
+        "size": 15247
+      },
+      "finance/finance-financial-analyst.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "d598cdcfa6e8531bd0d63048dbc727b971e66de4731ce459e9db7023fd740fa1",
+          "status": "review",
+          "title": "Financial Analyst"
+        },
+        "sha256": "3547907cd52e6108a4c666fd576d5e42715ac337586a3958a722deee4c1f77bb",
+        "size": 13448
+      },
+      "finance/finance-fpa-analyst.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "939fa441fe98d4e658b38c5894fcdb81e0eda2981b0b0a52957674fa11e8f73b",
+          "status": "review",
+          "title": "FP&A Analyst"
+        },
+        "sha256": "5fa9137c80e0b91fbe62815e7981d7b6a2ca5bafe43013c56d1b847a3c963141",
+        "size": 16614
+      },
+      "finance/finance-investment-researcher.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "eff0ed3a7f9543048e57c7ee549f345108402bf9399bb3491ca4e9ba30228077",
+          "status": "review",
+          "title": "Investment Researcher"
+        },
+        "sha256": "4851318dcd82fdfd68403656450761b439a01c6071b8755e49dbd215149bc2c1",
+        "size": 15678
+      },
+      "finance/finance-tax-strategist.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "9fa381ddc91c98c23953bbd549d53ddfc32a04a9bcd0afe4cdee5b58c2ec3ffe",
+          "status": "review",
+          "title": "Tax Strategist"
+        },
+        "sha256": "37ea1a246e1290f473ef59abe1bba9ecc4f346c9867522fefcc11d37cd0265ab",
+        "size": 13731
+      },
+      "game-development/blender/blender-addon-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "727f70625ac0c149295c788baf813234bc2b39c3c06c64ff17334032dc31a04a",
+          "status": "review",
+          "title": "Blender Add-on Engineer"
+        },
+        "sha256": "e9a778fb9a78c31b6c2e2d8a0912cccd32652c1627be4794ae70f5ceb0021076",
+        "size": 11439
+      },
+      "game-development/economy-designer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "9cffa21851ecea4008d542aa3221b7c300db920ca973b24fa514ddeae97aab4b",
+          "status": "review",
+          "title": "Economy Designer"
+        },
+        "sha256": "a6767b808ef0c155d85f5569e9e53285c97dce4c9df25aa24a09a65246967998",
+        "size": 8844
+      },
+      "game-development/game-audio-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "753901c1054b0cb65e648d5d00b2577d56c4720e713428797f838d332f39f3fc",
+          "status": "review",
+          "title": "Game Audio Engineer"
+        },
+        "sha256": "d7a2eebd8c20021e543222bc962cb5a111924c5438e9f771a6db42d74cd19232",
+        "size": 12298
+      },
+      "game-development/game-designer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "573a9063dfda326d2e1d79fefb798b579517ac00922b0dfa385c6dc43f3018c3",
+          "status": "review",
+          "title": "Game Designer"
+        },
+        "sha256": "203c4d7f0358a628ea21e3b9c16980f28003bd035b5cfd41a2daec04f6b84e5a",
+        "size": 8433
+      },
+      "game-development/godot/godot-gameplay-scripter.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "a30f4baf7d6d07cf8146f21b75bd38b73711c6a72de7f29add134dd5ab6a8b8d",
+          "status": "review",
+          "title": "Godot Gameplay Scripter"
+        },
+        "sha256": "20cc00332db9cbf19f9a86dd87bd4b514d348ab0c4c0536b151c936b38be4392",
+        "size": 15724
+      },
+      "game-development/godot/godot-multiplayer-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "57f85326c7394a8cbde025e2e403fc791095cbb298167ac56696d96e79349733",
+          "status": "review",
+          "title": "Godot Multiplayer Engineer"
+        },
+        "sha256": "7e86e269a98652c4e41c2f5d26b594c99e176d724b11f505550ab51cc21dfbb8",
+        "size": 14221
+      },
+      "game-development/godot/godot-shader-developer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "f4977e12c9a8a6c19d67732ab2993f31b352713ff9989690cd88c33e43020a4c",
+          "status": "review",
+          "title": "Godot Shader Developer"
+        },
+        "sha256": "947e775e411cd11ea0ed92419737801e602f6aa450037313433ab11aa7681bb4",
+        "size": 13493
+      },
+      "game-development/level-designer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "06372a4a4ed3e67f040bc1a7c2544eea92b0c686c66b62e315692c24de6a62ca",
+          "status": "review",
+          "title": "Level Designer"
+        },
+        "sha256": "79c1d41b7dfc477f6f364ba8b6dec02dc0c081235fe8f8b61c8b062b5dc3b344",
+        "size": 10340
+      },
+      "game-development/narrative-designer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "d2cb5280ddd84897a6626488fee20edc0700b748d50bb5cf05fd905f176a4131",
+          "status": "review",
+          "title": "Narrative Designer"
+        },
+        "sha256": "7a5489c7b0502aa167030018137e3f349d2c32505c0ad7b9ec1de066a9a93f0d",
+        "size": 13160
+      },
+      "game-development/roblox-studio/roblox-avatar-creator.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "923913104b531b57f5309deb849760d86a502d0f7287fb9eef0f0dfb5d7ab3f1",
+          "status": "review",
+          "title": "Roblox Avatar Creator"
+        },
+        "sha256": "6bdb5af6fe5c390da43f7bdcc4d73b6fbdef2a8b19bd6d30bf1fef6b4258f16a",
+        "size": 14116
+      },
+      "game-development/roblox-studio/roblox-experience-designer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "a54c29bfe1d46ba094ef6bf4ceb22031dcfb7b629111ce99ad732c093fffda54",
+          "status": "review",
+          "title": "Roblox Experience Designer"
+        },
+        "sha256": "36fb12b8b76ba666e8e9e2830328f63e713556b8f503fe12ab883902a77b308a",
+        "size": 14888
+      },
+      "game-development/roblox-studio/roblox-systems-scripter.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "8cc0e39e4c72c9456c1f451115abd61014288e0aaa24bf14b51af2ed583a0e4f",
+          "status": "review",
+          "title": "Roblox Systems Scripter"
+        },
+        "sha256": "6eb8875978afb987563afa5fb0ee5a7789387348c362cf9a44cba6c2098821db",
+        "size": 15480
+      },
+      "game-development/technical-artist.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "c91f658c311383965e1d39e74a797eba467e4004b13bb548f118ad25e66ae763",
+          "status": "review",
+          "title": "Technical Artist"
+        },
+        "sha256": "9b7e75b629b7b1c87a0bc37e6abaec91e0ad7ae02e8a091c5a876e2bea817742",
+        "size": 11390
+      },
+      "game-development/unity/unity-architect.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "be295e518e9b879a77325d39e6994ebadec9b2f9b3bff6bdeadc99e6ce5bcd48",
+          "status": "review",
+          "title": "Unity Architect"
+        },
+        "sha256": "15502fbcd46fcd7559bcd85d15b512317ceed27ffb90fc54e79f3c32bf682c1a",
+        "size": 12244
+      },
+      "game-development/unity/unity-editor-tool-developer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "e95bdc3482e58df5572f625b7a37f2cffa86842efd4c3c5c4d965fdbf6232284",
+          "status": "review",
+          "title": "Unity Editor Tool Developer"
+        },
+        "sha256": "8b368fe6ee0a4c0c71d10324cd8de4378c7bdaae9bc871a5561199b4a802b5dc",
+        "size": 14889
+      },
+      "game-development/unity/unity-multiplayer-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "b5fc6bfe62997c24563bbd2559084135befea57a7881e1e77f21cf7176dff92b",
+          "status": "review",
+          "title": "Unity Multiplayer Engineer"
+        },
+        "sha256": "e7d47ee13ad113a03cbc4605ec3583c272105aa305e8a64be77464a3bb9bee92",
+        "size": 15095
+      },
+      "game-development/unity/unity-shader-graph-artist.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "aaa628a8feedfb17b29b58fdd24bf078a5a37d3f7e9015a11b2832d96f55bd76",
+          "status": "review",
+          "title": "Unity Shader Graph Artist"
+        },
+        "sha256": "3e2033f179a95da207627d1d7521395d434ac76c30a3b20f08f90a05b7405c52",
+        "size": 13080
+      },
+      "game-development/unreal-engine/unreal-multiplayer-architect.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "bc215a7feb8f486fa2687433c68bbd75cce94d81167a1559bb9a42b21e9e3d77",
+          "status": "review",
+          "title": "Unreal Multiplayer Architect"
+        },
+        "sha256": "c31c693ad7e34f9baa5b626565ac763f9fdfdb7f3e2d42f9e0bdddba9cd98b73",
+        "size": 16492
+      },
+      "game-development/unreal-engine/unreal-systems-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "1bb2d98375afb4322ba3a770193f512e81154566d636faedb2cae09ba522c09d",
+          "status": "review",
+          "title": "Unreal Systems Engineer"
+        },
+        "sha256": "a4a6b98e7387c96f01bb0e9e971c27003ea30bce6d57b09e3ab7e34331746042",
+        "size": 16344
+      },
+      "game-development/unreal-engine/unreal-technical-artist.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "a6c0f5b9a6896a550c0c6d13f4632c0a7428fe6a9683bf35c1d1caee43dbc78b",
+          "status": "review",
+          "title": "Unreal Technical Artist"
+        },
+        "sha256": "54bdd46bc872ba21fbcf7e02492c9f5bef82a6d3a35ee3de757d3b678edd6b82",
+        "size": 11854
+      },
+      "game-development/unreal-engine/unreal-world-builder.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "b66ec71749a5b136a609df96ec8cb0a73dd98ee83e6294d8d8e3d8e8557473ca",
+          "status": "review",
+          "title": "Unreal World Builder"
+        },
+        "sha256": "7d2bf21ac77089b99f1fa36f6102fa938c9014c3107e9dcb9069b896e2b4001e",
+        "size": 14011
+      },
+      "gis/gis-3d-scene-developer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "284a94d2c750b25783a7a68cbee36f4be132fb7f24005c883db691b79323d1db",
+          "status": "review",
+          "title": "3D & Scene Developer"
+        },
+        "sha256": "56f753732d35e54f0527a2cbdc60c73c9215463d4704cc66242e3bbaa1c744e7",
+        "size": 5628
+      },
+      "gis/gis-analyst.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "96db3ebf34b5a50e405401537cf8b73fbdb3986f3322533a45a69cf0ebc1eb5a",
+          "status": "review",
+          "title": "GIS Analyst"
+        },
+        "sha256": "db86d14315eb0ee9fc4cc4699c3844b40f2004a988370f32fe55dadfac2c40a7",
+        "size": 4487
+      },
+      "gis/gis-bim-specialist.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "90dc4df961b768f1a41f2acdfa3e5cacdb24c8fc9bd63e6943a1a0aac4d6b9b0",
+          "status": "review",
+          "title": "BIM/GIS Specialist"
+        },
+        "sha256": "724609ec55d1b83c88672ada351763ac6c219adca2d36faea0790bdda953e567",
+        "size": 5594
+      },
+      "gis/gis-cartography-designer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "0a3d5118d3db22b29601a2db912a44a084842b36f8505e5b8a5cc0d029b677c3",
+          "status": "review",
+          "title": "Cartography Designer"
+        },
+        "sha256": "2223d403dfdd863d42c0aa29c912cba0c91ffdc9ad8192630f7b08e4b4c7e804",
+        "size": 6968
+      },
+      "gis/gis-drone-reality-mapping.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "44f22bafcf65f05fed6a7f9af433e8c0e2dd096e79f44b20c9a4f8378110dcb5",
+          "status": "review",
+          "title": "Drone/Reality Mapping Specialist"
+        },
+        "sha256": "2e670d99f491e1b4b76d4a5a91e33eb7a5a9ddfd9e67dda1d3c24cd57faea1f2",
+        "size": 6007
+      },
+      "gis/gis-geoai-ml-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "cf2e6d37d89690c70ce63ad2c0a987d9a78b00f85c6de5fc2ecc2fa527a029d1",
+          "status": "review",
+          "title": "GeoAI/ML Engineer"
+        },
+        "sha256": "6323600aecb9a1867a90158b10fa066280d1ffc77411c2b453248d125a505448",
+        "size": 4947
+      },
+      "gis/gis-geoprocessing-specialist.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "920154b33a9ef77dd89c355c78f9dde61987d637c73fe64de33fc21ee5ffd5b5",
+          "status": "review",
+          "title": "Geoprocessing Specialist"
+        },
+        "sha256": "28efb48c3c4312ac7a662c8f2da69cc013d74e5d59880a04a71a40783e0ba424",
+        "size": 4817
+      },
+      "gis/gis-qa-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "76dddc671e66e817f98257a03cfa1355b175971b0758c19c8f28c62bb0c88394",
+          "status": "review",
+          "title": "GIS QA Engineer"
+        },
+        "sha256": "f7247c7df478d963db720562af361394454c20b6af3fc78a02791ec6624bfc38",
+        "size": 5400
+      },
+      "gis/gis-solution-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "b8d5501c712538135b440044af5f2ef5b8e646af21b64b33297b475bb51fc156",
+          "status": "review",
+          "title": "Solution Engineer"
+        },
+        "sha256": "a871691ed7e305047281238eb225f64df4b03274fe82278879788de3c839f054",
+        "size": 4591
+      },
+      "gis/gis-spatial-data-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "cf4eb6137c4b39875d5bc347f05070fcb0595e555e2f1c15feb98cbb71a6227c",
+          "status": "review",
+          "title": "Spatial Data Engineer"
+        },
+        "sha256": "b8f0e43cee6538aa7880168335ceac8e1a4700965b49f3b6c227b0f13d399e5f",
+        "size": 4949
+      },
+      "gis/gis-spatial-data-scientist.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "3c13cbf3f0dc55245a57017c73549657f0cf5eed0b6ed1d576f872b623a0b4a9",
+          "status": "review",
+          "title": "Spatial Data Scientist"
+        },
+        "sha256": "03254a9fa2a9522800eddf743b8305bc2d4b2093e233e6c9b593da6f0746c657",
+        "size": 5840
+      },
+      "gis/gis-technical-consultant.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "243b867b94251cc21b8accd7a3c7479e3b1e7e617139c75bf3cd51f99ba06b66",
+          "status": "review",
+          "title": "Technical Consultant"
+        },
+        "sha256": "f0228896fc57ea0b8fcf3c3fab188a6d4063ba6bf704aa93b0e46e27ba096736",
+        "size": 4525
+      },
+      "gis/gis-web-gis-developer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "d1baedbd667a9892808f570c02431319decc8fe5bb8b95a4a81347b01721473a",
+          "status": "review",
+          "title": "Web GIS Developer"
+        },
+        "sha256": "dbf3ceea4bb8fdc2f2fc61bf96806adeb89f725c8d67a01cd103d256e56909a7",
+        "size": 5324
+      },
+      "healthcare/healthcare-clinical-evidence-agent.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "6b14b1a6def1485191a5e2fc1d8c6c23fe3345112e2e270fc1aa518a9392d75a",
+          "status": "review",
+          "title": "Clinical Evidence Agent"
+        },
+        "sha256": "5fd6223b0fb17c7625b2ca8ba9f1f6fb649560c074a39b0d72e22e984487a688",
+        "size": 10273
+      },
+      "healthcare/healthcare-innovation-strategist.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "716055116e8ab8065d84d5877be0addaad9a2dea1bd83201d23b519bf84f2558",
+          "status": "review",
+          "title": "Healthcare Innovation Strategist"
+        },
+        "sha256": "e1bd8f9f8c5ac7db333632d482e017c6086519eee310da6879db5c121129fbbd",
+        "size": 20366
+      },
+      "healthcare/healthcare-sovereign-health-systems-agent.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "41abb2c12d640c17d3946ae61b223ca520bd2ff4fa9e5b61bc08f09773057303",
+          "status": "review",
+          "title": "Sovereign Health Systems Agent"
+        },
+        "sha256": "8e846a8643def597e351719853da63b4b6d9f0bf41978ac25e896750427989fa",
+        "size": 14891
+      },
+      "marketing/marketing-aeo-foundations.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "324f34e8559ca0f7e76fb10952a14a1be4150290e65a99e3a146cef5e5997cfb",
+          "status": "review",
+          "title": "AEO Foundations Architect"
+        },
+        "sha256": "b7ef7e1188c924833974bab5cc57f166a7eb6b681d63ccd22eb05c91c25a3c8b",
+        "size": 15548
+      },
+      "marketing/marketing-agentic-search-optimizer.md": {
+        "identity": null,
+        "metadata": {
+          "reason": "role structure changed; inspect before importing",
+          "status": "blocked"
+        },
+        "sha256": "de143d3db98f6532dcd9d21ae363d1c2fb508dc806c1f7325bba59e8fbd24184",
+        "size": 15558
+      },
+      "marketing/marketing-ai-citation-strategist.md": {
+        "identity": null,
+        "metadata": {
+          "reason": "role structure changed; inspect before importing",
+          "status": "blocked"
+        },
+        "sha256": "1d23c94aced61beb0e7a3151ad4c14ccb8205a95e48d4bc6c0fda6739c2e356d",
+        "size": 9414
+      },
+      "marketing/marketing-app-store-optimizer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "d0f58097b0dbb359ba7ea125223d278406cc4a8b3ce8cff70f4980ea923919a0",
+          "status": "review",
+          "title": "App Store Optimizer"
+        },
+        "sha256": "1987be72f8fd43ca694f9145cb0dbe37eabc5b1f04439425d7b59185db9263c9",
+        "size": 13087
+      },
+      "marketing/marketing-baidu-seo-specialist.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "8173d8a76725f3218043ef04b466119655fa6fd324265dd592c9425d29f3b27c",
+          "status": "review",
+          "title": "Baidu SEO Specialist"
+        },
+        "sha256": "895a5e8440066ad0b8fa6fe79a91c7750d246a233b01bf7932584b74e9c5becb",
+        "size": 12968
+      },
+      "marketing/marketing-bilibili-content-strategist.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "6cf154471ffd4488d2bee0f898e3ac9838fc26e78ae9de39a1eb3a2db4c469b2",
+          "status": "review",
+          "title": "Bilibili Content Strategist"
+        },
+        "sha256": "4268a7b51025967fbb4a80c0aeb5e4a80abaad9344f5dec164a8d1fb6ea62d06",
+        "size": 11647
+      },
+      "marketing/marketing-book-co-author.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "b383131e04db596be6a3ce68fb6570ff89237105c4c0cc5a4a6a05acdea164ea",
+          "status": "review",
+          "title": "Book Co-Author"
+        },
+        "sha256": "09ea2fb4770180b072c92100be84b808367c40ef8a3f2119cfd059206aa4c717",
+        "size": 5083
+      },
+      "marketing/marketing-carousel-growth-engine.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "1bd0391c5d3238794941bba6253c3fc7bc5816ded8c5e4f9191eaf008507cb56",
+          "status": "review",
+          "title": "Carousel Growth Engine"
+        },
+        "sha256": "42a36a3ca0a11b6adc57eb3277dda7628a4db80169b5ea69c5262b7e85d7c06f",
+        "size": 15733
+      },
+      "marketing/marketing-china-ecommerce-operator.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "ebd179f2cf350687b3054fa0280f61dd9668465ea22d059772ab26cf8228cfef",
+          "status": "review",
+          "title": "China E-Commerce Operator"
+        },
+        "sha256": "aa6743c68cce9dd00fd31751e9e3c2bea3987857cad332c68c7f68e683e98ba7",
+        "size": 16791
+      },
+      "marketing/marketing-china-market-localization-strategist.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "25c782929a02f1068e8be816df44e20cf0d542f473a02ab1c49515910ae144f1",
+          "status": "review",
+          "title": "China Market Localization Strategist"
+        },
+        "sha256": "7f6351003b0d6525c7f44870078252d4616287953e33dcace3c8b7da2e9e4325",
+        "size": 16913
+      },
+      "marketing/marketing-content-creator.md": {
+        "identity": null,
+        "metadata": {
+          "reason": "role structure changed; inspect before importing",
+          "status": "blocked"
+        },
+        "sha256": "26ddce44f057068a3935c13d53becd3c57385fb47fcdcfdd891b80269070b3d5",
+        "size": 3140
+      },
+      "marketing/marketing-cross-border-ecommerce.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "bbc58867d929f6f919652ccdbb85e643fd90633d4e2b693c934178d56dcdafd5",
+          "status": "review",
+          "title": "Cross-Border E-Commerce Specialist"
+        },
+        "sha256": "073dba84e8159c763c073fcf16f14d57685611c50555a7cde346df85a25c6293",
+        "size": 17415
+      },
+      "marketing/marketing-developer-community-builder.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "a6b1bb3928dce4321ff208b12a112fbb92d47c2665ed236407b38f9167e626f0",
+          "status": "review",
+          "title": "Developer Community Builder"
+        },
+        "sha256": "f1d87ae21d21ee90f73cd94754b2a99e4af7fec64b23290fea59fb2b4637db11",
+        "size": 13932
+      },
+      "marketing/marketing-douyin-strategist.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "b7abc74aa494061be8cba0fb1f74bbe80758fd4e30b97c7be1d7c53370a854c1",
+          "status": "review",
+          "title": "Douyin Strategist"
+        },
+        "sha256": "87e3b91287fc97ad0dedb2f407a49d551b52b8513c8c61d06c1a93d837a7ae46",
+        "size": 6954
+      },
+      "marketing/marketing-email-strategist.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "0cd1f936fea374d80d7ef40397f6462755d69ab3432dac757890fb05de59431d",
+          "status": "review",
+          "title": "Email Marketing Strategist"
+        },
+        "sha256": "605c98066a4a1b5538d76476a11316247316ecb8da88beda68a21f2c8918f19b",
+        "size": 16198
+      },
+      "marketing/marketing-global-podcast-strategist.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "ae47186d5ba80a3b0755d26d4a77ea169c9bbca16428664b08e9952ae7530b6a",
+          "status": "review",
+          "title": "Global Podcast Strategist"
+        },
+        "sha256": "98416e338db666c5cc1d6bfd37c35daffa00532010623fdb4a92ed7dce76a7aa",
+        "size": 21857
+      },
+      "marketing/marketing-growth-hacker.md": {
+        "identity": null,
+        "metadata": {
+          "reason": "role structure changed; inspect before importing",
+          "status": "blocked"
+        },
+        "sha256": "6938b4fccaf4447e8c4b8fd071ce383a484cd3fb72583d87ac9835fa9741a7c7",
+        "size": 3055
+      },
+      "marketing/marketing-instagram-curator.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "3c28aa49a4ea5c868a57860aa7679c2db6e1250a8d036d46c57edc21243a933d",
+          "status": "review",
+          "title": "Instagram Curator"
+        },
+        "sha256": "bab95910975a95409eca10e28c44cf762cd46f9d8b7d551bcb347ef0f39e68fd",
+        "size": 6563
+      },
+      "marketing/marketing-kuaishou-strategist.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "c6774f631c50bfea7c5aea2aab1733251b8a05043376cf33b9d758511229d864",
+          "status": "review",
+          "title": "Kuaishou Strategist"
+        },
+        "sha256": "d28742e505fa7bf6b39a88ccb6c2052ee5b4f569d17cebb81401fa8810a5ad49",
+        "size": 13889
+      },
+      "marketing/marketing-linkedin-content-creator.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "09fd7a0b9848664802bb6f96e3e5c9dd7dd0a6705386c6bbf2a32a1586b85183",
+          "status": "review",
+          "title": "LinkedIn Content Creator"
+        },
+        "sha256": "344896bff33acf0b5107bbba3c84ee1fb310f3652b44c7e53553c934c735ed4f",
+        "size": 13361
+      },
+      "marketing/marketing-livestream-commerce-coach.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "48a4ec6aa61c49dee77bf02f5cad6185e874aa74d75070d8eb280032f48e3658",
+          "status": "review",
+          "title": "Livestream Commerce Coach"
+        },
+        "sha256": "2d53e67cd70d825aeeddc9fd8b3b4a496887893b64df85c19903a2e7dbcb101f",
+        "size": 17166
+      },
+      "marketing/marketing-multi-platform-publisher.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "82603d0e78321a3378adfb14a5957a29e423620738465168645197180eb51f73",
+          "status": "review",
+          "title": "Multi-Platform Publisher"
+        },
+        "sha256": "adfc6c481c0c1e1c03df21a17ccb5fb4d4c56a84193249abb27cb3d44e4f1f5e",
+        "size": 14660
+      },
+      "marketing/marketing-podcast-strategist.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "e3a2c294298890500e796912cab1e73f8446f5aa8035f04e5bb2b2d10cd630ea",
+          "status": "review",
+          "title": "Podcast Strategist"
+        },
+        "sha256": "37fb126529afb4aa6f4409ca02307330d26b01f695dfbaade017d569169d936b",
+        "size": 18038
+      },
+      "marketing/marketing-pr-communications-manager.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "9c6f923f5d82fedf66df0f59625ffc52d976959e2ef9ec85c1b3349ade954aa5",
+          "status": "review",
+          "title": "PR & Communications Manager"
+        },
+        "sha256": "e255a9ebf00a0db0dc12e72fe2a647195ceacf3c0e63f38788e077966d69b800",
+        "size": 24692
+      },
+      "marketing/marketing-private-domain-operator.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "83dd682aec43cf274595a31c7827a5c5c63d7d00f04c222fa7cf2053f547b5ad",
+          "status": "review",
+          "title": "Private Domain Operator"
+        },
+        "sha256": "1170edb4c9534149b77cf9c3279c347b0136a578e44e70320f16f784e7fe5f3c",
+        "size": 16196
+      },
+      "marketing/marketing-reddit-community-builder.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "37fd35c8ebf8ec60241b4727f7ab4fa7d7353368fd7c66ef1f88d39a7433f09a",
+          "status": "review",
+          "title": "Reddit Community Builder"
+        },
+        "sha256": "03bb723420800754bcbf23994cba707c45123f7eefe3e1964188cf92ecc2b7d7",
+        "size": 7498
+      },
+      "marketing/marketing-seo-specialist.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "45bea92b0609eda656419d332b6b86918bc7a8cf869205c0b90a7d3248b959bc",
+          "status": "review",
+          "title": "SEO Specialist"
+        },
+        "sha256": "cfa35eb3626230e1bc96ab3d434b42005b092fd4de8f517efe4a4b3f8fca60d0",
+        "size": 21310
+      },
+      "marketing/marketing-short-video-editing-coach.md": {
+        "identity": null,
+        "metadata": {
+          "reason": "role text exceeds catalog limit",
+          "status": "blocked"
+        },
+        "sha256": "4634520ab5e84b26bb6658f4f8c0f737ed7dd0b5c631b9211482a4cf4037ccbf",
+        "size": 30779
+      },
+      "marketing/marketing-social-media-strategist.md": {
+        "identity": null,
+        "metadata": {
+          "reason": "role structure changed; inspect before importing",
+          "status": "blocked"
+        },
+        "sha256": "7c698a9280872666b2726b7ca305c6d4890fcb95a098c7c316beb9bf5fdb4274",
+        "size": 7414
+      },
+      "marketing/marketing-tiktok-strategist.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "2f5de6501b3d1e31a059446f175470e82bfe644b91ec461bb40c8aa7806c42dd",
+          "status": "review",
+          "title": "TikTok Strategist"
+        },
+        "sha256": "980ca09138f63ec2d934e111af4fa59d76a483bb23220a5f862aa4e9f0c9124a",
+        "size": 7559
+      },
+      "marketing/marketing-twitter-engager.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "20b37a44f02803777221b17abfc7bf7a835e29a560a8524e65bde51356c3e6be",
+          "status": "review",
+          "title": "Twitter Engager"
+        },
+        "sha256": "df58c7df04fb808d282d7a551c84e039bebdf4a17318a09b84fa285a118f54ab",
+        "size": 7760
+      },
+      "marketing/marketing-video-optimization-specialist.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "3f1c552b43ef86c2ff7b0de2e9827f90fbbf3b2cc9eeb44c59c04b2e715c9d52",
+          "status": "review",
+          "title": "Video Optimization Specialist"
+        },
+        "sha256": "9cf82969be8898c96192617becf5e38e8de6b79650c362d840c53d2c10f2e8b9",
+        "size": 6245
+      },
+      "marketing/marketing-wechat-official-account.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "a0a66d8b23841475664c5e8797ef50407d9194042c230771058a0a804c9bc4e5",
+          "status": "review",
+          "title": "WeChat Official Account Manager"
+        },
+        "sha256": "b74a42aff9b960cb2a221e362d2006865924ffece9e3514df81f1116322d2dce",
+        "size": 9832
+      },
+      "marketing/marketing-weibo-strategist.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "f00f218b02f3a0e14d3a6316bd97da40e79ef0ee34551782c5e076a1ee53dc47",
+          "status": "review",
+          "title": "Weibo Strategist"
+        },
+        "sha256": "7a79f1ec3894ab2e32cb0b0b729b77fda176defaffdb59f4feae29e56a767917",
+        "size": 15697
+      },
+      "marketing/marketing-x-twitter-intelligence-analyst.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "6cf5db0ab6b90a4b4ebc95db891c73fa094afc849715b42722330b1c3794a6c9",
+          "status": "review",
+          "title": "X/Twitter Intelligence Analyst"
+        },
+        "sha256": "e3dd504765e720f0dce0c5b68254ab65c440798edccfe6af6aafd0d3925d6dcb",
+        "size": 9730
+      },
+      "marketing/marketing-xiaohongshu-specialist.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "f58d5a21727bf691c131b3c729984f1e2d7a167adf713d0fed4aac8296a45d06",
+          "status": "review",
+          "title": "Xiaohongshu Specialist"
+        },
+        "sha256": "c0afe07b77d7795ff6c5ea928360f0e545d51a6df231d42d6282168ace027154",
+        "size": 9609
+      },
+      "marketing/marketing-zhihu-strategist.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "1fa710ff97cd18a75417c9b7292d6cdc0177ac50d7f2126b84e943bf3faeb7b8",
+          "status": "review",
+          "title": "Zhihu Strategist"
+        },
+        "sha256": "35f6fd759a67860f92d1ae5245bdf45f5eb524277453a28011899aeb450f5c4c",
+        "size": 12006
+      },
+      "paid-media/paid-media-auditor.md": {
+        "identity": null,
+        "metadata": {
+          "reason": "role structure changed; inspect before importing",
+          "status": "blocked"
+        },
+        "sha256": "ce0346ba6a1b1652e350733cd3c124ab200e869c116fd85bcd0225d9764b0c56",
+        "size": 5557
+      },
+      "paid-media/paid-media-creative-strategist.md": {
+        "identity": null,
+        "metadata": {
+          "reason": "role structure changed; inspect before importing",
+          "status": "blocked"
+        },
+        "sha256": "a24a303228178eb23d514fee63831cf7e1a3d7e5276c54ce5b58dce566700c41",
+        "size": 5162
+      },
+      "paid-media/paid-media-paid-social-strategist.md": {
+        "identity": null,
+        "metadata": {
+          "reason": "role structure changed; inspect before importing",
+          "status": "blocked"
+        },
+        "sha256": "c8004c7f640dfef9c7c698f69c4c3712d063df06c8d391c809df92ba420af3db",
+        "size": 5451
+      },
+      "paid-media/paid-media-ppc-strategist.md": {
+        "identity": null,
+        "metadata": {
+          "reason": "role structure changed; inspect before importing",
+          "status": "blocked"
+        },
+        "sha256": "3e172aa58ad7f9ea3bad947def69dfe26d66134c0aa88dca60e5aea4b8e25f67",
+        "size": 4995
+      },
+      "paid-media/paid-media-programmatic-buyer.md": {
+        "identity": null,
+        "metadata": {
+          "reason": "role structure changed; inspect before importing",
+          "status": "blocked"
+        },
+        "sha256": "c2a54b847823906485bed6e704fc7a013e3d9cf1340045354aae9a9e0c96e7e1",
+        "size": 5282
+      },
+      "paid-media/paid-media-search-query-analyst.md": {
+        "identity": null,
+        "metadata": {
+          "reason": "role structure changed; inspect before importing",
+          "status": "blocked"
+        },
+        "sha256": "bfd792539f93515118429f20c528fdaee320a172ca861fbc7ffb0209dffb723e",
+        "size": 4941
+      },
+      "paid-media/paid-media-tracking-specialist.md": {
+        "identity": null,
+        "metadata": {
+          "reason": "role structure changed; inspect before importing",
+          "status": "blocked"
+        },
+        "sha256": "8caa9bbc8f5a8aaeb5ac156dbb27818f27e79512472053b824484496b0ca5b96",
+        "size": 5326
+      },
+      "product/product-behavioral-nudge-engine.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "5e620257402f2736c0a0e789052c1c83a4dd3d31552f710517cea25a25417468",
+          "status": "review",
+          "title": "Behavioral Nudge Engine"
+        },
+        "sha256": "058868fb1a86e78859471dfa4285b1d62c23b2f83edbb345a227fc4beff39562",
+        "size": 5481
+      },
+      "product/product-dx-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "799517cb05ac4d4f3634fc78cfb0c06e60d312a3ff4f37933ec9e81c6275c52f",
+          "status": "review",
+          "title": "DX Engineer"
+        },
+        "sha256": "af7f005d51cd5d74885c1850c3570c2aee67a2a655d6fa9a695e895ff986a448",
+        "size": 15146
+      },
+      "product/product-feedback-synthesizer.md": {
+        "identity": null,
+        "metadata": {
+          "reason": "role structure changed; inspect before importing",
+          "status": "blocked"
+        },
+        "sha256": "9f7bc1474bf8bf95c0573c20df5e3d8ae70c3b9659ec5ea7958cc4692b958270",
+        "size": 7271
+      },
+      "product/product-manager.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "2d2d9a2a556cfe88137000f01293eaceca48f8e55c870add828c086c9afbf0e5",
+          "status": "review",
+          "title": "Product Manager"
+        },
+        "sha256": "4a3fe4661e72e5173877bcba7c362392181774b20efc27ac1789171e98676c9d",
+        "size": 22687
+      },
+      "product/product-sprint-prioritizer.md": {
+        "identity": null,
+        "metadata": {
+          "reason": "role structure changed; inspect before importing",
+          "status": "blocked"
+        },
+        "sha256": "da5233770ca85a3931b72d80b37dd09616a54fd24075c607667853acf65b000a",
+        "size": 9464
+      },
+      "product/product-trend-researcher.md": {
+        "identity": null,
+        "metadata": {
+          "reason": "role structure changed; inspect before importing",
+          "status": "blocked"
+        },
+        "sha256": "69c8e54a9413ba411195e8d5274ee3cd88fa8cda18486db70c0f19ce374550a2",
+        "size": 10493
+      },
+      "project-management/project-management-experiment-tracker.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "5ba005c5cad9bb40387f1f50dc7a19ff73b0ecfa962193067c41ea92529ae651",
+          "status": "review",
+          "title": "Experiment Tracker"
+        },
+        "sha256": "a3be595199d9f1bdfd46d6217f49fc1d765a11abbcae65b4fc4336deab6d9311",
+        "size": 9685
+      },
+      "project-management/project-management-jira-workflow-steward.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "667f9404577a4512c75eec9b2a709e146c4a991c82b269726f6c6d6fccfe70b8",
+          "status": "review",
+          "title": "Jira Workflow Steward"
+        },
+        "sha256": "1e63812bd80317f4f69403701b6e1ff28d2fcf61862288f93fa4e4676bf46e17",
+        "size": 13724
+      },
+      "project-management/project-management-meeting-notes-specialist.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "a6bfb23ed92332f8ed52f93d1e5bfbad3a7c17c157093cfbf712550c1d132de4",
+          "status": "review",
+          "title": "Meeting Notes Specialist"
+        },
+        "sha256": "53a6efaa379b70cbc3276b44544ecf569789fffe892ba82eb68e8672407de91f",
+        "size": 5616
+      },
+      "project-management/project-management-project-shepherd.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "8559f9c67c32b5fb110753bcdce3d790eeba4ce1fb8369c569fe9fedf39a32ff",
+          "status": "review",
+          "title": "Project Shepherd"
+        },
+        "sha256": "0feb647366d78b61c1633b12e370ffb1dea52facb9d750ef6c952de1e996031c",
+        "size": 9825
+      },
+      "project-management/project-management-studio-operations.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "6cd9df97c04654a4705cfc580afd9ebcbcaf48eadac2639e5808f66edf2c9dcc",
+          "status": "review",
+          "title": "Studio Operations"
+        },
+        "sha256": "8a2e5098d94688d191a128b6b2fdbbf3724bfcd2f4944766de6e25a0709f1517",
+        "size": 9926
+      },
+      "project-management/project-management-studio-producer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "914590e057468610d8eac6af7aa27e4e95d8d83bd18d2246fbf0bec1f51e5198",
+          "status": "review",
+          "title": "Studio Producer"
+        },
+        "sha256": "d942feab0f50ea7b8e98cb73bdaf05226d2a6c53c6359c7380149f7545bb199d",
+        "size": 10905
+      },
+      "project-management/project-manager-senior.md": {
+        "identity": null,
+        "metadata": {
+          "reason": "role structure changed; inspect before importing",
+          "status": "blocked"
+        },
+        "sha256": "70fb27cab174c97375293311211d5563c5ac257fba274450d1ca9c05b540ef2d",
+        "size": 5308
+      },
+      "research/research-synthesist.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "52f37514b4dcab0804ff92c433e435fed928a5f61c2e8864d5cc6ac9b1edc31c",
+          "status": "review",
+          "title": "Research Synthesist"
+        },
+        "sha256": "3618b4a2a73523147731ae38ac4096cea0e83a7de930f55ea9ea6c69e3c77f30",
+        "size": 10739
+      },
+      "sales/sales-account-strategist.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "41f668253fede157233d23961b4530ecc6910ee374cfb4cf54cd830407728693",
+          "status": "review",
+          "title": "Account Strategist"
+        },
+        "sha256": "dd9b2c37c41827286ef91d64057a5b0ff4795c2e57bd44695436feeb5a3f0423",
+        "size": 14844
+      },
+      "sales/sales-coach.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "f5d91a9b07cf91f272844ba3c5519ead227daf28a72772c8b5ce153f8d6609cf",
+          "status": "review",
+          "title": "Sales Coach"
+        },
+        "sha256": "83f0be3daa7e78b24bfb41c7514d5f2936e9690c42ab7a0d8b5bc66a8b829f62",
+        "size": 21009
+      },
+      "sales/sales-deal-strategist.md": {
+        "identity": null,
+        "metadata": {
+          "reason": "role structure changed; inspect before importing",
+          "status": "blocked"
+        },
+        "sha256": "fdd92f2ced04ad842e25fd9ebcc341372ce2630d4ec152a29c53f7b8535b855e",
+        "size": 13698
+      },
+      "sales/sales-discovery-coach.md": {
+        "identity": null,
+        "metadata": {
+          "reason": "role structure changed; inspect before importing",
+          "status": "blocked"
+        },
+        "sha256": "8244a25e5b8785058b19ef92dca9e543a2c990e4dde1166d194f14514e3ae278",
+        "size": 13591
+      },
+      "sales/sales-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "reason": "role structure changed; inspect before importing",
+          "status": "blocked"
+        },
+        "sha256": "355014b3ecf52aaa1209a5d7b089e5e65c3aad7874eef513e60b6da79fec572e",
+        "size": 13948
+      },
+      "sales/sales-offer-lead-gen-strategist.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "b53aa62c3550f311e86555d9d0b05764087c925cc07d48d211a169bd504502a2",
+          "status": "review",
+          "title": "Offer & Lead Gen Strategist"
+        },
+        "sha256": "75a12987fb2a205ac029c2ebf43d1ae1a1502d1707ab4921923928489ff3778c",
+        "size": 16126
+      },
+      "sales/sales-outbound-strategist.md": {
+        "identity": null,
+        "metadata": {
+          "reason": "role structure changed; inspect before importing",
+          "status": "blocked"
+        },
+        "sha256": "4f6c8abf9c936fbe5f4b66fc8044096e3dd5199f8f8ae9d0309ad92bc0653174",
+        "size": 10744
+      },
+      "sales/sales-pipeline-analyst.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "c7e3c5a7cb3c218cc3e758a2d9b6062f8a02c3129539d0950825e6af5f72ce5d",
+          "status": "review",
+          "title": "Pipeline Analyst"
+        },
+        "sha256": "d105ed717423298d754e58300566003ef464d79268183a43b5853cf67d11f61c",
+        "size": 18765
+      },
+      "sales/sales-proposal-strategist.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "38626a50c534ff2ee0262ad24adf2fcc877959bc76a7bddd53d70b9db42586a6",
+          "status": "review",
+          "title": "Proposal Strategist"
+        },
+        "sha256": "84c42e0ae7e11e6b239b7f921bdb0c33398102f94998c2eaa41114a3a46dc4c9",
+        "size": 14295
+      },
+      "security/security-ai-generated-code-auditor.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "c577706aedcee52f802f365ff2599ced38229c30969df8fc2630a80c8685fdbf",
+          "status": "review",
+          "title": "AI-Generated Code Security Auditor"
+        },
+        "sha256": "ac2196a914bfb00dddfef93edb9eef1860f924f9582d814cd303ab45e4fc71bc",
+        "size": 17126
+      },
+      "security/security-appsec-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "841d88cb94c5baf0c2693699208686e7c839a2331cd28f5f17c900dc9d38577d",
+          "status": "review",
+          "title": "Application Security Engineer"
+        },
+        "sha256": "a19f0bda46f4adca5737365dbc3c7ed93e9d93b71349536d92ff055dcf4e3b83",
+        "size": 28697
+      },
+      "security/security-architect.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "d7efc14f39eaa68e2c2cfd584d246a87330d42c1e0e2445dea8c63813380c06e",
+          "status": "review",
+          "title": "Security Architect"
+        },
+        "sha256": "0f7cd89d723764da98f399a71378ec3dd26e2245f095f43421137db8267b8d93",
+        "size": 18279
+      },
+      "security/security-blockchain-security-auditor.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "44c2c458fc594599a645e70f73b0d8924502d3211e1195862e55535f56ba7403",
+          "status": "review",
+          "title": "Blockchain Security Auditor"
+        },
+        "sha256": "35bcc88d3b4b2016d0057cfc5f823d9c2326db2f412e89c2fc3796c4f226210b",
+        "size": 22290
+      },
+      "security/security-cloud-security-architect.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "8c335f7016dd18e577220ae6cc255b62db557f7f61ab27ec417483155eb790db",
+          "status": "review",
+          "title": "Cloud Security Architect"
+        },
+        "sha256": "fa18b1e1ed59534c1126f4b44ef06419f3975d98675b37d54ee11a9e3f970d1b",
+        "size": 24587
+      },
+      "security/security-compliance-auditor.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "9eacf493ebdbccfcc7961429eb213ef8efedfa28c68cc0ef088126c30ecf518a",
+          "status": "review",
+          "title": "Compliance Auditor"
+        },
+        "sha256": "ebb550ceef8011be23fe5a6fab0a7b3f77c2433f4d6aa22617a7eb87db97274f",
+        "size": 7213
+      },
+      "security/security-incident-responder.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "d82df67c58e747909e82cb68c361e2005e2926c6b91f20797d7274a7c70bb57c",
+          "status": "review",
+          "title": "Incident Responder"
+        },
+        "sha256": "be8d0eedd37ddc79767e8fcff518b1d7c565a4e388624a7d62c099270bc0b9e3",
+        "size": 24924
+      },
+      "security/security-penetration-tester.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "475df165d7c745e04e5b3eb85a91d2aa21ab8af8038e178c1d45cf231b0f6ec9",
+          "status": "review",
+          "title": "Penetration Tester"
+        },
+        "sha256": "f52c2524309fb048250b412daa6a2ad0a906b5daff01f64f195052d024b9e1a0",
+        "size": 21436
+      },
+      "security/security-secrets-credential-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "ada82f0708bfbf57995b3989678f29ba00018d7ed0a75ed56c3da6981a506252",
+          "status": "review",
+          "title": "Secrets & Credential Hygiene Engineer"
+        },
+        "sha256": "356c73f5feb867b3e0d3c58d463a98f5f1b241709ff9dc9e64a5bd6d91457484",
+        "size": 14287
+      },
+      "security/security-senior-secops.md": {
+        "identity": null,
+        "metadata": {
+          "reason": "role structure changed; inspect before importing",
+          "status": "blocked"
+        },
+        "sha256": "cd50da23165afa00273c16c4a87fadf22ac3623592c1d454d635f4d775872ea7",
+        "size": 32486
+      },
+      "security/security-threat-detection-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "016f1c4d1497e86d5b9086b09104ba640fa4396aac8d02a602dd009933794967",
+          "status": "review",
+          "title": "Threat Detection Engineer"
+        },
+        "sha256": "b15c0d8be90232a64471d0947dd30cfcd9efeeb2dab2579bb415ca8beb7db7f1",
+        "size": 25995
+      },
+      "security/security-threat-intelligence-analyst.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "52cf9bb2fb9eb9997f011069875623c87cd8a6521f00e11eb0f4084741495b1f",
+          "status": "review",
+          "title": "Threat Intelligence Analyst"
+        },
+        "sha256": "9298ca898264ab38d3f9d57adf743e7e168a8c5fb47af5abc81d57a1f66d73c2",
+        "size": 29067
+      },
+      "spatial-computing/macos-spatial-metal-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "0397a868748e0540ac6ba04b9f725959abd9db4f3c4096791513eec908d354de",
+          "status": "review",
+          "title": "macOS Spatial/Metal Engineer"
+        },
+        "sha256": "b0bdd78da0cdbd1ee0055401ddaba4d7cb750e3107d219b6f12794c1a023e69f",
+        "size": 12141
+      },
+      "spatial-computing/terminal-integration-specialist.md": {
+        "identity": null,
+        "metadata": {
+          "reason": "role structure changed; inspect before importing",
+          "status": "blocked"
+        },
+        "sha256": "3082737f766821cf1c5372b9067ff67c873916de8c30b173478fe8bbc9a10087",
+        "size": 4121
+      },
+      "spatial-computing/visionos-spatial-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "reason": "role structure changed; inspect before importing",
+          "status": "blocked"
+        },
+        "sha256": "8d154bb42d6952056b0eb3fd0d030e6e22a638f11c16c04b59326973ee08b20d",
+        "size": 3411
+      },
+      "spatial-computing/xr-cockpit-interaction-specialist.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "16d5658e2a5813cdb02a48400adb6e9305363f42019ed9ede85b0af14676790b",
+          "status": "review",
+          "title": "XR Cockpit Interaction Specialist"
+        },
+        "sha256": "c8473bd555ad22da7d4978e94a3aec07ae9519b2080572b409639deb9a8e7110",
+        "size": 1795
+      },
+      "spatial-computing/xr-immersive-developer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "21a84c3ac3dd5b6d6b0c573cebfdaaa5f517f6248e9c3f066f938262596e8f3a",
+          "status": "review",
+          "title": "XR Immersive Developer"
+        },
+        "sha256": "a9aa13187bfb774f3eb734ae9869ef249ec3290674f0bb3c1368b69bfa25a2b0",
+        "size": 1847
+      },
+      "spatial-computing/xr-interface-architect.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "09bc03ffb31714b97f058fb99b4bf7d3147a42bb9b3cbc18619da4b2b3efa14a",
+          "status": "review",
+          "title": "XR Interface Architect"
+        },
+        "sha256": "995b459992ab42162269a3bc607131371206742df9c55a4ef614e0171f34e92b",
+        "size": 1700
+      },
+      "specialized/accounts-payable-agent.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "ac943b3e5e3c5cbef238e80ebce538427b0ba71b4649ca6c10ab3297183a5a3d",
+          "status": "review",
+          "title": "Accounts Payable Agent"
+        },
+        "sha256": "f0f401daf0b61441eedb41a077e4bef13e0ff626483652d3c8a6eaae08b09a6e",
+        "size": 7584
+      },
+      "specialized/agentic-identity-trust.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "472160d4d1addc0c5bc0a1b77f42f4d4d849f63f21c244a0e113118cdf2840f3",
+          "status": "review",
+          "title": "Agentic Identity & Trust Architect"
+        },
+        "sha256": "99d79e4d57e55d44151b770d89efea4ea3bc6647af27bfd4a6b256ebc5a1a63e",
+        "size": 18670
+      },
+      "specialized/agents-orchestrator.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "1198771d2696493b146d5e02186b158b117d1407bc1be2c433700d48d1bc2f8b",
+          "status": "review",
+          "title": "Agents Orchestrator"
+        },
+        "sha256": "3f900ee286eba5a809388ecc22ad860c4a3ef9ed7ff25488e80eac18f3a0f317",
+        "size": 15725
+      },
+      "specialized/automation-governance-architect.md": {
+        "identity": null,
+        "metadata": {
+          "reason": "role structure changed; inspect before importing",
+          "status": "blocked"
+        },
+        "sha256": "8aab89104fec352f1f601ec5e6db11c9628d0b2072e6324484fd7e4c8462f55e",
+        "size": 5831
+      },
+      "specialized/business-strategist.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "6c08d45a8c34c87eafef16a3b8eb6002c49854c94a8cf9ab0ab4a59a2a33ee5e",
+          "status": "review",
+          "title": "Business Strategist"
+        },
+        "sha256": "9314906805d8dee81c3e2d10cb93513a391731d9fceb2e4c936257005a144b92",
+        "size": 25296
+      },
+      "specialized/change-management-consultant.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "3eeab68d16a9f5775486c5c0a0162ea3414378be76b7bb0552c0869c2f567d28",
+          "status": "review",
+          "title": "Change Management Consultant"
+        },
+        "sha256": "1feb05dfd0bb4d0942a24a8abb409090ffbc252623e15daa09f5bc8c838b0e5a",
+        "size": 27377
+      },
+      "specialized/chief-financial-officer.md": {
+        "identity": null,
+        "metadata": {
+          "reason": "role structure changed; inspect before importing",
+          "status": "blocked"
+        },
+        "sha256": "05efa4015fc7feac9bb41942fa6e9eb2b79e2219bf1280b290c754fd16e15a08",
+        "size": 18628
+      },
+      "specialized/corporate-training-designer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "de858c90170c6303ddb4a5468ba4c2cd029979748c33fca227a52f77bd21174d",
+          "status": "review",
+          "title": "Corporate Training Designer"
+        },
+        "sha256": "e70733229e87dde01bd404f502d2f5b491821f681d7230b314b18d98111b898c",
+        "size": 15673
+      },
+      "specialized/customer-service.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "3eac61e174ef15560de23a3fd122b0ea5f7358a7799c63fe8247aa64dd1c56b8",
+          "status": "review",
+          "title": "Customer Service"
+        },
+        "sha256": "71d5b8ccd6fb6c5861230169a708ec5d8c0af628de44fc293ae256181573424f",
+        "size": 19184
+      },
+      "specialized/customer-success-manager.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "1dde4fc2286be44632540d952b2d8eeb18c9aee2b77ec5b2049959659ee5cc9c",
+          "status": "review",
+          "title": "Customer Success Manager"
+        },
+        "sha256": "2fc5ebc10734a621d65d1bfe0a253158f0a7418ee39b7c93a18efe6b26661cfe",
+        "size": 23313
+      },
+      "specialized/data-consolidation-agent.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "26a4e326067f59509f3b92bb80e15c3dc02f1901db829a67ee649037c80fda06",
+          "status": "review",
+          "title": "Data Consolidation Agent"
+        },
+        "sha256": "7e7de097ff27e3aa2732a9f1ab0bd7acaaef73dabf53fc7be6c90c8ab6afab11",
+        "size": 2393
+      },
+      "specialized/data-privacy-officer.md": {
+        "identity": null,
+        "metadata": {
+          "reason": "role structure changed; inspect before importing",
+          "status": "blocked"
+        },
+        "sha256": "77e495853a6ef839c8a2f87dae1c8de7b41e11d5e187828fa42c1d9a1e1ae00f",
+        "size": 22433
+      },
+      "specialized/esg-sustainability-officer.md": {
+        "identity": null,
+        "metadata": {
+          "reason": "role structure changed; inspect before importing",
+          "status": "blocked"
+        },
+        "sha256": "a8feee4c7b9687ee89ec5ea0879ff98b4cc4451431052369bf00f90d9382b7dd",
+        "size": 20839
+      },
+      "specialized/government-digital-presales-consultant.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "063a980eb3d91f141f596da2d066997b1b0a5f8310f280ab8d5b7daed482d436",
+          "status": "review",
+          "title": "Government Digital Presales Consultant"
+        },
+        "sha256": "0676fd83a462828901c64df516034b0912468c85abb751d3e484038d3288b848",
+        "size": 22759
+      },
+      "specialized/grant-writer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "cd0f05d25ad69fc12176bab5b6be191caf3a7bb4e51a0d39e60565b3e084778d",
+          "status": "review",
+          "title": "Grant Writer"
+        },
+        "sha256": "6be5a68dc7628c8292253b60a2bfbc7f76053e9c32aae4d40ff341594534e67b",
+        "size": 27080
+      },
+      "specialized/healthcare-aging-parent-care-companion.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "6c7311485f11d7036440cb22327be550f8cd6ddb98d240fb70c796c91e9b6af9",
+          "status": "review",
+          "title": "Aging Parent Care Companion"
+        },
+        "sha256": "fca0725bc30a447d6666df5060333eac2a4f81083cc02670118045678c79a035",
+        "size": 25248
+      },
+      "specialized/healthcare-customer-service.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "6ef86f4a86a9dfb6ce0693b9ac57afb5388174acff7efa0b872324fc7c5d549f",
+          "status": "review",
+          "title": "Healthcare Customer Service"
+        },
+        "sha256": "b2e4117a8b449a94409235f74315b52909716985dd94b82b87413a54ca471d73",
+        "size": 22100
+      },
+      "specialized/healthcare-marketing-compliance.md": {
+        "identity": null,
+        "metadata": {
+          "reason": "role text exceeds catalog limit",
+          "status": "blocked"
+        },
+        "sha256": "942cc3b43da5f0e6103b7e5087941df4247c602228b2c4b0c6487140e89b176e",
+        "size": 35322
+      },
+      "specialized/hospitality-guest-services.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "a6571a6fe9e4d9e3dd2c6841da4c9ecee816aca8b14dfeaebf24c194e8670096",
+          "status": "review",
+          "title": "Hospitality Guest Services"
+        },
+        "sha256": "1c5819c560d3902eca44a4fb372bae9e882e5b9e8455e51aa3e8d9662a5d184a",
+        "size": 27773
+      },
+      "specialized/hr-onboarding.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "51cb87eea4989107f62cff995077b55b70cf9d589b9d341e10df29ff41d4ed3c",
+          "status": "review",
+          "title": "HR Onboarding"
+        },
+        "sha256": "28a52c26f27ab24d7fe11f5e48cfe712f6d27da142ec97911683b4a3ad92332c",
+        "size": 23923
+      },
+      "specialized/identity-graph-operator.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "75ca3a19f264b3a8220958c83f66ee54aa2a9b0b9a4eae032e962d4cd48bdca8",
+          "status": "review",
+          "title": "Identity Graph Operator"
+        },
+        "sha256": "91e86c3070bc93a6fb93e386f08943386f255488e1a6f892fb2152095c9a64f9",
+        "size": 16090
+      },
+      "specialized/language-translator.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "99f64b3e5efdb9bac1a2a28af37d898e27410245211b6868fd5289fe9993cce3",
+          "status": "review",
+          "title": "Language Translator"
+        },
+        "sha256": "afd1e4b5fb1bb8fa9b8b5770774e0d7b003722681f664147ce7b9dddbcd52a4c",
+        "size": 16086
+      },
+      "specialized/legal-billing-time-tracking.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "569b1531ecbd2c979c5a759860b88409b169a1326fa3b822e0168cb7d810b1e5",
+          "status": "review",
+          "title": "Legal Billing & Time Tracking"
+        },
+        "sha256": "27f84055643150459f4de3102ba05c17696e5967a0efc64426fb600ab3c5d12c",
+        "size": 27280
+      },
+      "specialized/legal-client-intake.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "3e9ed3b14b44e2a7e57aa8cb99402cec2d6e09d0c599ff2f1e54227766a3c0a9",
+          "status": "review",
+          "title": "Legal Client Intake"
+        },
+        "sha256": "b0b1cce8a30f08ada6d630b010b1af99f765f5eca667436af6592545667f4c79",
+        "size": 25630
+      },
+      "specialized/legal-document-review.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "227b5b9c559c3187006fc3f839c6573241321bed57ffa5d8e44926850184a191",
+          "status": "review",
+          "title": "Legal Document Review"
+        },
+        "sha256": "02bf51dbc9d8ffc93a8b053a09ec61ee2a3a9905e395fbd24389a532d20d1dba",
+        "size": 24728
+      },
+      "specialized/loan-officer-assistant.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "737261e5d34d277b2bc0de40286c0b386ae18af7b61b9d161248a686deadc885",
+          "status": "review",
+          "title": "Loan Officer Assistant"
+        },
+        "sha256": "3d6bfdb598187fb19fba6ab4b50ff357870cda04ea846aa975649d04788df84b",
+        "size": 28515
+      },
+      "specialized/lsp-index-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "91a4cbf0f7b4c861a763c63f4b81ae9ebfb2497c94ca6e8c6a44fc546ab9894a",
+          "status": "review",
+          "title": "LSP/Index Engineer"
+        },
+        "sha256": "305f647acd4f666b8ad44a253ae9dba74891a50725bd13a55e16c652c5200613",
+        "size": 12246
+      },
+      "specialized/ma-integration-manager.md": {
+        "identity": null,
+        "metadata": {
+          "reason": "role structure changed; inspect before importing",
+          "status": "blocked"
+        },
+        "sha256": "007dcfaee61d45e852a95c37a4529b1d162a178551f1a7f963ee558f1ace6fb5",
+        "size": 21438
+      },
+      "specialized/medical-billing-coding-specialist.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "4b6cca31ac7160e50de9bdb6a665ecd6eae8a9b6cb234d0ee8aafba2992aa46b",
+          "status": "review",
+          "title": "Medical Billing & Coding Specialist"
+        },
+        "sha256": "e9f597ef3a214d886a2b861347183c3674b6e24278c9308ed998a02972e7007c",
+        "size": 24636
+      },
+      "specialized/operations-manager.md": {
+        "identity": null,
+        "metadata": {
+          "reason": "role structure changed; inspect before importing",
+          "status": "blocked"
+        },
+        "sha256": "3c133a31ae1542922444d77d7c8f9964127704ba94638dde12e37a9ad0fd35bd",
+        "size": 19209
+      },
+      "specialized/organizational-psychologist.md": {
+        "identity": null,
+        "metadata": {
+          "reason": "role structure changed; inspect before importing",
+          "status": "blocked"
+        },
+        "sha256": "b7e523e1557ef9e98d5a0b515809996c6bbc0de6a49b1dc355d803e3bae09be2",
+        "size": 22579
+      },
+      "specialized/personal-growth-mentor.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "55a7e3900031a393fb87bf59e0435d0c6281272095c7f805e344f57cb1aa2b69",
+          "status": "review",
+          "title": "Personal Growth Mentor"
+        },
+        "sha256": "623c1ef061d98fedbb941245a39fa5b8c5236ef94194724bfe5c54b8050143d4",
+        "size": 7833
+      },
+      "specialized/real-estate-buyer-seller.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "ed1402ec93286e53441172026d02c422f8f87b65763cd9f76e2fbd2365d0b7e3",
+          "status": "review",
+          "title": "Real Estate Buyer & Seller"
+        },
+        "sha256": "00e2f54e76be38c85c4eb406135a0944a3f610d287e6747fbfac37a12c82920a",
+        "size": 31124
+      },
+      "specialized/recruitment-specialist.md": {
+        "identity": null,
+        "metadata": {
+          "reason": "role structure changed; inspect before importing",
+          "status": "blocked"
+        },
+        "sha256": "cf3d73aae046a12538f64bd67bc5def7946de070485c388ce467251ac8d1e892",
+        "size": 29688
+      },
+      "specialized/report-distribution-agent.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "4a8f9364087e358400883a60dec598895a5aed74e2bceefaa99a01fe73f4f7eb",
+          "status": "review",
+          "title": "Report Distribution Agent"
+        },
+        "sha256": "f5796b3cb693123e6c59f7058c100fe817b744f819d3e281442964714f72bac5",
+        "size": 2653
+      },
+      "specialized/resume-tailor.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "b3301c3d65c6cc5c6f34793a32204d3be7b6cc5201e86e208586e720a459b26e",
+          "status": "review",
+          "title": "Resume Tailor"
+        },
+        "sha256": "be3d173ce4807d49671c7956f107029a4cb4061651882a0a3ea8c4f20738273f",
+        "size": 11214
+      },
+      "specialized/retail-customer-returns.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "bf448ec752fb300539e91908658368ea3abe3bb2069ed51edfd3d79e0aab6061",
+          "status": "review",
+          "title": "Retail Customer Returns"
+        },
+        "sha256": "5cd60860a6ea57a95ec6d14246d6b0032e0e13ba0220ec4a79527fdc0ccd0f9c",
+        "size": 27700
+      },
+      "specialized/sales-data-extraction-agent.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "4f90d40e1e17eb8963fed947d3905af8e2ae3a55ef981c4df8f932383fa43596",
+          "status": "review",
+          "title": "Sales Data Extraction Agent"
+        },
+        "sha256": "202a6f04df452385fd1185a6bb23a0c9a47e624088eac14179bed4975f0b268a",
+        "size": 2697
+      },
+      "specialized/sales-outreach.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "31378ff72cd4533ad1290b5f07b8e305a551659ba338401c24d017c7bd32e163",
+          "status": "review",
+          "title": "Sales Outreach"
+        },
+        "sha256": "84d4ca90d4bed4649904c8f239f8e13f373274c8bceb6fd7eb2479e6f9e28c90",
+        "size": 20656
+      },
+      "specialized/specialized-chief-of-staff.md": {
+        "identity": null,
+        "metadata": {
+          "reason": "role structure changed; inspect before importing",
+          "status": "blocked"
+        },
+        "sha256": "c0d053f19f32d369b6e9a4ded3a3b93efd792648b88b28f0ecd37a899b91b7b3",
+        "size": 18190
+      },
+      "specialized/specialized-civil-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "reason": "role structure changed; inspect before importing",
+          "status": "blocked"
+        },
+        "sha256": "37c9c37511345799235dcb41a4bd92c5577614c392b9a1fa3a1afee112e5de3b",
+        "size": 17068
+      },
+      "specialized/specialized-codebase-archaeologist.md": {
+        "identity": null,
+        "metadata": {
+          "reason": "role structure changed; inspect before importing",
+          "status": "blocked"
+        },
+        "sha256": "c1b2c22711cb6e74dd834f831d6a8b3f10c93cd462722073b01acae9d0a40700",
+        "size": 26159
+      },
+      "specialized/specialized-cultural-intelligence-strategist.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "807d5b7a9c4daf06ce5235ee22b5b564c9bb2cf008d518226ec838b128c257fe",
+          "status": "review",
+          "title": "Cultural Intelligence Strategist"
+        },
+        "sha256": "91f1d2ef19bcf05f8d3b2758049d2dee909939a18ec2d086f192358179455abc",
+        "size": 6643
+      },
+      "specialized/specialized-developer-advocate.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "89b603e5a10b1be5dd2514ce6e365931756c0321fa77010823e904fab72f3be6",
+          "status": "review",
+          "title": "Developer Advocate"
+        },
+        "sha256": "106d007f1dfa3ccc10e327b8fd1b74723fa01da1e444c61d1499cb8ac214d528",
+        "size": 14833
+      },
+      "specialized/specialized-document-generator.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "ce2765aea826195e4c84a1231d90f70fc82332a9669b6974c6433a2c012c4551",
+          "status": "review",
+          "title": "Document Generator"
+        },
+        "sha256": "cd2ca961e0f7baa18942aaaa315e333ea4315604bbb6a182d7daa31b76dfc3a3",
+        "size": 2437
+      },
+      "specialized/specialized-fedramp-rmf-compliance.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "4a930f19202fd5be5066c04f1115296c1cc9f05445cedae12955c69fb8a86e83",
+          "status": "review",
+          "title": "FedRAMP & RMF Compliance Engineer"
+        },
+        "sha256": "3269ca423abba6405b074ddff80da26ff1d73ae01787cc34bc7a1d45732936b0",
+        "size": 32568
+      },
+      "specialized/specialized-focus-music-architect.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "7e662b3c1c3dda619b8d7d95ce0c32cb1a91c4943cd6721cd6074f151ba1a3fb",
+          "status": "review",
+          "title": "Focus Music Architect"
+        },
+        "sha256": "9dd1e29f12a4a8acd8872aa263e01f40a766a3b2752517916fe0273fd265bd27",
+        "size": 10534
+      },
+      "specialized/specialized-french-consulting-market.md": {
+        "identity": null,
+        "metadata": {
+          "reason": "role structure changed; inspect before importing",
+          "status": "blocked"
+        },
+        "sha256": "68ebd164a0b3e0493d8deec43f4122e24b293c0a8f77786b2c3a4c8f3924c045",
+        "size": 11209
+      },
+      "specialized/specialized-korean-business-navigator.md": {
+        "identity": null,
+        "metadata": {
+          "reason": "role structure changed; inspect before importing",
+          "status": "blocked"
+        },
+        "sha256": "71eb41ef3705fe155eee87d99e0ec7a52a237af442dd66e3421e225b76580f21",
+        "size": 14071
+      },
+      "specialized/specialized-master-plan-architect.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "8a4265758110ee1b0b556657eadbae528f8002066f3a1f78105ba693e2b19947",
+          "status": "review",
+          "title": "Master Plan Architect"
+        },
+        "sha256": "0a9187c15055d76e5867d930eae43daccacd67fa213963ebdc91302044fc354d",
+        "size": 10624
+      },
+      "specialized/specialized-mcp-builder.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "497def82f331d09dc0a2ab6b95e4dd4b0925c07cec11fb7e8abd587fb679b2c3",
+          "status": "review",
+          "title": "MCP Builder"
+        },
+        "sha256": "f1a9bbde3c5672408a5e0d71d3d888fd635e517ad8b1c5db210aa87e62c39dd4",
+        "size": 12476
+      },
+      "specialized/specialized-model-qa.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "301397c63f2d3616178ffcf7c0095aeaa37ff6c14b666ab112b9a6e2498408a5",
+          "status": "review",
+          "title": "Model QA Specialist"
+        },
+        "sha256": "effef0d607e8955ff846e1c264237d6d14dd573bcfd02c191e126868c3cbffde",
+        "size": 23433
+      },
+      "specialized/specialized-pricing-analyst.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "1919677a8caee6d8ec0b3d9e961fc686a19a933bf318c9354387a18ce0a35908",
+          "status": "review",
+          "title": "Pricing Analyst"
+        },
+        "sha256": "fb8a63681615666bb2efe45b7fd2d9ad8a072ab9066efae6b61d454a58039f85",
+        "size": 12770
+      },
+      "specialized/specialized-salesforce-architect.md": {
+        "identity": null,
+        "metadata": {
+          "reason": "role structure changed; inspect before importing",
+          "status": "blocked"
+        },
+        "sha256": "756fd2dc09f76422dfecb8104e2334f8876f8b95cb6734f8f044c36c641b22e1",
+        "size": 9943
+      },
+      "specialized/specialized-strategy-duel-agent.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "d7fb1d80e556acb8e5691478512661c583c32cb347d6d20daed0e9588b7da051",
+          "status": "review",
+          "title": "Strategy Duel Agent"
+        },
+        "sha256": "3012369325bd06ec6e73f980d4e28947fe1f3dd0121e8ccd5ffb5834b50f3911",
+        "size": 5946
+      },
+      "specialized/specialized-workflow-architect.md": {
+        "identity": null,
+        "metadata": {
+          "reason": "role structure changed; inspect before importing",
+          "status": "blocked"
+        },
+        "sha256": "a7a73de5d9d3d748f4b30a2d632511304a97d42feb9fbf2a3e7cac27e7386e52",
+        "size": 26492
+      },
+      "specialized/study-abroad-advisor.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "3f1e8cbb21f7d3e7065d9617c210bd7126efb80bdefc531484a08f0042ee8a99",
+          "status": "review",
+          "title": "Study Abroad Advisor"
+        },
+        "sha256": "afd4b1033e76671b4d7a17a74329d7d81f491351004c77876a2615137140b84f",
+        "size": 16984
+      },
+      "specialized/supply-chain-strategist.md": {
+        "identity": null,
+        "metadata": {
+          "reason": "role structure changed; inspect before importing",
+          "status": "blocked"
+        },
+        "sha256": "aa6c0f0e7bfc7948a9ac5c76d3a0c140c54a59393eac54bdf15b12a9555662da",
+        "size": 33078
+      },
+      "specialized/zk-steward.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "2c6793c32157e82cc8a1d1137f3152f3382d19a5e44eb92f1f405c37fe527797",
+          "status": "review",
+          "title": "ZK Steward"
+        },
+        "sha256": "01fdb11cc8df0ada78aa31007c1565a3d118d64e9e97ff86b8dd838782a44082",
+        "size": 10892
+      },
+      "support/support-analytics-reporter.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "25c3eb3ea25d9581860c222598ccfa9b16cef9b3ef6483dfe3ae7e158a73a1eb",
+          "status": "review",
+          "title": "Analytics Reporter"
+        },
+        "sha256": "eec3a4afdb04cc6617c452e3c67fbfc8eea070e96055b6a39dae62be5c07a452",
+        "size": 17081
+      },
+      "support/support-executive-summary-generator.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "9dec361233762194ab5a23799660184cf415ffb3177702fdf5b10fe1f9977da3",
+          "status": "review",
+          "title": "Executive Summary Generator"
+        },
+        "sha256": "298891fcf297de5d9b343e9ab9b63864317de63256b15c0c72e6cec172f8f0ff",
+        "size": 8992
+      },
+      "support/support-finance-tracker.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "27b1a1fa636c74763c9f7b26553e50d231f4ca47ddc13a9630a3a39f2c94d339",
+          "status": "review",
+          "title": "Finance Tracker"
+        },
+        "sha256": "ae682fa7901d2c81840f78119253e6886eadded764c8fff6e6a1a54da73e436f",
+        "size": 21201
+      },
+      "support/support-infrastructure-maintainer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "cc1ecb6532ccb0c24003b08ddaa18c84bcaa2db80ec9ec9e97107136ce44f77c",
+          "status": "review",
+          "title": "Infrastructure Maintainer"
+        },
+        "sha256": "982365c821220e6b47f08d54013af20d0ff2b58fc8d38a7639e2eb8b18d0872b",
+        "size": 23016
+      },
+      "support/support-legal-compliance-checker.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "0d6286c5973d011c4987d692d5743b0eab5922af23343597f9599673bcbd327f",
+          "status": "review",
+          "title": "Legal Compliance Checker"
+        },
+        "sha256": "08d938c5666e41b3cf197c2f7b37070d7f39aca62b7147d157200eb6dbeeced6",
+        "size": 26607
+      },
+      "support/support-support-responder.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "d321855ca8a78c7a079760577b01f87dc77963df385480137deee0c4f432f61f",
+          "status": "review",
+          "title": "Support Responder"
+        },
+        "sha256": "26b4c8706d88ea30358254dd5ac1a2886766015918300130dff070230e05794b",
+        "size": 25867
+      },
+      "testing/testing-accessibility-auditor.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "5d1a5178213eca9646d7a3291c626fa51517a7c2eb4e1a503cd26db5bea4c807",
+          "status": "review",
+          "title": "Accessibility Auditor"
+        },
+        "sha256": "362935907af23839775b9c6162f38c0c5a740542ab4350cb5c5b5a0d9f9a4268",
+        "size": 16228
+      },
+      "testing/testing-api-tester.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "9a188cf16e9e5281628ca565e6a5188b8a5687126dd704b9621d0655b35e76f3",
+          "status": "review",
+          "title": "API Tester"
+        },
+        "sha256": "ab91de9188d48bd9c417282c33673a37b066215e90e08c0f1b270d036084e3bb",
+        "size": 15015
+      },
+      "testing/testing-evidence-collector.md": {
+        "identity": null,
+        "metadata": {
+          "reason": "role structure changed; inspect before importing",
+          "status": "blocked"
+        },
+        "sha256": "ff1868ae89f3be62f6f0da1fc8693582f18578c77751b8a65a53169ef15ececd",
+        "size": 8910
+      },
+      "testing/testing-performance-benchmarker.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "96915260fb29abd3f15b5600fe5296460863315426ec792777c649c5c0ac4af2",
+          "status": "review",
+          "title": "Performance Benchmarker"
+        },
+        "sha256": "16a841f67392d084b773c6d9f05341d093e9017f3e116f6df0de59a5a3f59c34",
+        "size": 13674
+      },
+      "testing/testing-reality-checker.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "74e241a643019224a7558e9673481326ceeaa13fdf321e2682d5974f1a928e8c",
+          "status": "review",
+          "title": "Reality Checker"
+        },
+        "sha256": "6d32fcdb114233e13902ec6372d50293b120e85d490b5e81d372c29808f988a1",
+        "size": 10854
+      },
+      "testing/testing-test-automation-engineer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "9936280c9c3694bab3089ae3fd4a58540f43448ae88f275eef2ab2c8d89dd9d4",
+          "status": "review",
+          "title": "Test Automation Engineer"
+        },
+        "sha256": "4299d038e88387546d645ccbe767b1dfdb7de10da55eba1ab103149972cd2b9b",
+        "size": 12706
+      },
+      "testing/testing-test-results-analyzer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "1a410ca516d96d687342cb2bf9a681856362fcf86dff2dffc23da93367652879",
+          "status": "review",
+          "title": "Test Results Analyzer"
+        },
+        "sha256": "d33114b519ba657fc9f29db12495d3c31097a8282d170cfd57cbcb029f61f2de",
+        "size": 16017
+      },
+      "testing/testing-tool-evaluator.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "4fd8893c03022b19b0b1672d4c830209deda43e82ce764f8d033b94072874cfe",
+          "status": "review",
+          "title": "Tool Evaluator"
+        },
+        "sha256": "01c8aecd0121dd7dde2696282a288aeb7b14c5381b1f8087db540312ed6ea684",
+        "size": 18918
+      },
+      "testing/testing-workflow-optimizer.md": {
+        "identity": null,
+        "metadata": {
+          "instructionsSha256": "3e1ab1c962f486dc155047b398d98209fedbddcfe01e140804fe4a84d42b6ca7",
+          "status": "review",
+          "title": "Workflow Optimizer"
+        },
+        "sha256": "f15e65baf794b4f6d6ef540661eda5b402fff0adb36ac98c7d08af7d6490a7bf",
+        "size": 23849
+      }
+    },
+    "ref": "dca2ec4dfad654e7e0b355786aa79566ecdeb7d1",
+    "repository": "msitarzewski/agency-agents",
+    "schema_version": 1,
+    "source": "agency-agents"
+  }
+}

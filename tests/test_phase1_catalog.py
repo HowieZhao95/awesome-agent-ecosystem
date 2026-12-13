@@ -322,9 +322,12 @@ class Phase1CatalogTests(unittest.TestCase):
         tested = {row["id"]: row["verification"]["tested_hosts"] for row in resources
                   if row["id"] in pins}
         self.assertEqual(tested, {role: ["thusdesign-web"] for role in pins})
-        evidence = (ROOT / "docs/evidence/agent-roles-2026-12-13.md").read_text()
-        for role, pin in pins.items():
-            self.assertIn(f'| `{role}` | `{pin["instructionsSha256"][:8]}` |', evidence)
+        for role in (row for row in resources if row["id"] in pins):
+            pin = pins[role["id"]]
+            locator = role["verification"]["evidence"][0]["locator"]
+            self.assertTrue(locator.startswith("docs/evidence/") and ".." not in Path(locator).parts)
+            evidence = (ROOT / locator).read_text()
+            self.assertIn(f'| `{role["id"]}` | `{pin["instructionsSha256"][:8]}` |', evidence)
 
     def test_validator_rejects_wrong_source_role_and_unlocked_git_reference(self):
         temp, root = fixture_root()

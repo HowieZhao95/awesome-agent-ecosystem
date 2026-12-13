@@ -477,6 +477,30 @@ def validate_data(categories_doc, sources_doc, resources_doc):
     return errors
 
 
+def validate_agent_pins(roles, pins):
+    """Bind each approved public ID to exactly one immutable upstream identity."""
+    if set(pins) != set(roles):
+        return ["manifest and agent identities disagree"]
+    errors, identities = [], set()
+    for key, row in roles.items():
+        role, pin = row["agent"], pins[key]
+        source = row["provenance"]["content_source"]
+        upstream = row["provenance"]["upstream"]
+        identity = (source, pin.get("package") or pin.get("path"))
+        digests = ["fileSha256", "licenseSha256"]
+        if source == "openclaw":
+            digests.append("packageSha256")
+        if (identity in identities or pin.get("source") != source
+                or pin.get("path") != upstream.get("path")
+                or pin.get("package") != upstream.get("selector")
+                or pin.get("version") != upstream["ref"]["value"] or pin.get("version") != role.get("version")
+                or pin.get("instructionsSha256") != role.get("sha256")
+                or any(not re.fullmatch("[0-9a-f]{64}", pin.get(k, "")) for k in digests)):
+            errors.append(f"manifest and agent source disagree: {key}")
+        identities.add(identity)
+    return errors
+
+
 def validate_catalog(root=ROOT):
     root = Path(root)
     errors = []
@@ -490,18 +514,7 @@ def validate_catalog(root=ROOT):
         from source_tools.core import validate_catalog_manifest
         try:
             manifest = json.loads(manifest_path.read_text())
-            pinned = manifest.get("agents", {})
-            if set(pinned) != set(agents):
-                errors.append("manifest and agent identities disagree")
-            for key, row in agents.items():
-                profile = row["agent"]
-                item = pinned.get(key, {})
-                if (item.get("source") != row["provenance"]["content_source"]
-                        or item.get("version") != profile.get("version")
-                        or item.get("instructionsSha256") != profile.get("sha256")
-                        or not re.fullmatch("[0-9a-f]{64}", item.get("fileSha256", ""))
-                        or not re.fullmatch("[0-9a-f]{64}", item.get("licenseSha256", ""))):
-                    errors.append(f"manifest and agent source disagree: {key}")
+            errors.extend(validate_agent_pins(agents, manifest.get("agents", {})))
             source_id = manifest.get("source_id", "")
             if not isinstance(source_id, str) or not IDENTIFIER.fullmatch(source_id):
                 raise ValueError("invalid manifest source identity")

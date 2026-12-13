@@ -12,13 +12,14 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 from source_tools.core import SnapshotError
 from source_tools import agents
+import validate
 from validate import validate_data
 
 
-def package(body="Review text", **extra):
-    name = "@openclaw/reviewer"
-    meta = {"name": name, "version": "1.2.3", "license": "MIT", "openclaw": {"template": "CLAW.md"}}
-    role = {"schemaVersion": 1, "agent": {"id": "reviewer", "name": "Review", "description": "Check the work"}, **extra}
+def package(body="Review text", *, slug="reviewer", version="1.2.3", license="MIT", **extra):
+    name = "@openclaw/" + slug
+    meta = {"name": name, "version": version, "license": license, "openclaw": {"template": "CLAW.md"}}
+    role = {"schemaVersion": 1, "agent": {"id": slug, "name": "Review", "description": "Check the work"}, **extra}
     data = io.BytesIO()
     with tarfile.open(fileobj=data, mode="w:gz") as tar:
         for path, content in [("package.json", json.dumps(meta)), ("CLAW.md", "---\n" + yaml.safe_dump(role) + "---\n" + body),
@@ -28,8 +29,8 @@ def package(body="Review text", **extra):
             file.size = len(raw)
             tar.addfile(file, io.BytesIO(raw))
     raw = data.getvalue()
-    entry = {"id": name, "version": "1.2.3", "type": "template", "state": "available", "publisher":{"id":"openclaw","trust":"official"}, "install": {"candidates": [
-        {"sourceRef":"public-clawhub","package": name, "version":"1.2.3", "integrity": "sha256:" + hashlib.sha256(raw).hexdigest()}
+    entry = {"id": name, "version": version, "type": "template", "state": "available", "publisher":{"id":"openclaw","trust":"official"}, "install": {"candidates": [
+        {"sourceRef":"public-clawhub","package": name, "version": version, "integrity": "sha256:" + hashlib.sha256(raw).hexdigest()}
     ]}}
     return entry, raw
 
@@ -76,15 +77,30 @@ class AgentTests(unittest.TestCase):
                                           for key in ("categories","sources","resources")]
         roles = [r for r in resources["resources"] if r["classification"]["category"] == "agents"]
         self.assertEqual({r["provenance"]["content_source"] for r in roles}, {"openclaw","agency-agents"})
-        self.assertEqual(len(roles), 8)
+        pins = json.loads((ROOT / "data/catalog-manifest.json").read_text())["agents"]
+        self.assertEqual({r["id"] for r in roles}, set(pins))
         self.assertEqual(validate_data(categories, sources, resources), [])
         for r in roles:
             self.assertEqual(r["agent"]["sha256"], hashlib.sha256(r["agent"]["instructions"].encode()).hexdigest())
             self.assertTrue(r["agent"]["notice"])
-            self.assertIn(r["id"], json.loads((ROOT/"data/catalog-manifest.json").read_text())["agents"])
         roles[0]["agent"]["notice"] = ""
         self.assertTrue(any("agent" in s and "notice" in s for s in validate_data(categories, sources, resources)))
         roles[0]["agent"]["tools"] = ["bash"]
         self.assertTrue(any("agent" in s and "field" in s for s in validate_data(categories, sources, resources)))
         roles[0]["agent"]["instructions"] += "unreviewed"
         self.assertTrue(any("agent" in s and "digest" in s for s in validate_data(categories, sources, resources)))
+
+    def test_release_pins_bind_the_approved_source_version_path_and_package(self):
+        items = json.loads((ROOT / "site/catalog.json").read_text())["resources"]["resources"]
+        roles = {item["id"]: item for item in items if "agent" in item}
+        pins = json.loads((ROOT / "data/catalog-manifest.json").read_text())["agents"]
+        self.assertEqual(validate.validate_agent_pins(roles, pins), [])
+        for role, field, value in [
+            ("agent_aa_ui_designer", "path", "design/other.md"),
+            ("agent_oc_product_manager", "package", "@openclaw/other"),
+            ("agent_oc_product_manager", "packageSha256", "broken"),
+            ("agent_oc_product_manager", "version", "latest"),
+        ]:
+            invalid = {**pins, role: {**pins[role], field: value}}
+            with self.subTest(role=role, field=field):
+                self.assertTrue(validate.validate_agent_pins(roles, invalid))

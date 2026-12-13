@@ -16,8 +16,11 @@ concurrency:
 jobs:
   sync:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
       - uses: actions/setup-python@v5
         with:
@@ -38,18 +41,19 @@ jobs:
         run: python scripts/validate.py
 
       - name: Snapshot locked upstream sources
+        id: snapshot
         env:
-          GITHUB_TOKEN: ${{ secrets.GH_TOKEN || github.token }}
+          GITHUB_TOKEN: ${{ github.token }}
         run: python scripts/auto-source-sync.py --output-dir docs/evidence/source-sync
 
       - name: Verify generated catalog remains unchanged
         run: |
+          python scripts/validate.py
+          python scripts/validate-discovery.py
           npm run generate
-          git diff --exit-code -- README.md site/data.js site/catalog.json src/generated
+          git diff --exit-code -- data/resources.yaml data/sources.yaml data/categories.yaml data/discovery README.md site/data.js site/catalog.json src/generated
 
-      # Prefer secrets.GH_TOKEN (PAT / fine-grained, not GITHUB_TOKEN) so the PR author is a
-      # real user and pull_request triggers quality-gate/validate. github.token fallback creates
-      # github-actions[bot] PRs that skip same-repo workflows; see MAINTENANCE.md "Bot PR 与 quality-gate".
+      # Only this step needs the optional PR publisher credential.
       - name: Open update PR
         uses: peter-evans/create-pull-request@v6
         with:
@@ -62,10 +66,16 @@ jobs:
             docs/evidence/source-sync/*.json
             data/catalog-manifest.json
           body: |
+            **Agent 候选周报**
+
+            ${{ steps.snapshot.outputs.agent_summary }}
+
+            先查看 `docs/evidence/source-sync/` 本次变更的报告。按 [审核步骤](https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/main/docs/source-tools.md#agent-roles) 复核正文、许可和宿主验证。合并周报只更新候选证据，上架须逐项确认并更新发布清单。已招募副本保持不变。
+
             已登记来源的固定 commit、完整性和候选差异，详见来源报告及 Actions 日志。
             如已登记 P0 资产，catalog manifest 会随该资产的固定来源版本一起更新。
             本 PR 不更改历史发现队列，不自动晋级资源，也不触发产品安装或生产同步。
 
             人工确认无误且 **quality-gate / validate 绿勾** 后 merge 即可。
-            若 Checks 无 validate（常见于默认 GITHUB_TOKEN 开的 bot PR）：Close → Reopen 后重跑，见 MAINTENANCE.md。
+            若 Checks 等待批准或缺少 validate，请按 MAINTENANCE.md 处理。
           labels: data-sync

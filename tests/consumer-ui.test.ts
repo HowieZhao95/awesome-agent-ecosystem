@@ -434,13 +434,14 @@ test('roles use the same category, localized search, publisher filter and host a
   const role = catalog.resources.resources.find(item => item.id === 'agent_aa_ui_designer')!;
   const ui = await mount({ catalog, host, experience: 'consumer', locale:'zh-CN' }, '#/browse?category=agents&source=agency-agents');
   try {
-    assert.equal(ui.container.querySelectorAll('[data-resource-card]').length, 5);
+    const expected = catalog.resources.resources.filter(item => item.agent && item.provenance.content_source === 'agency-agents').length;
+    assert.equal(ui.container.querySelectorAll('[data-resource-card]').length, expected);
     assert.equal(ui.container.querySelector<HTMLSelectElement>('select[name=source]')?.value, 'agency-agents');
     assert.match(ui.container.textContent!, /界面设计师/);
     assert.equal(filterBrowseResources(catalog,{category:'agents',query:'界面设计师'})[0]?.id,role.id);
     assert.equal(filterBrowseResources(catalog,{category:'agents',query:'UI Designer'})[0]?.id,role.id);
     assert.equal(filterBrowseResources(catalog,{category:'agents',query:'ブランド管理者'})[0]?.id,'agent_aa_brand_guardian');
-    assert.equal(ui.container.querySelectorAll('[data-agent-avatar]').length,5);
+    assert.equal(ui.container.querySelectorAll('[data-agent-avatar]').length,expected);
   } finally { ui.close(); }
   const full = {...catalog, availability:{ ...catalog.availability, [role.id]:[host.hostId] }};
   const saved:string[]=[];

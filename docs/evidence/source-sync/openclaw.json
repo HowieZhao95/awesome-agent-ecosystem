@@ -1,0 +1,312 @@
+{
+  "diff": {
+    "changes": [
+      {
+        "kind": "added",
+        "path": "@openclaw/api-integration-engineer"
+      },
+      {
+        "kind": "added",
+        "path": "@openclaw/appliance-care-coordinator"
+      },
+      {
+        "kind": "added",
+        "path": "@openclaw/conference-opportunity-scout"
+      },
+      {
+        "kind": "added",
+        "path": "@openclaw/customer-support"
+      },
+      {
+        "kind": "added",
+        "path": "@openclaw/dr-claw"
+      },
+      {
+        "kind": "added",
+        "path": "@openclaw/executive-assistant"
+      },
+      {
+        "kind": "added",
+        "path": "@openclaw/facilities-operations-coordinator"
+      },
+      {
+        "kind": "added",
+        "path": "@openclaw/quality-assurance-lead"
+      },
+      {
+        "kind": "added",
+        "path": "@openclaw/recruiting-coordinator"
+      },
+      {
+        "kind": "added",
+        "path": "@openclaw/release-coordinator"
+      },
+      {
+        "kind": "added",
+        "path": "@openclaw/repository-operations-manager"
+      },
+      {
+        "kind": "added",
+        "path": "@openclaw/security-analyst"
+      },
+      {
+        "kind": "added",
+        "path": "@openclaw/software-maintainer"
+      },
+      {
+        "kind": "added",
+        "path": "@openclaw/subscription-manager"
+      },
+      {
+        "kind": "added",
+        "path": "@openclaw/web-evidence-researcher"
+      }
+    ],
+    "complete": true,
+    "failures": [],
+    "from_ref": "approved",
+    "source": "openclaw",
+    "to_ref": "02489a545cbcac7fc5aac595c1926dd3c1d23ed44dc5190bff7fb1fddcc17591"
+  },
+  "snapshot": {
+    "complete": true,
+    "failures": [],
+    "files": {
+      "@openclaw/accessibility-review-coordinator": {
+        "identity": "@openclaw/accessibility-review-coordinator",
+        "metadata": {
+          "fileSha256": "26c4f155aead55dcb30a015fc1bb3652934326be857cb63c260ff3c83dfde69a",
+          "instructionsSha256": "5e0cc82d64de2a9d9eae1bdb0f8bac5b3f427010950ee51a4918338bf628ced2",
+          "licenseSha256": "bb20b29831d2b66d603441793c40a17345211b52e14eecccc742ca609181023c",
+          "path": "CLAW.md",
+          "status": "review",
+          "title": "Accessibility review coordinator",
+          "version": "0.1.5"
+        },
+        "sha256": "2475d005b14970d24a3a1dc50b2b4d11138c39e34a598362cef4190a22b44f7b",
+        "size": 151691
+      },
+      "@openclaw/api-integration-engineer": {
+        "identity": "@openclaw/api-integration-engineer",
+        "metadata": {
+          "fileSha256": "08b03b1eb51ac8bfd08602d90ffd6ae276301e2d7d3d3fe86bd1cf8865cd14f5",
+          "instructionsSha256": "8c8855cdc3eabaf1da826291f1adeb7ebb1aa7ef35d75587cb1969a21501bafd",
+          "licenseSha256": "3f30ee85e6dab52baaa03757e5b05a597d69d976e68560c5c113470d3ca2471a",
+          "path": "CLAW.md",
+          "status": "review",
+          "title": "API integration engineer",
+          "version": "0.1.5"
+        },
+        "sha256": "d5085af0e1de21cac61e100aca6b76c11e0070a04f841972fac128d198726ef2",
+        "size": 154794
+      },
+      "@openclaw/appliance-care-coordinator": {
+        "identity": "@openclaw/appliance-care-coordinator",
+        "metadata": {
+          "fileSha256": "e480c6d45a53c3d982302c25237865aa12baa573a50fe8b2a374af5efe9dd979",
+          "instructionsSha256": "6f42bffaef97ad2dbd9f82bdb67ef041b0367eccf4e0535e0dab4758b55072e9",
+          "licenseSha256": "4c41e9ecc9edec4be0caeb27915e484aaf3336ef66dc96c65c418fc4ba155677",
+          "path": "CLAW.md",
+          "status": "review",
+          "title": "Appliance care coordinator",
+          "version": "0.1.5"
+        },
+        "sha256": "4bc8b7034d8da0f2463d4f0cfb7f6f81636f0535156d153abbe547583003e4db",
+        "size": 151867
+      },
+      "@openclaw/conference-opportunity-scout": {
+        "identity": "@openclaw/conference-opportunity-scout",
+        "metadata": {
+          "fileSha256": "1343ec7c73395cf62504f49e56f0965209a47b414602b826e2bc58f94dfde235",
+          "instructionsSha256": "5fb1d500b296d789b03f1530414137d2cd46d0e556154686b758b392817a9808",
+          "licenseSha256": "45c6c17ab2bb824e71b64ac688126174969934c533b64283f00642267ec2c7f3",
+          "path": "CLAW.md",
+          "status": "review",
+          "title": "Conference opportunity scout",
+          "version": "0.1.5"
+        },
+        "sha256": "7161cdbe412487e19c0da6343d1243623d3f281345327ed249fc8615a5d55d1f",
+        "size": 93383
+      },
+      "@openclaw/content-operations": {
+        "identity": "@openclaw/content-operations",
+        "metadata": {
+          "fileSha256": "8b26ccec661cbb0d190691a026ecbb2c85523146ed180230c27e6bec1c759779",
+          "instructionsSha256": "2091af8ad539c8e2a688f54a3373c14b41b787c29c7cc1f14e85dfe3a711153a",
+          "licenseSha256": "85578852e446e311769c705da6088b3433ce2896579f02726f201e27a68cd197",
+          "path": "CLAW.md",
+          "status": "review",
+          "title": "Content operations",
+          "version": "0.1.5"
+        },
+        "sha256": "f3f33606b9cbe10dee5806dbe45bc51bb478046685ac4158d69891d6a167abb2",
+        "size": 190983
+      },
+      "@openclaw/customer-support": {
+        "identity": "@openclaw/customer-support",
+        "metadata": {
+          "reason": "template requires a manual dependency review",
+          "status": "blocked",
+          "version": "0.1.5"
+        },
+        "sha256": "427d205ea595b3258d1b09ca90899c247381b15df8c7a0509df9e610ec3c00f8",
+        "size": 92021
+      },
+      "@openclaw/dr-claw": {
+        "identity": "@openclaw/dr-claw",
+        "metadata": {
+          "reason": "template requires a manual dependency review",
+          "status": "blocked",
+          "version": "0.3.1"
+        },
+        "sha256": "c217f144573c6d4e764948916de2ecb139b83a188461cf1d1a77340a5624e75b",
+        "size": 128135
+      },
+      "@openclaw/executive-assistant": {
+        "identity": "@openclaw/executive-assistant",
+        "metadata": {
+          "fileSha256": "d90cce781d98a4545d6fdd8dcc2c6634dd327507f75d2e8d2fec1fcbfb5f1430",
+          "instructionsSha256": "8a7321264dbfc741b1cef0f17ad280b9fa0814e87b1c28a276f3240acde263a6",
+          "licenseSha256": "26da464f95b62f46aeab0c1ab77433ea67def853644414791805b96bcc66cce5",
+          "path": "CLAW.md",
+          "status": "review",
+          "title": "Executive assistant",
+          "version": "0.1.5"
+        },
+        "sha256": "3f02a9715d26a85c3f4c1e59de8c305d9d3c9e11fe2ea58e0c2860b3f7e00aeb",
+        "size": 137969
+      },
+      "@openclaw/facilities-operations-coordinator": {
+        "identity": "@openclaw/facilities-operations-coordinator",
+        "metadata": {
+          "fileSha256": "52f75b5097136f14f5194fa4a14e0c627df68ab725b788fa728e799a53ec9062",
+          "instructionsSha256": "e02df0f5859ac3216941ab036aa68ac598162ced9554ca90681d86823cf9bf5b",
+          "licenseSha256": "9955837e58f6e1b86f9137a113f30f6c9bb4eb80507137dcbf465cb5920b6d2c",
+          "path": "CLAW.md",
+          "status": "review",
+          "title": "Facilities operations coordinator",
+          "version": "0.1.5"
+        },
+        "sha256": "effb6db5a8fc385f5d85252a28513ff6aaa42caab209c1d14c87663c99f143c7",
+        "size": 151655
+      },
+      "@openclaw/product-manager": {
+        "identity": "@openclaw/product-manager",
+        "metadata": {
+          "fileSha256": "7cb6a4498dbbbe4b9a17f093cbf55008d57e43bb48f82e3c70206d0cac200416",
+          "instructionsSha256": "88610eb8fd92219116b5a627eabd84d615c595b366218738e7eef337e35d126c",
+          "licenseSha256": "00d71128e61d8d753e77a933d0918347ce64bf4fcb3942f72f6fd1d93c2cf48c",
+          "path": "CLAW.md",
+          "status": "review",
+          "title": "Product manager",
+          "version": "0.1.5"
+        },
+        "sha256": "e6b27db9d81fb006757ed85a175cc03167b06ba37c4e5bad7fae06a1ea7f68e8",
+        "size": 90488
+      },
+      "@openclaw/quality-assurance-lead": {
+        "identity": "@openclaw/quality-assurance-lead",
+        "metadata": {
+          "fileSha256": "10685407aed617eed57563ff3e521fe9707a32bd1c66c2c160db66a5ef822d53",
+          "instructionsSha256": "c38d2195bd4c38121bf8e30b27269a6b3a003a15c334d6c593026d3b0637751a",
+          "licenseSha256": "8ad1941725aee7fce6ed76755476e3f963ee23019feb7432870840966edbf833",
+          "path": "CLAW.md",
+          "status": "review",
+          "title": "Quality assurance lead",
+          "version": "0.1.5"
+        },
+        "sha256": "d3a8b08e6ab1bc36e3af094379bec6e0aa13a563d845adb97e418414a9a4556f",
+        "size": 148366
+      },
+      "@openclaw/recruiting-coordinator": {
+        "identity": "@openclaw/recruiting-coordinator",
+        "metadata": {
+          "fileSha256": "70c453e4a8c03058ba1f567aca4b5058b329c057429de7923e30996c095439f7",
+          "instructionsSha256": "820ba01e732d3c31d5af9cc50c9cb62c593740f654dd0d8ac8c04f854bfe03fc",
+          "licenseSha256": "97fa7d8dff7428da574613344eb79a862b9bf2bcd3c501833e1d65dd13266deb",
+          "path": "CLAW.md",
+          "status": "review",
+          "title": "Recruiting coordinator",
+          "version": "0.1.5"
+        },
+        "sha256": "e8ace46d9e491345285ea0302473ad0f2b3734ac791592bc0d3d4fc942d9eaec",
+        "size": 115931
+      },
+      "@openclaw/release-coordinator": {
+        "identity": "@openclaw/release-coordinator",
+        "metadata": {
+          "reason": "template requires a manual dependency review",
+          "status": "blocked",
+          "version": "0.1.5"
+        },
+        "sha256": "0299635b184eefdbd82d7b1184c6e1f711f4a04e9a007f770af32fb62faa1943",
+        "size": 91965
+      },
+      "@openclaw/repository-operations-manager": {
+        "identity": "@openclaw/repository-operations-manager",
+        "metadata": {
+          "fileSha256": "5d1b6b68e73c9fab1eea68066b8c00909e48de84376f723c2f52cb4b87f4fba6",
+          "instructionsSha256": "f6ad22a4fc21490643cbd282297001df5b21a80df1dc7eeed64bc1d2ecace838",
+          "licenseSha256": "3066654e678a700b47fe6dc6fffb323a644971b52b49ccc8e3320e4ad30148a2",
+          "path": "CLAW.md",
+          "status": "review",
+          "title": "Repository Operations Manager",
+          "version": "0.1.4"
+        },
+        "sha256": "08043713575a2f1178936c8874357cdcf5d198121d8240054f59b772516885b2",
+        "size": 214314
+      },
+      "@openclaw/security-analyst": {
+        "identity": "@openclaw/security-analyst",
+        "metadata": {
+          "fileSha256": "7ac492a098fde5b2e6d8ed733c2456b872bbd0f66bd03001c2e160a7e94b829d",
+          "instructionsSha256": "17a6af4a6ac1da28603fcba67d778e8d4dfde40dce49e6ed893df0e73f0b5011",
+          "licenseSha256": "7e979bdc960fa11fe8c6ecc0fdebed9806bdb4c1be139b97b97d26edcc893106",
+          "path": "CLAW.md",
+          "status": "review",
+          "title": "Security analyst",
+          "version": "0.1.5"
+        },
+        "sha256": "277f3ab50145ee68fbacf38bad417a2f11099d9ab23e6fcc97d1ad3c4cd6d1d3",
+        "size": 150742
+      },
+      "@openclaw/software-maintainer": {
+        "identity": "@openclaw/software-maintainer",
+        "metadata": {
+          "reason": "template requires a manual dependency review",
+          "status": "blocked",
+          "version": "0.1.5"
+        },
+        "sha256": "16e9fcda27d057ee85636ed037c63192d688679027e497df88f2a87dda814744",
+        "size": 135966
+      },
+      "@openclaw/subscription-manager": {
+        "identity": "@openclaw/subscription-manager",
+        "metadata": {
+          "fileSha256": "a87f5ffbdd891e6bb34b4220752f31cf6901ff2b09b313d457e4f41326877f34",
+          "instructionsSha256": "c58e84fcc85cdb24649e0d6a440a8f4ed423d8ffc7cd6031aa340dfca9e8cef1",
+          "licenseSha256": "660851d8c092e0bc99c0c4d2179613c4bce0e012cd2c440a129b268ae62e5724",
+          "path": "CLAW.md",
+          "status": "review",
+          "title": "Subscription manager",
+          "version": "0.1.5"
+        },
+        "sha256": "8a2a211e7e80b4ba7c701e7ecea11c8b87b3b2802035950dcf7008f780eb5e0e",
+        "size": 108972
+      },
+      "@openclaw/web-evidence-researcher": {
+        "identity": "@openclaw/web-evidence-researcher",
+        "metadata": {
+          "reason": "template requires a manual dependency review",
+          "status": "blocked",
+          "version": "0.1.5"
+        },
+        "sha256": "22c4acb2b3697f5b17dc43fb575e987687d244958cdba3d9dfed54e94346a40f",
+        "size": 146142
+      }
+    },
+    "ref": "02489a545cbcac7fc5aac595c1926dd3c1d23ed44dc5190bff7fb1fddcc17591",
+    "schema_version": 1,
+    "source": "openclaw"
+  }
+}
