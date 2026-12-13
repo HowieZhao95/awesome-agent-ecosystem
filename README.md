@@ -487,9 +487,9 @@ Design-system profiles link the actual manifest, design rules and token CSS file
 | [Brand Guardian](https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/design/design-brand-guardian.md) (`agent_aa_brand_guardian`) | — | curated | usable | usage-tested | thusdesign-web | verified |
 | [Visual Storyteller](https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/design/design-visual-storyteller.md) (`agent_aa_visual_storyteller`) | — | curated | usable | usage-tested | thusdesign-web | verified |
 | [Image Prompt Engineer](https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/design/design-image-prompt-engineer.md) (`agent_aa_image_prompt`) | — | curated | usable | usage-tested | thusdesign-web | verified |
-| [Accessibility review coordinator](https://clawhub.ai/@openclaw/accessibility-review-coordinator) (`agent_oc_accessibility`) | — | curated | usable | usage-tested | thusdesign-web | verified |
-| [Content operations](https://clawhub.ai/@openclaw/content-operations) (`agent_oc_content_operations`) | — | curated | usable | usage-tested | thusdesign-web | verified |
-| [Product manager](https://clawhub.ai/@openclaw/product-manager) (`agent_oc_product_manager`) | — | curated | usable | usage-tested | thusdesign-web | verified |
+| [Accessibility review coordinator](https://docs.clawhub.ai/openclaw/templates/accessibility-review-coordinator) (`agent_oc_accessibility`) | — | curated | usable | usage-tested | thusdesign-web | verified |
+| [Content operations](https://docs.clawhub.ai/openclaw/templates/content-operations) (`agent_oc_content_operations`) | — | curated | usable | usage-tested | thusdesign-web | verified |
+| [Product manager](https://docs.clawhub.ai/openclaw/templates/product-manager) (`agent_oc_product_manager`) | — | curated | usable | usage-tested | thusdesign-web | verified |
 
 ## Discovery entries
 

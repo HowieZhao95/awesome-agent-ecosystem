@@ -930,7 +930,18 @@ function ResourceDetail({ consumer, resource, discoveryAliases, sourceRecords, h
   }
   if (resource.agent) {
     const available = !withdrawn && availableForHost && Boolean(resource.agent.instructions);
-    return <AgentDetail resource={resource} available={available} action={available ? renderResourceSupplement?.(resource, 'overview') : null} />;
+    return <AgentDetail resource={resource} available={available} onHostLink={onHostLink}
+      action={available && <>
+        {renderResourceSupplement?.(resource, 'overview')}
+        {accountState === 'signed-in' && host?.library && (
+          assetState?.added ? <a href="#/library">{t('consumer.viewLibrary','查看我的资产')}</a> :
+          <button type="button" data-action="add" onClick={()=>void invokeOperation('add')}>
+            {t('consumer.add','添加到我的资产')}
+          </button>
+        )}
+        {operationError && <p role="alert">{operationError}</p>}
+      </>}
+    />;
   }
   const source = sourceRecords.find((item) => item.id === resource.provenance.content_source);
   const templateProfile = resource.template;

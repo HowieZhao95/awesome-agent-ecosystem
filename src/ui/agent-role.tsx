@@ -39,7 +39,8 @@ export function AgentCard({ resource, href }: { resource: BrowseResource; href: 
 }
 
 /** The host owns all project choices and mutations. The catalog only presents text. */
-export function AgentDetail({resource, action, available}: {
+export function AgentDetail({resource, action, available, onHostLink}: {
+  onHostLink: (event: React.MouseEvent<HTMLAnchorElement>, url: string) => void;
   resource: Resource;
   action?: React.ReactNode;
   available: boolean;
@@ -72,7 +73,7 @@ export function AgentDetail({resource, action, available}: {
           {!!connectors.length && <p>{t('agent.connectors','连接器')} · {connectors.join(' · ')}</p>}
         </section>}
         <div className="pas-agent-byline">
-          {link && <a target="_blank" rel="noreferrer" href={link}>{t('agent.source','查看来源')} ↗</a>}
+          {link && <a target="_blank" rel="noreferrer" href={link} onClick={event=>onHostLink(event,link)}>{t('agent.source','查看来源')} ↗</a>}
           <span>{t('agent.version','版本')} {profile.version.slice(0, 12)}</span>
         </div>
         {profile.notice && <details><summary>{t('agent.license','署名与许可')} · {resource.license.expression}</summary>

@@ -522,6 +522,8 @@
 .pas-agent-byline { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center;
   gap:8px; font-size:12px; color:var(--pas-muted); margin-top:auto; overflow-wrap:anywhere; }
 .pas-agent-byline a { color:var(--pas-ink); text-decoration:none; }
+.pas-agent-detail .pas-consumer-detail-actions { display:grid; gap:12px; }
+.pas-agent-detail .pas-consumer-detail-actions > [data-action="add"] { color:var(--pas-ink); font-size:14px; }
 .pas-agent-detail .pas-detail-heading { display:flex; align-items:center; justify-content:flex-start; gap:18px; }
 .pas-agent-detail [data-agent-avatar] { width:72px; height:72px; font-size:30px; }
 .pas-agent-detail .pas-detail-heading h2 { margin:6px 0; overflow-wrap:anywhere; }

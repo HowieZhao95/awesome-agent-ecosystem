@@ -303,10 +303,15 @@ class Phase1CatalogTests(unittest.TestCase):
         self.assertTrue(all(covered(path) for path in paths),
                         f"OpenDesign tracking scope misses: {sorted(path for path in paths if not covered(path))}")
 
-    def test_current_catalog_has_no_tested_host_claims(self):
+    def test_only_roles_with_native_evidence_have_tested_host_claims(self):
         resources = read_yaml(ROOT, "resources")["resources"]
-        self.assertTrue(resources)
-        self.assertTrue(all(resource["verification"].get("tested_hosts", []) == [] for resource in resources))
+        pins = json.loads((ROOT / "data/catalog-manifest.json").read_text())["agents"]
+        tested = {row["id"]: row["verification"]["tested_hosts"] for row in resources
+                  if row["verification"].get("tested_hosts")}
+        self.assertEqual(tested, {role: ["thusdesign-web"] for role in pins})
+        evidence = (ROOT / "docs/evidence/agent-roles-2026-12-13.md").read_text()
+        for role, pin in pins.items():
+            self.assertIn(f'| `{role}` | `{pin["instructionsSha256"][:8]}` |', evidence)
 
     def test_validator_rejects_wrong_source_role_and_unlocked_git_reference(self):
         temp, root = fixture_root()

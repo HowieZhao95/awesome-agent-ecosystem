@@ -443,6 +443,10 @@ test('roles use the same category, localized search, publisher filter and host a
     assert.equal(ui.container.querySelectorAll('[data-agent-avatar]').length,5);
   } finally { ui.close(); }
   const full = {...catalog, availability:{ ...catalog.availability, [role.id]:[host.hostId] }};
+  const saved:string[]=[];
+  host.operations.add=async (item)=>{saved.push(item.id);};
+  const initialStatus = host.assetStatus;
+  host.assetStatus=async id => ({...await initialStatus(id),added:saved.includes(id)});
   const detail = await mount({ catalog:full, host, experience:'consumer', locale:'zh-CN',
     renderResourceSupplement: (item) => React.createElement('button',null,'Recruit '+item.id)
   }, '#/resource/'+role.id);
@@ -451,12 +455,20 @@ test('roles use the same category, localized search, publisher filter and host a
     assert.match(detail.container.textContent!, /Agency Agents/);
     assert.match(detail.container.textContent!, /MIT License/);
     assert.match(detail.container.textContent!, /Your Core Mission/);
-    assert.equal(detail.container.querySelector('[data-action=install],[data-action=apply],[data-action=add]'),null);
+    assert.equal(detail.container.querySelector('[data-action=install],[data-action=apply]'),null);
+    const bookmark=detail.container.querySelector<HTMLButtonElement>('[data-action=add]');
+    assert.ok(bookmark);
+    assert.deepEqual(saved,[]);
+    await act(async()=>{bookmark.click();});
+    assert.deepEqual(saved,[role.id]);
+    assert.ok(detail.container.querySelector('aside a[href="#/library"]'));
+    assert.match(detail.container.textContent!, /Recruit agent_aa_ui_designer/);
   } finally { detail.close(); }
 });
 
 test('withdrawn and summary-only roles cannot expose recruitment', async () => {
   const role = catalog.resources.resources.find(item => item.id === 'agent_oc_product_manager')!;
+  assert.equal(role.provenance.upstream.url,'https://docs.clawhub.ai/openclaw/templates/product-manager');
   for (const copy of [{...role, lifecycle:{...role.lifecycle,state:'withdrawn' as const}}, {...role,agent:{...role.agent!,instructions:undefined}}]){
     const feed={...catalog, resources:{...catalog.resources,resources:[copy]},availability:{[role.id]:['consumer-test']}};
     const ui=await mount({catalog:feed,host:hostWithLibrary(async()=>[],async()=>{}),experience:'consumer',

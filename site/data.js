@@ -58749,7 +58749,7 @@ const DATA = {
         {
           "id": "agent_oc_accessibility",
           "name": "Accessibility review coordinator",
-          "url": "https://clawhub.ai/@openclaw/accessibility-review-coordinator",
+          "url": "https://docs.clawhub.ai/openclaw/templates/accessibility-review-coordinator",
           "source": "curated",
           "relation": "curated",
           "platform": "template",
@@ -58778,7 +58778,7 @@ const DATA = {
             "discovered_via": [],
             "upstream": {
               "kind": "catalog",
-              "url": "https://clawhub.ai/@openclaw/accessibility-review-coordinator",
+              "url": "https://docs.clawhub.ai/openclaw/templates/accessibility-review-coordinator",
               "path": "CLAW.md",
               "selector": "@openclaw/accessibility-review-coordinator",
               "ref": {
@@ -58805,7 +58805,7 @@ const DATA = {
             {
               "kind": "template",
               "channel_source": "openclaw",
-              "url": "https://clawhub.ai/@openclaw/accessibility-review-coordinator"
+              "url": "https://docs.clawhub.ai/openclaw/templates/accessibility-review-coordinator"
             }
           ],
           "previews": [],
@@ -58849,7 +58849,7 @@ const DATA = {
                 "claim": "A native subtask received this exact role body using a deterministic model."
               },
               {
-                "locator": "https://clawhub.ai/@openclaw/accessibility-review-coordinator",
+                "locator": "https://docs.clawhub.ai/openclaw/templates/accessibility-review-coordinator",
                 "claim": "CLAW.md portable text only. Package assets, workspace files, automation and plugins are excluded."
               }
             ],
@@ -58878,7 +58878,7 @@ const DATA = {
             ],
             "evidence": [
               {
-                "locator": "https://clawhub.ai/@openclaw/accessibility-review-coordinator",
+                "locator": "https://docs.clawhub.ai/openclaw/templates/accessibility-review-coordinator",
                 "claim": "Upstream collection; individual authorship is not inferred."
               }
             ]
@@ -58887,7 +58887,7 @@ const DATA = {
         {
           "id": "agent_oc_content_operations",
           "name": "Content operations",
-          "url": "https://clawhub.ai/@openclaw/content-operations",
+          "url": "https://docs.clawhub.ai/openclaw/templates/content-operations",
           "source": "curated",
           "relation": "curated",
           "platform": "template",
@@ -58916,7 +58916,7 @@ const DATA = {
             "discovered_via": [],
             "upstream": {
               "kind": "catalog",
-              "url": "https://clawhub.ai/@openclaw/content-operations",
+              "url": "https://docs.clawhub.ai/openclaw/templates/content-operations",
               "path": "CLAW.md",
               "selector": "@openclaw/content-operations",
               "ref": {
@@ -58943,7 +58943,7 @@ const DATA = {
             {
               "kind": "template",
               "channel_source": "openclaw",
-              "url": "https://clawhub.ai/@openclaw/content-operations"
+              "url": "https://docs.clawhub.ai/openclaw/templates/content-operations"
             }
           ],
           "previews": [],
@@ -58987,7 +58987,7 @@ const DATA = {
                 "claim": "A native subtask received this exact role body using a deterministic model."
               },
               {
-                "locator": "https://clawhub.ai/@openclaw/content-operations",
+                "locator": "https://docs.clawhub.ai/openclaw/templates/content-operations",
                 "claim": "CLAW.md portable text only. Package assets, workspace files, automation and plugins are excluded."
               }
             ],
@@ -59016,7 +59016,7 @@ const DATA = {
             ],
             "evidence": [
               {
-                "locator": "https://clawhub.ai/@openclaw/content-operations",
+                "locator": "https://docs.clawhub.ai/openclaw/templates/content-operations",
                 "claim": "Upstream collection; individual authorship is not inferred."
               }
             ]
@@ -59025,7 +59025,7 @@ const DATA = {
         {
           "id": "agent_oc_product_manager",
           "name": "Product manager",
-          "url": "https://clawhub.ai/@openclaw/product-manager",
+          "url": "https://docs.clawhub.ai/openclaw/templates/product-manager",
           "source": "curated",
           "relation": "curated",
           "platform": "template",
@@ -59054,7 +59054,7 @@ const DATA = {
             "discovered_via": [],
             "upstream": {
               "kind": "catalog",
-              "url": "https://clawhub.ai/@openclaw/product-manager",
+              "url": "https://docs.clawhub.ai/openclaw/templates/product-manager",
               "path": "CLAW.md",
               "selector": "@openclaw/product-manager",
               "ref": {
@@ -59081,7 +59081,7 @@ const DATA = {
             {
               "kind": "template",
               "channel_source": "openclaw",
-              "url": "https://clawhub.ai/@openclaw/product-manager"
+              "url": "https://docs.clawhub.ai/openclaw/templates/product-manager"
             }
           ],
           "previews": [],
@@ -59125,7 +59125,7 @@ const DATA = {
                 "claim": "A native subtask received this exact role body using a deterministic model."
               },
               {
-                "locator": "https://clawhub.ai/@openclaw/product-manager",
+                "locator": "https://docs.clawhub.ai/openclaw/templates/product-manager",
                 "claim": "CLAW.md portable text only. Package assets, workspace files, automation and plugins are excluded."
               }
             ],
@@ -59154,7 +59154,7 @@ const DATA = {
             ],
             "evidence": [
               {
-                "locator": "https://clawhub.ai/@openclaw/product-manager",
+                "locator": "https://docs.clawhub.ai/openclaw/templates/product-manager",
                 "claim": "Upstream collection; individual authorship is not inferred."
               }
             ]
