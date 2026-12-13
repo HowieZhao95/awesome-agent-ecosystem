@@ -9,8 +9,8 @@ function run(command, args) {
 }
 run('npm', ['run', 'generate']);
 run('npx', ['tsc', '-p', 'tsconfig.build.json']);
-run('npx', ['vite', 'build', '--config', 'vite.config.ts']);
+run('npx', ['vite', 'build', '--config', 'vite.config.ts', '--configLoader', 'runner']);
 const publicStyles = resolve(root, 'dist/ui/styles.css');
 mkdirSync(dirname(publicStyles), { recursive: true });
 copyFileSync(resolve(root, 'src/ui/styles.css'), publicStyles);
-run('npx', ['vite', 'build', '--config', 'vite.config.site.ts']);
+run('npx', ['vite', 'build', '--config', 'vite.config.site.ts', '--configLoader', 'runner']);

@@ -89,7 +89,8 @@ export interface Source {
 export interface HostAdapter {
   hostId: string;
   account: { status(): Promise<'signed-out' | 'signed-in'>; login(): Promise<void> };
-  assetStatus(resourceId: string): Promise<{ added: boolean; installed: boolean; applied: boolean; builtIn: boolean; requiresConfiguration: boolean }>;
+  assetStatus(resourceId: string): Promise<{ added: boolean; installed: boolean; applied: boolean; builtIn: boolean; requiresConfiguration: boolean; nativeActions?: ('install' | 'apply' | 'configure')[] }>;
+  library?: { list(): Promise<{ resourceId: string; removable?: boolean; manageable?: boolean }[]>; remove(resourceId: string): Promise<void>; manage?(resourceId: string): Promise<void> };
   operations: { add(resource: Resource): Promise<void>; install(resource: Resource): Promise<void>; apply(resource: Resource): Promise<void>; configure(resource: Resource): Promise<void> };
   theme: { get(): 'light' | 'dark' | 'system'; set(theme: 'light' | 'dark' | 'system'): void };
   i18n: { locale: string; translate(key: string, values?: Record<string, string | number>): string };
