@@ -46,7 +46,7 @@ test('labels registered resources, discovery entries, and total directory items 
   const ui = await mount({ catalog });
   try {
     const registered = catalog.resources.resources.length;
-    const discovered = 799; // Distinct directory entries exclude mapped discovery aliases.
+    const discovered = 795; // Distinct directory entries exclude mapped discovery aliases.
     assert.ok(ui.container.textContent?.includes(`${registered + discovered} 个目录条目`));
     assert.ok(ui.container.textContent?.includes(`${registered} 个已登记资源 · ${discovered} 条发现线索`));
     assert.ok(ui.container.textContent?.includes('个关联发现入口'));

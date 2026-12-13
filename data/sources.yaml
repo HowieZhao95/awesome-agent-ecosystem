@@ -32,11 +32,11 @@ sources:
       - design-templates/**
       - skills/**
     exclude: []
-    baseline: 'commit:53231d40b778d88eba23f35547bf99485d3ae9fc; 对照本地归档 open-design-53231d40b778d88eba23f35547bf99485d3ae9fc.tar.gz'
+    baseline: 'commit:26d60298f8129e229a1c10aab4df7ca25b1e9ad3; from weekly sync #7 to_ref (docs/evidence/source-sync/opendesign.json)'
     cadence: weekly
     method: 'Resolve candidate upstream commits and compare every scoped path, including per-example manifests, skills, seeds, examples, assets, references, design-system manifests/tokens/CSS/previews/source, craft guidance, and root license/agent instructions. Inspect per-item author and license claims; preserve old evidence if fetch fails and submit a review proposal without auto-promotion.'
     promotion: 发现或差异只进入人工审核；不得自动批准、标记 usable 或覆盖已核证基线。
-    last_checked: '2026-10-07'
+    last_checked: '2026-10-28'
     limitations:
       - 本轮完整盘点固定提交下114个design-template指令入口、163个Skill入口和152套设计系统；按实际框架、方法或发现参考登记，不纳入执行内核，不推导许可和宿主实测。
       - 归档根 LICENSE 存在；根 NOTICE 不存在。根许可不足以确认外部素材、嵌入品牌资产或逐项授权。
@@ -46,10 +46,10 @@ sources:
   url: https://github.com/remotion-dev/skills
   roles: [content-upstream, distribution-channel]
   access: public
-  tracking: {scope: skills/remotion-best-practices/** and skills/remotion-render/** only; official source repo contains more skills., exclude: [], baseline: 'commit:473352613039e718e46655a26df224851e84c4aa;
-      GitHub main refInfo.currentOid read on 2026-10-07; both selected file pages opened at this fixed ref.', cadence: weekly, method: 'Resolve the live main ref to a full Git SHA first; compare only named
+  tracking: {scope: skills/remotion-best-practices/** and skills/remotion-render/** only; official source repo contains more skills., exclude: [], baseline: 'commit:6c67adcd9cdbe6eb84d76342da89b225f9161cb2;
+      from weekly sync #7 to_ref (docs/evidence/source-sync/remotion.json).', cadence: weekly, method: 'Resolve the live main ref to a full Git SHA first; compare only named
       SKILL.md and referenced assets, frontmatter/version declarations, root/per-file license and auxiliary files; npx CLI and frontmatter version are not substitutes for a pinned commit.', promotion: 发现或差异只进入人工审核；不得自动批准、标记
-      usable 或覆盖已核证基线。, last_checked: '2026-10-07', limitations: [已锁定本轮文件基线；文件声明版本 4.0.533 不代表执行兼容验证。, 根许可与逐文件许可尚未确认；不继承 Remotion 软件许可。, 本机历史安装目录版本不明，不作为当前固定版本证据。]}
+      usable 或覆盖已核证基线。, last_checked: '2026-10-28', limitations: [已锁定本轮文件基线；文件声明版本以 to_ref 快照为准，不代表执行兼容验证；tip 可能已超前于本钉。, 根许可与逐文件许可尚未确认；不继承 Remotion 软件许可。, 本机历史安装目录版本不明，不作为当前固定版本证据。]}
 - id: thusdesign.product-source
   name: ThusDesign 产品内受限 Skill/插件/CLI 源
   url: https://github.com/HowieZhao95/my-apps/tree/33a1feabbcd5129fc9c7f4a676e80c632f44bce1
@@ -190,6 +190,87 @@ sources:
     baseline: official documentation pages read 2026-10-07, cadence: manual, method: 'Check official install documentation and commands for changes, then verify they still point to the pinned content repository;
       update only install metadata and never infer permissions or content version from the CLI.', promotion: Treat as distribution/install instructions only; never use as content provenance or skill license
       evidence., last_checked: '2026-10-07', limitations: ['npx skills is a distribution CLI, not the source repository/content.', Official skill repository full HEAD SHA was not retrieved this check.]}
+- id: microsoft.playwright-mcp
+  name: Microsoft Playwright MCP
+  url: https://github.com/microsoft/playwright-mcp
+  roles: [content-upstream, distribution-channel]
+  access: public
+  tracking:
+    scope: package root (package.json, cli.js, LICENSE) and npm @playwright/mcp releases
+    exclude: []
+    baseline: 'commit:0c4107acbecb75472b23c05c0e42471a0011874f; npm @playwright/mcp@0.0.83'
+    cadence: manual
+    method: 'Resolve tip main to full SHA; compare package.json version/license and MCP entrypoints; smoke via npx initialize/tools/list then uninstall; do not auto-promote.'
+    promotion: 发现或差异只进入人工审核；不得自动批准、标记 usable 或覆盖已核证基线。
+    last_checked: '2026-10-29'
+    limitations:
+      - MCP initialize/tools/list smoke only; no browser automation scenario exercised this pass.
+      - Tip may move past the pinned commit; npm version and git SHA recorded separately.
+- id: chromedevtools.chrome-devtools-mcp
+  name: Chrome DevTools MCP
+  url: https://github.com/ChromeDevTools/chrome-devtools-mcp
+  roles: [content-upstream, distribution-channel]
+  access: public
+  tracking:
+    scope: package root (package.json, LICENSE, build entrypoints) and npm chrome-devtools-mcp releases
+    exclude: []
+    baseline: 'commit:bc0d93ee2df6f2410d9e9704903c3547acae7c9a; npm chrome-devtools-mcp@1.12.0'
+    cadence: manual
+    method: 'Resolve tip main to full SHA; compare package.json version/license and MCP entrypoints; smoke via npx initialize/tools/list then uninstall; do not auto-promote.'
+    promotion: 发现或差异只进入人工审核；不得自动批准、标记 usable 或覆盖已核证基线。
+    last_checked: '2026-10-29'
+    limitations:
+      - MCP initialize/tools/list smoke only; no live Chrome DevTools session exercised this pass.
+      - Tip may move past the pinned commit; npm version and git SHA recorded separately.
+- id: upstash.context7
+  name: Upstash Context7 MCP
+  url: https://github.com/upstash/context7
+  roles: [content-upstream, distribution-channel]
+  access: public
+  tracking:
+    scope: packages/mcp (package.json, dist entry, LICENSE) and npm @upstash/context7-mcp releases
+    exclude: []
+    baseline: 'commit:c7f80ce5af1ff1403d167579b76784482cf7f3e2; npm @upstash/context7-mcp@4.4.4'
+    cadence: manual
+    method: 'Resolve tip main to full SHA; compare packages/mcp package.json version/license and MCP entrypoints; smoke via npx initialize/tools/list then uninstall; do not auto-promote.'
+    promotion: 发现或差异只进入人工审核；不得自动批准、标记 usable 或覆盖已核证基线。
+    last_checked: '2026-10-30'
+    limitations:
+      - MCP initialize/tools/list smoke only; no live Context7 docs API query this pass.
+      - Tip may move past the pinned commit; npm version and git SHA recorded separately.
+- id: czlonkowski.n8n-mcp
+  name: n8n MCP (documentation server)
+  url: https://github.com/czlonkowski/n8n-mcp
+  roles: [content-upstream, distribution-channel]
+  access: public
+  tracking:
+    scope: package root (package.json, LICENSE, dist/mcp entrypoints) and npm n8n-mcp releases
+    exclude: []
+    baseline: 'commit:09611fd663f17fe6976a0e027178421abbb2f041; npm n8n-mcp@2.99.2'
+    cadence: manual
+    method: 'Resolve tip main to full SHA; compare package.json version/license and MCP entrypoints; smoke via npx initialize/tools/list then uninstall; do not auto-promote.'
+    promotion: 发现或差异只进入人工审核；不得自动批准、标记 usable 或覆盖已核证基线。
+    last_checked: '2026-10-30'
+    limitations:
+      - MCP initialize/tools/list smoke only; documentation mode; no live n8n instance API this pass.
+      - Tip may move past the pinned commit; npm version and git SHA recorded separately.
+- id: thusdesign.learning-templates-source
+  name: Learning Studio Templates
+  url: https://github.com/HowieZhao95/awesome-agent-ecosystem/tree/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio
+  roles:
+  - content-upstream
+  access: public
+  tracking:
+    scope:
+    - templates/learning-studio/**
+    exclude: []
+    baseline: learning-studio-templates-v0.1.0 at bb0b9f10db0dcbc19803cc6d394026155f433540
+    cadence: manual
+    method: Check the scoped release manifest, code, schemas, sample HTML and accompanying license notices at each tagged release.
+    promotion: Review source changes and the tested HTML before changing resource records.
+    last_checked: '2026-11-27'
+    limitations:
+    - The referenced OpenDesign course deck retains its own catalog identity.
 - id: agency-agents
   agent_source: true
   name: Agency Agents

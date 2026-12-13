@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "thusdesign-project-automations",
+  "version": "1.0.0",
+  "description": "查看项目中的流程和看板并打开详情。",
+  "extensions": {
+    "ai.thusdesign": {
+      "schemaVersion": 1,
+      "contributes": {
+        "studioPages": [
+          {
+            "id": "automations",
+            "title": "项目自动化",
+            "view": "list",
+            "dataSource": "project.automations",
+            "actions": ["project.openAutomationDetail"]
+          }
+        ]
+      }
+    }
+  }
+}

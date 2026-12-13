@@ -4568,6 +4568,687 @@ const DATA = {
               "note": "视觉风格属于独立输入；本条只定义框架结构、行为与支持文件。上游风格耦合待人工复核。"
             }
           }
+        },
+        {
+          "id": "thusdesign.learning-interactive-report",
+          "name": "交互报告 · Interactive Report",
+          "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/templates/interactive-report/SKILL.md",
+          "source": "original",
+          "relation": "original",
+          "platform": "repository, release, repository, repository",
+          "subcat": "document",
+          "note": "按目录阅读章节与表格，在报告内打开闪卡或测验并保留练习进度。",
+          "stars": null,
+          "installs": null,
+          "verified": "2026-11-27",
+          "vmethod": "",
+          "purpose": "用 0.1.0 模板将项目资料生成可独立打开的 HTML 成果。按输出 schema 填充 learning-artifact 数据，使用项目提供的资料引用。",
+          "classification": {
+            "category": "templates",
+            "subtype": "document",
+            "domains": [
+              "documents"
+            ],
+            "formats": [
+              "html",
+              "typescript",
+              "css",
+              "javascript",
+              "json",
+              "markdown"
+            ],
+            "conventions": [
+              "skill-md"
+            ],
+            "rationale": "可独立运行的内容与交互框架，含可编辑代码、数据 schema、示例和宿主适配入口。"
+          },
+          "provenance": {
+            "relation": "original",
+            "content_source": "thusdesign.learning-templates-source",
+            "discovered_via": [],
+            "upstream": {
+              "kind": "git",
+              "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/templates/interactive-report/SKILL.md",
+              "path": "templates/learning-studio/templates/interactive-report/SKILL.md",
+              "selector": null,
+              "ref": {
+                "kind": "commit",
+                "value": "bb0b9f10db0dcbc19803cc6d394026155f433540"
+              }
+            },
+            "derives_from": [],
+            "changes": null
+          },
+          "license": {
+            "status": "verified",
+            "expression": "MIT",
+            "scope": "Original Learning Studio template source. Bundled dependencies retain their own notices in each standalone HTML and dist/THIRD-PARTY-NOTICES.txt.",
+            "evidence": [
+              {
+                "locator": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/LICENSE",
+                "claim": "MIT license for this template package."
+              },
+              {
+                "locator": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/dist/THIRD-PARTY-NOTICES.txt",
+                "claim": "Redistributed dependency notices for the standalone examples."
+              }
+            ],
+            "redistribution": "allowed"
+          },
+          "distribution": [
+            {
+              "kind": "repository",
+              "channel_source": "discover.github",
+              "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/tree/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio"
+            },
+            {
+              "kind": "release",
+              "channel_source": "discover.github",
+              "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/releases/tag/learning-studio-templates-v0.1.0"
+            },
+            {
+              "kind": "repository",
+              "channel_source": "discover.github",
+              "url": "https://raw.githubusercontent.com/HowieZhao95/awesome-agent-ecosystem/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/dist/interactive-report.html"
+            },
+            {
+              "kind": "repository",
+              "channel_source": "discover.github",
+              "url": "https://raw.githubusercontent.com/HowieZhao95/awesome-agent-ecosystem/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/templates/interactive-report/schema.json"
+            }
+          ],
+          "previews": [
+            {
+              "kind": "html",
+              "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/dist/interactive-report.html",
+              "status": "reference",
+              "evidence": [
+                {
+                  "locator": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/dist/interactive-report.html",
+                  "claim": "Self-contained example using the same template source as the host."
+                }
+              ]
+            }
+          ],
+          "compatibility": {
+            "hosts": [
+              "HTML/CSS browser with JavaScript",
+              "React 19 host"
+            ],
+            "runtimes": [
+              {
+                "name": "Web browser",
+                "version": null,
+                "status": "declared"
+              }
+            ],
+            "dependencies": [],
+            "constraints": [
+              "The standalone HTML bundles its scripts and styles. The React integration takes host controls, translations and media resolution."
+            ]
+          },
+          "components": [],
+          "lifecycle": {
+            "state": "candidate",
+            "reason": "Published v0.1.0 with independently tested HTML and host adapters. Catalog review is tracked separately.",
+            "replacement_id": null
+          },
+          "review": {
+            "status": "pending",
+            "by": null,
+            "at": null,
+            "evidence": []
+          },
+          "verification": {
+            "level": "usage-tested",
+            "tested_hosts": [
+              "chromium-browser",
+              "react-storybook"
+            ],
+            "checked_at": "2026-11-27",
+            "by": "Learning Studio release verification",
+            "evidence": [
+              {
+                "locator": "https://github.com/HowieZhao95/awesome-agent-ecosystem/releases/tag/learning-studio-templates-v0.1.0",
+                "claim": "Clean build and package checks passed. The standalone HTML was operated in Chromium at 375px."
+              },
+              {
+                "locator": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/scripts/verify.test.mjs",
+                "claim": "Schema, fixture, self-contained file and translation checks for each released template."
+              }
+            ],
+            "limits": [
+              "Project file opening and conversation citation controls are provided by the embedding host."
+            ]
+          },
+          "tested_hosts": [
+            "chromium-browser",
+            "react-storybook"
+          ],
+          "usable_for_hosts": [],
+          "authors": {
+            "status": "known",
+            "identities": [
+              {
+                "name": "Learning Studio Templates contributors",
+                "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/LICENSE"
+              }
+            ],
+            "evidence": [
+              {
+                "locator": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/LICENSE",
+                "claim": "The scoped MIT notice identifies the copyright holder of the original template code."
+              }
+            ]
+          },
+          "publisher": {
+            "status": "known",
+            "identities": [
+              {
+                "name": "HowieZhao95/awesome-agent-ecosystem",
+                "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/releases/tag/learning-studio-templates-v0.1.0"
+              }
+            ],
+            "evidence": [
+              {
+                "locator": "https://github.com/HowieZhao95/awesome-agent-ecosystem/releases/tag/learning-studio-templates-v0.1.0",
+                "claim": "The versioned public release contains the three templates and package checksums."
+              }
+            ]
+          },
+          "template": {
+            "files": [
+              {
+                "role": "instructions",
+                "path": "templates/learning-studio/templates/interactive-report/SKILL.md",
+                "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/templates/interactive-report/SKILL.md"
+              },
+              {
+                "role": "framework",
+                "path": "templates/learning-studio/src/interactive-report-template.tsx",
+                "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/src/interactive-report-template.tsx"
+              },
+              {
+                "role": "example",
+                "path": "templates/learning-studio/dist/interactive-report.html",
+                "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/dist/interactive-report.html"
+              },
+              {
+                "role": "support",
+                "path": "templates/learning-studio/templates/interactive-report/schema.json",
+                "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/templates/interactive-report/schema.json"
+              },
+              {
+                "role": "support",
+                "path": "templates/learning-studio/templates/interactive-report/example.json",
+                "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/templates/interactive-report/example.json"
+              },
+              {
+                "role": "support",
+                "path": "templates/learning-studio/manifest.json",
+                "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/manifest.json"
+              }
+            ],
+            "style": {
+              "policy": "external-design-system",
+              "upstream_status": "independent",
+              "note": "Host controls, color tokens, typography and translations are supplied separately from the content structure. The standalone stylesheet provides example defaults."
+            }
+          }
+        },
+        {
+          "id": "thusdesign.learning-flashcards",
+          "name": "学习闪卡 · Flashcards",
+          "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/templates/flashcards/SKILL.md",
+          "source": "original",
+          "relation": "original",
+          "platform": "repository, release, repository, repository",
+          "subcat": "prototype",
+          "note": "翻面练习、标记掌握程度、打乱顺序和复习错卡。",
+          "stars": null,
+          "installs": null,
+          "verified": "2026-11-27",
+          "vmethod": "",
+          "purpose": "用 0.1.0 模板将项目资料生成可独立打开的 HTML 成果。按输出 schema 填充 learning-artifact 数据，使用项目提供的资料引用。",
+          "classification": {
+            "category": "templates",
+            "subtype": "prototype",
+            "domains": [
+              "documents"
+            ],
+            "formats": [
+              "html",
+              "typescript",
+              "css",
+              "javascript",
+              "json",
+              "markdown"
+            ],
+            "conventions": [
+              "skill-md"
+            ],
+            "rationale": "可独立运行的内容与交互框架，含可编辑代码、数据 schema、示例和宿主适配入口。"
+          },
+          "provenance": {
+            "relation": "original",
+            "content_source": "thusdesign.learning-templates-source",
+            "discovered_via": [],
+            "upstream": {
+              "kind": "git",
+              "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/templates/flashcards/SKILL.md",
+              "path": "templates/learning-studio/templates/flashcards/SKILL.md",
+              "selector": null,
+              "ref": {
+                "kind": "commit",
+                "value": "bb0b9f10db0dcbc19803cc6d394026155f433540"
+              }
+            },
+            "derives_from": [],
+            "changes": null
+          },
+          "license": {
+            "status": "verified",
+            "expression": "MIT",
+            "scope": "Original Learning Studio template source. Bundled dependencies retain their own notices in each standalone HTML and dist/THIRD-PARTY-NOTICES.txt.",
+            "evidence": [
+              {
+                "locator": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/LICENSE",
+                "claim": "MIT license for this template package."
+              },
+              {
+                "locator": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/dist/THIRD-PARTY-NOTICES.txt",
+                "claim": "Redistributed dependency notices for the standalone examples."
+              }
+            ],
+            "redistribution": "allowed"
+          },
+          "distribution": [
+            {
+              "kind": "repository",
+              "channel_source": "discover.github",
+              "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/tree/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio"
+            },
+            {
+              "kind": "release",
+              "channel_source": "discover.github",
+              "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/releases/tag/learning-studio-templates-v0.1.0"
+            },
+            {
+              "kind": "repository",
+              "channel_source": "discover.github",
+              "url": "https://raw.githubusercontent.com/HowieZhao95/awesome-agent-ecosystem/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/dist/flashcards.html"
+            },
+            {
+              "kind": "repository",
+              "channel_source": "discover.github",
+              "url": "https://raw.githubusercontent.com/HowieZhao95/awesome-agent-ecosystem/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/templates/flashcards/schema.json"
+            }
+          ],
+          "previews": [
+            {
+              "kind": "html",
+              "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/dist/flashcards.html",
+              "status": "reference",
+              "evidence": [
+                {
+                  "locator": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/dist/flashcards.html",
+                  "claim": "Self-contained example using the same template source as the host."
+                }
+              ]
+            }
+          ],
+          "compatibility": {
+            "hosts": [
+              "HTML/CSS browser with JavaScript",
+              "React 19 host"
+            ],
+            "runtimes": [
+              {
+                "name": "Web browser",
+                "version": null,
+                "status": "declared"
+              }
+            ],
+            "dependencies": [],
+            "constraints": [
+              "The standalone HTML bundles its scripts and styles. The React integration takes host controls, translations and media resolution."
+            ]
+          },
+          "components": [],
+          "lifecycle": {
+            "state": "candidate",
+            "reason": "Published v0.1.0 with independently tested HTML and host adapters. Catalog review is tracked separately.",
+            "replacement_id": null
+          },
+          "review": {
+            "status": "pending",
+            "by": null,
+            "at": null,
+            "evidence": []
+          },
+          "verification": {
+            "level": "usage-tested",
+            "tested_hosts": [
+              "chromium-browser",
+              "react-storybook"
+            ],
+            "checked_at": "2026-11-27",
+            "by": "Learning Studio release verification",
+            "evidence": [
+              {
+                "locator": "https://github.com/HowieZhao95/awesome-agent-ecosystem/releases/tag/learning-studio-templates-v0.1.0",
+                "claim": "Clean build and package checks passed. The standalone HTML was operated in Chromium at 375px."
+              },
+              {
+                "locator": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/scripts/verify.test.mjs",
+                "claim": "Schema, fixture, self-contained file and translation checks for each released template."
+              }
+            ],
+            "limits": [
+              "Project file opening and conversation citation controls are provided by the embedding host."
+            ]
+          },
+          "tested_hosts": [
+            "chromium-browser",
+            "react-storybook"
+          ],
+          "usable_for_hosts": [],
+          "authors": {
+            "status": "known",
+            "identities": [
+              {
+                "name": "Learning Studio Templates contributors",
+                "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/LICENSE"
+              }
+            ],
+            "evidence": [
+              {
+                "locator": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/LICENSE",
+                "claim": "The scoped MIT notice identifies the copyright holder of the original template code."
+              }
+            ]
+          },
+          "publisher": {
+            "status": "known",
+            "identities": [
+              {
+                "name": "HowieZhao95/awesome-agent-ecosystem",
+                "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/releases/tag/learning-studio-templates-v0.1.0"
+              }
+            ],
+            "evidence": [
+              {
+                "locator": "https://github.com/HowieZhao95/awesome-agent-ecosystem/releases/tag/learning-studio-templates-v0.1.0",
+                "claim": "The versioned public release contains the three templates and package checksums."
+              }
+            ]
+          },
+          "template": {
+            "files": [
+              {
+                "role": "instructions",
+                "path": "templates/learning-studio/templates/flashcards/SKILL.md",
+                "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/templates/flashcards/SKILL.md"
+              },
+              {
+                "role": "framework",
+                "path": "templates/learning-studio/src/flashcard-template.tsx",
+                "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/src/flashcard-template.tsx"
+              },
+              {
+                "role": "example",
+                "path": "templates/learning-studio/dist/flashcards.html",
+                "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/dist/flashcards.html"
+              },
+              {
+                "role": "support",
+                "path": "templates/learning-studio/templates/flashcards/schema.json",
+                "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/templates/flashcards/schema.json"
+              },
+              {
+                "role": "support",
+                "path": "templates/learning-studio/templates/flashcards/example.json",
+                "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/templates/flashcards/example.json"
+              },
+              {
+                "role": "support",
+                "path": "templates/learning-studio/manifest.json",
+                "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/manifest.json"
+              }
+            ],
+            "style": {
+              "policy": "external-design-system",
+              "upstream_status": "independent",
+              "note": "Host controls, color tokens, typography and translations are supplied separately from the content structure. The standalone stylesheet provides example defaults."
+            }
+          }
+        },
+        {
+          "id": "thusdesign.learning-quiz",
+          "name": "学习测验 · Quiz",
+          "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/templates/quiz/SKILL.md",
+          "source": "original",
+          "relation": "original",
+          "platform": "repository, release, repository, repository",
+          "subcat": "prototype",
+          "note": "单选、多选、填空和简答，带提示、答案解析、成绩和逐题复盘。",
+          "stars": null,
+          "installs": null,
+          "verified": "2026-11-27",
+          "vmethod": "",
+          "purpose": "用 0.1.0 模板将项目资料生成可独立打开的 HTML 成果。按输出 schema 填充 learning-artifact 数据，使用项目提供的资料引用。",
+          "classification": {
+            "category": "templates",
+            "subtype": "prototype",
+            "domains": [
+              "documents"
+            ],
+            "formats": [
+              "html",
+              "typescript",
+              "css",
+              "javascript",
+              "json",
+              "markdown"
+            ],
+            "conventions": [
+              "skill-md"
+            ],
+            "rationale": "可独立运行的内容与交互框架，含可编辑代码、数据 schema、示例和宿主适配入口。"
+          },
+          "provenance": {
+            "relation": "original",
+            "content_source": "thusdesign.learning-templates-source",
+            "discovered_via": [],
+            "upstream": {
+              "kind": "git",
+              "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/templates/quiz/SKILL.md",
+              "path": "templates/learning-studio/templates/quiz/SKILL.md",
+              "selector": null,
+              "ref": {
+                "kind": "commit",
+                "value": "bb0b9f10db0dcbc19803cc6d394026155f433540"
+              }
+            },
+            "derives_from": [],
+            "changes": null
+          },
+          "license": {
+            "status": "verified",
+            "expression": "MIT",
+            "scope": "Original Learning Studio template source. Bundled dependencies retain their own notices in each standalone HTML and dist/THIRD-PARTY-NOTICES.txt.",
+            "evidence": [
+              {
+                "locator": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/LICENSE",
+                "claim": "MIT license for this template package."
+              },
+              {
+                "locator": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/dist/THIRD-PARTY-NOTICES.txt",
+                "claim": "Redistributed dependency notices for the standalone examples."
+              }
+            ],
+            "redistribution": "allowed"
+          },
+          "distribution": [
+            {
+              "kind": "repository",
+              "channel_source": "discover.github",
+              "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/tree/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio"
+            },
+            {
+              "kind": "release",
+              "channel_source": "discover.github",
+              "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/releases/tag/learning-studio-templates-v0.1.0"
+            },
+            {
+              "kind": "repository",
+              "channel_source": "discover.github",
+              "url": "https://raw.githubusercontent.com/HowieZhao95/awesome-agent-ecosystem/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/dist/quiz.html"
+            },
+            {
+              "kind": "repository",
+              "channel_source": "discover.github",
+              "url": "https://raw.githubusercontent.com/HowieZhao95/awesome-agent-ecosystem/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/templates/quiz/schema.json"
+            }
+          ],
+          "previews": [
+            {
+              "kind": "html",
+              "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/dist/quiz.html",
+              "status": "reference",
+              "evidence": [
+                {
+                  "locator": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/dist/quiz.html",
+                  "claim": "Self-contained example using the same template source as the host."
+                }
+              ]
+            }
+          ],
+          "compatibility": {
+            "hosts": [
+              "HTML/CSS browser with JavaScript",
+              "React 19 host"
+            ],
+            "runtimes": [
+              {
+                "name": "Web browser",
+                "version": null,
+                "status": "declared"
+              }
+            ],
+            "dependencies": [],
+            "constraints": [
+              "The standalone HTML bundles its scripts and styles. The React integration takes host controls, translations and media resolution."
+            ]
+          },
+          "components": [],
+          "lifecycle": {
+            "state": "candidate",
+            "reason": "Published v0.1.0 with independently tested HTML and host adapters. Catalog review is tracked separately.",
+            "replacement_id": null
+          },
+          "review": {
+            "status": "pending",
+            "by": null,
+            "at": null,
+            "evidence": []
+          },
+          "verification": {
+            "level": "usage-tested",
+            "tested_hosts": [
+              "chromium-browser",
+              "react-storybook"
+            ],
+            "checked_at": "2026-11-27",
+            "by": "Learning Studio release verification",
+            "evidence": [
+              {
+                "locator": "https://github.com/HowieZhao95/awesome-agent-ecosystem/releases/tag/learning-studio-templates-v0.1.0",
+                "claim": "Clean build and package checks passed. The standalone HTML was operated in Chromium at 375px."
+              },
+              {
+                "locator": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/scripts/verify.test.mjs",
+                "claim": "Schema, fixture, self-contained file and translation checks for each released template."
+              }
+            ],
+            "limits": [
+              "Project file opening and conversation citation controls are provided by the embedding host."
+            ]
+          },
+          "tested_hosts": [
+            "chromium-browser",
+            "react-storybook"
+          ],
+          "usable_for_hosts": [],
+          "authors": {
+            "status": "known",
+            "identities": [
+              {
+                "name": "Learning Studio Templates contributors",
+                "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/LICENSE"
+              }
+            ],
+            "evidence": [
+              {
+                "locator": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/LICENSE",
+                "claim": "The scoped MIT notice identifies the copyright holder of the original template code."
+              }
+            ]
+          },
+          "publisher": {
+            "status": "known",
+            "identities": [
+              {
+                "name": "HowieZhao95/awesome-agent-ecosystem",
+                "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/releases/tag/learning-studio-templates-v0.1.0"
+              }
+            ],
+            "evidence": [
+              {
+                "locator": "https://github.com/HowieZhao95/awesome-agent-ecosystem/releases/tag/learning-studio-templates-v0.1.0",
+                "claim": "The versioned public release contains the three templates and package checksums."
+              }
+            ]
+          },
+          "template": {
+            "files": [
+              {
+                "role": "instructions",
+                "path": "templates/learning-studio/templates/quiz/SKILL.md",
+                "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/templates/quiz/SKILL.md"
+              },
+              {
+                "role": "framework",
+                "path": "templates/learning-studio/src/quiz-template.tsx",
+                "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/src/quiz-template.tsx"
+              },
+              {
+                "role": "example",
+                "path": "templates/learning-studio/dist/quiz.html",
+                "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/dist/quiz.html"
+              },
+              {
+                "role": "support",
+                "path": "templates/learning-studio/templates/quiz/schema.json",
+                "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/templates/quiz/schema.json"
+              },
+              {
+                "role": "support",
+                "path": "templates/learning-studio/templates/quiz/example.json",
+                "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/templates/quiz/example.json"
+              },
+              {
+                "role": "support",
+                "path": "templates/learning-studio/manifest.json",
+                "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/bb0b9f10db0dcbc19803cc6d394026155f433540/templates/learning-studio/manifest.json"
+              }
+            ],
+            "style": {
+              "policy": "external-design-system",
+              "upstream_status": "independent",
+              "note": "Host controls, color tokens, typography and translations are supplied separately from the content structure. The standalone stylesheet provides example defaults."
+            }
+          }
         }
       ]
     },
@@ -58048,6 +58729,692 @@ const DATA = {
               }
             ]
           }
+        },
+        {
+          "id": "microsoft.playwright-mcp",
+          "name": "Playwright MCP",
+          "url": "https://github.com/microsoft/playwright-mcp",
+          "source": "curated",
+          "relation": "curated",
+          "platform": "repository, upstream-link",
+          "subcat": "",
+          "note": "Microsoft 官方 Playwright 浏览器自动化 MCP 服务器（npm @playwright/mcp）。",
+          "stars": null,
+          "installs": null,
+          "verified": "2026-10-29",
+          "vmethod": "",
+          "purpose": "通过 MCP 让 Agent 驱动浏览器完成测试、抓取与页面交互。",
+          "classification": {
+            "category": "plugins",
+            "subtype": null,
+            "domains": [
+              "software-engineering"
+            ],
+            "formats": [
+              "typescript",
+              "json"
+            ],
+            "conventions": [
+              "mcp"
+            ],
+            "rationale": "主体是可安装的 MCP 服务器分发单元；MCP 记在 components，不是独立主类。"
+          },
+          "provenance": {
+            "relation": "curated",
+            "content_source": "microsoft.playwright-mcp",
+            "discovered_via": [
+              "discover.github"
+            ],
+            "upstream": {
+              "kind": "git",
+              "url": "https://github.com/microsoft/playwright-mcp",
+              "path": "package.json",
+              "selector": "@playwright/mcp",
+              "ref": {
+                "kind": "commit",
+                "value": "0c4107acbecb75472b23c05c0e42471a0011874f"
+              }
+            },
+            "derives_from": [],
+            "changes": null
+          },
+          "license": {
+            "status": "verified",
+            "expression": "Apache-2.0",
+            "scope": "repository-root",
+            "evidence": [
+              {
+                "locator": "https://github.com/microsoft/playwright-mcp/blob/0c4107acbecb75472b23c05c0e42471a0011874f/LICENSE",
+                "claim": "根 LICENSE 为 Apache License 2.0；package.json license=Apache-2.0。"
+              }
+            ],
+            "redistribution": "allowed"
+          },
+          "distribution": [
+            {
+              "kind": "repository",
+              "channel_source": "microsoft.playwright-mcp",
+              "url": "https://github.com/microsoft/playwright-mcp"
+            },
+            {
+              "kind": "upstream-link",
+              "channel_source": "microsoft.playwright-mcp",
+              "url": "https://www.npmjs.com/package/@playwright/mcp/v/0.0.83"
+            }
+          ],
+          "previews": [],
+          "compatibility": {
+            "hosts": [
+              "MCP-compatible client"
+            ],
+            "runtimes": [
+              {
+                "name": "Node.js",
+                "version": ">=18",
+                "status": "declared"
+              }
+            ],
+            "dependencies": [
+              {
+                "kind": "tool",
+                "name": "Playwright / Chromium (bundled via @playwright/mcp)",
+                "version": null,
+                "source_id": null
+              }
+            ],
+            "constraints": [
+              "本轮仅验证 MCP initialize 与 tools/list；未跑真实浏览器场景。",
+              "钉死 git commit 0c4107ac… 与 npm 0.0.83；tip≠后续未测版本。"
+            ]
+          },
+          "components": [
+            {
+              "id": "playwright-mcp-server",
+              "type": "mcp-server",
+              "resource_id": null,
+              "upstream": {
+                "kind": "git",
+                "url": "https://github.com/microsoft/playwright-mcp",
+                "path": "cli.js",
+                "selector": "@playwright/mcp",
+                "ref": {
+                  "kind": "commit",
+                  "value": "0c4107acbecb75472b23c05c0e42471a0011874f"
+                }
+              },
+              "subtype": null,
+              "delivery": "contained"
+            }
+          ],
+          "lifecycle": {
+            "state": "candidate",
+            "reason": "安装/MCP 握手已实测；维护者审核后可议 usable；未做全场景浏览器核证。",
+            "replacement_id": null
+          },
+          "review": {
+            "status": "pending",
+            "by": null,
+            "at": null,
+            "evidence": []
+          },
+          "verification": {
+            "level": "usage-tested",
+            "tested_hosts": [
+              "mcp-stdio"
+            ],
+            "checked_at": "2026-10-29",
+            "by": "Grok Bot catalog sweep",
+            "evidence": [
+              {
+                "locator": "docs/evidence/sweep-20261029/playwright-mcp-smoke.md",
+                "claim": "npx @playwright/mcp@0.0.83 完成 initialize（serverInfo Playwright 1.64.0-alpha…）与 tools/list；随后清理 npx 缓存与临时目录。"
+              }
+            ],
+            "limits": [
+              "未打开页面或执行 browser_* 工具。",
+              "未在 Cursor/Claude Desktop 等宿主内长期配置验证。"
+            ]
+          },
+          "tested_hosts": [
+            "mcp-stdio"
+          ],
+          "usable_for_hosts": [],
+          "authors": {
+            "status": "unknown",
+            "identities": [],
+            "evidence": []
+          },
+          "publisher": {
+            "status": "known",
+            "identities": [
+              {
+                "name": "Microsoft Corporation",
+                "url": "https://github.com/microsoft/playwright-mcp"
+              }
+            ],
+            "evidence": [
+              {
+                "locator": "https://github.com/microsoft/playwright-mcp/blob/0c4107acbecb75472b23c05c0e42471a0011874f/package.json",
+                "claim": "package.json author 字段为 Microsoft Corporation；GitHub 组织为 microsoft。"
+              }
+            ]
+          }
+        },
+        {
+          "id": "chromedevtools.chrome-devtools-mcp",
+          "name": "Chrome DevTools MCP",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "source": "curated",
+          "relation": "curated",
+          "platform": "repository, upstream-link",
+          "subcat": "",
+          "note": "Chrome DevTools 官方 MCP 服务器（npm chrome-devtools-mcp），用于检查与驱动 Chrome。",
+          "stars": null,
+          "installs": null,
+          "verified": "2026-10-29",
+          "vmethod": "",
+          "purpose": "通过 MCP 让 Agent 连接 Chrome DevTools 做调试、性能与页面操控。",
+          "classification": {
+            "category": "plugins",
+            "subtype": null,
+            "domains": [
+              "software-engineering"
+            ],
+            "formats": [
+              "typescript",
+              "json"
+            ],
+            "conventions": [
+              "mcp"
+            ],
+            "rationale": "主体是可安装的 MCP 服务器分发单元；MCP 记在 components，不是独立主类。"
+          },
+          "provenance": {
+            "relation": "curated",
+            "content_source": "chromedevtools.chrome-devtools-mcp",
+            "discovered_via": [
+              "discover.github"
+            ],
+            "upstream": {
+              "kind": "git",
+              "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+              "path": "package.json",
+              "selector": "chrome-devtools-mcp",
+              "ref": {
+                "kind": "commit",
+                "value": "bc0d93ee2df6f2410d9e9704903c3547acae7c9a"
+              }
+            },
+            "derives_from": [],
+            "changes": null
+          },
+          "license": {
+            "status": "verified",
+            "expression": "Apache-2.0",
+            "scope": "repository-root",
+            "evidence": [
+              {
+                "locator": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/bc0d93ee2df6f2410d9e9704903c3547acae7c9a/LICENSE",
+                "claim": "仓库 SPDX Apache-2.0；package.json license=Apache-2.0。"
+              }
+            ],
+            "redistribution": "allowed"
+          },
+          "distribution": [
+            {
+              "kind": "repository",
+              "channel_source": "chromedevtools.chrome-devtools-mcp",
+              "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+            },
+            {
+              "kind": "upstream-link",
+              "channel_source": "chromedevtools.chrome-devtools-mcp",
+              "url": "https://www.npmjs.com/package/chrome-devtools-mcp/v/1.12.0"
+            }
+          ],
+          "previews": [],
+          "compatibility": {
+            "hosts": [
+              "MCP-compatible client"
+            ],
+            "runtimes": [
+              {
+                "name": "Node.js",
+                "version": "^20.19.0 || ^22.12.0 || >=23",
+                "status": "declared"
+              }
+            ],
+            "dependencies": [
+              {
+                "kind": "tool",
+                "name": "Chrome / Chromium",
+                "version": null,
+                "source_id": null
+              }
+            ],
+            "constraints": [
+              "本轮仅验证 MCP initialize 与 tools/list；未附着真实 Chrome 调试会话。",
+              "钉死 git commit bc0d93ee… 与 npm 1.12.0；tip≠后续未测版本。"
+            ]
+          },
+          "components": [
+            {
+              "id": "chrome-devtools-mcp-server",
+              "type": "mcp-server",
+              "resource_id": null,
+              "upstream": {
+                "kind": "git",
+                "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+                "path": "build/src/bin/chrome-devtools-mcp.js",
+                "selector": "chrome-devtools-mcp",
+                "ref": {
+                  "kind": "commit",
+                  "value": "bc0d93ee2df6f2410d9e9704903c3547acae7c9a"
+                }
+              },
+              "subtype": null,
+              "delivery": "contained"
+            }
+          ],
+          "lifecycle": {
+            "state": "candidate",
+            "reason": "安装/MCP 握手已实测；维护者审核后可议 usable；未做全场景 DevTools 核证。",
+            "replacement_id": null
+          },
+          "review": {
+            "status": "pending",
+            "by": null,
+            "at": null,
+            "evidence": []
+          },
+          "verification": {
+            "level": "usage-tested",
+            "tested_hosts": [
+              "mcp-stdio"
+            ],
+            "checked_at": "2026-10-29",
+            "by": "Grok Bot catalog sweep",
+            "evidence": [
+              {
+                "locator": "docs/evidence/sweep-20261029/chrome-devtools-mcp-smoke.md",
+                "claim": "npx chrome-devtools-mcp@1.12.0 完成 initialize（serverInfo chrome_devtools 1.12.0）与 tools/list；随后清理 npx 缓存与临时目录。"
+              }
+            ],
+            "limits": [
+              "未附着 Chrome 或执行 click/navigate 等工具。",
+              "未在 Cursor/Claude Desktop 等宿主内长期配置验证。"
+            ]
+          },
+          "tested_hosts": [
+            "mcp-stdio"
+          ],
+          "usable_for_hosts": [],
+          "authors": {
+            "status": "unknown",
+            "identities": [],
+            "evidence": []
+          },
+          "publisher": {
+            "status": "known",
+            "identities": [
+              {
+                "name": "Google LLC",
+                "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+              }
+            ],
+            "evidence": [
+              {
+                "locator": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/bc0d93ee2df6f2410d9e9704903c3547acae7c9a/package.json",
+                "claim": "package.json author 字段为 Google LLC；GitHub 组织为 ChromeDevTools。"
+              }
+            ]
+          }
+        },
+        {
+          "id": "upstash.context7-mcp",
+          "name": "Context7",
+          "url": "https://github.com/upstash/context7",
+          "source": "curated",
+          "relation": "curated",
+          "platform": "repository, upstream-link",
+          "subcat": "",
+          "note": "Upstash Context7 官方文档检索 MCP（npm @upstash/context7-mcp），为 Agent 提供最新库文档与示例。",
+          "stars": null,
+          "installs": null,
+          "verified": "2026-10-30",
+          "vmethod": "",
+          "purpose": "通过 MCP 解析库 ID 并查询最新文档片段，减少过时 API 幻觉。",
+          "classification": {
+            "category": "plugins",
+            "subtype": null,
+            "domains": [
+              "software-engineering"
+            ],
+            "formats": [
+              "typescript",
+              "json"
+            ],
+            "conventions": [
+              "mcp"
+            ],
+            "rationale": "主体是可安装的 MCP 服务器分发单元；MCP 记在 components，不是独立主类。"
+          },
+          "provenance": {
+            "relation": "curated",
+            "content_source": "upstash.context7",
+            "discovered_via": [
+              "discover.github"
+            ],
+            "upstream": {
+              "kind": "git",
+              "url": "https://github.com/upstash/context7",
+              "path": "packages/mcp/package.json",
+              "selector": "@upstash/context7-mcp",
+              "ref": {
+                "kind": "commit",
+                "value": "c7f80ce5af1ff1403d167579b76784482cf7f3e2"
+              }
+            },
+            "derives_from": [],
+            "changes": null
+          },
+          "license": {
+            "status": "verified",
+            "expression": "MIT",
+            "scope": "repository-root",
+            "evidence": [
+              {
+                "locator": "https://github.com/upstash/context7/blob/c7f80ce5af1ff1403d167579b76784482cf7f3e2/LICENSE",
+                "claim": "根 LICENSE 为 MIT；packages/mcp/package.json license=MIT。"
+              }
+            ],
+            "redistribution": "allowed"
+          },
+          "distribution": [
+            {
+              "kind": "repository",
+              "channel_source": "upstash.context7",
+              "url": "https://github.com/upstash/context7"
+            },
+            {
+              "kind": "upstream-link",
+              "channel_source": "upstash.context7",
+              "url": "https://www.npmjs.com/package/@upstash/context7-mcp/v/4.4.4"
+            }
+          ],
+          "previews": [],
+          "compatibility": {
+            "hosts": [
+              "MCP-compatible client"
+            ],
+            "runtimes": [
+              {
+                "name": "Node.js",
+                "version": ">=20.18.1",
+                "status": "declared"
+              }
+            ],
+            "dependencies": [],
+            "constraints": [
+              "本轮仅验证 MCP initialize 与 tools/list；未调用 resolve-library-id/query-docs 实查文档。",
+              "钉死 git commit c7f80ce5… 与 npm @upstash/context7-mcp@4.4.4；tip≠后续未测版本。"
+            ]
+          },
+          "components": [
+            {
+              "id": "context7-mcp-server",
+              "type": "mcp-server",
+              "resource_id": null,
+              "upstream": {
+                "kind": "git",
+                "url": "https://github.com/upstash/context7",
+                "path": "packages/mcp/dist/index.js",
+                "selector": "@upstash/context7-mcp",
+                "ref": {
+                  "kind": "commit",
+                  "value": "c7f80ce5af1ff1403d167579b76784482cf7f3e2"
+                }
+              },
+              "subtype": null,
+              "delivery": "contained"
+            }
+          ],
+          "lifecycle": {
+            "state": "candidate",
+            "reason": "安装/MCP 握手已实测；维护者审核后可议 usable；未做 live docs API 核证。",
+            "replacement_id": null
+          },
+          "review": {
+            "status": "pending",
+            "by": null,
+            "at": null,
+            "evidence": []
+          },
+          "verification": {
+            "level": "usage-tested",
+            "tested_hosts": [
+              "mcp-stdio"
+            ],
+            "checked_at": "2026-10-30",
+            "by": "Grok Bot catalog sweep",
+            "evidence": [
+              {
+                "locator": "docs/evidence/sweep-20261030/context7-mcp-smoke.md",
+                "claim": "npx @upstash/context7-mcp@4.4.4 完成 initialize（serverInfo Context7 4.4.4）与 tools/list（resolve-library-id、query-docs）；随后清理 npx 缓存。"
+              }
+            ],
+            "limits": [
+              "未调用 live Context7 docs API。",
+              "未在 Cursor/Claude Desktop 等宿主内长期配置验证。"
+            ]
+          },
+          "tested_hosts": [
+            "mcp-stdio"
+          ],
+          "usable_for_hosts": [],
+          "authors": {
+            "status": "known",
+            "identities": [
+              {
+                "name": "abdush",
+                "url": null
+              }
+            ],
+            "evidence": [
+              {
+                "locator": "https://github.com/upstash/context7/blob/c7f80ce5af1ff1403d167579b76784482cf7f3e2/packages/mcp/package.json",
+                "claim": "packages/mcp/package.json author 字段为 abdush。"
+              }
+            ]
+          },
+          "publisher": {
+            "status": "known",
+            "identities": [
+              {
+                "name": "Upstash, Inc.",
+                "url": "https://github.com/upstash/context7"
+              }
+            ],
+            "evidence": [
+              {
+                "locator": "https://github.com/upstash/context7/blob/c7f80ce5af1ff1403d167579b76784482cf7f3e2/LICENSE",
+                "claim": "根 LICENSE Copyright (c) 2021 Upstash, Inc.；GitHub 组织为 upstash。"
+              }
+            ]
+          }
+        },
+        {
+          "id": "czlonkowski.n8n-mcp",
+          "name": "n8n MCP",
+          "url": "https://github.com/czlonkowski/n8n-mcp",
+          "source": "curated",
+          "relation": "curated",
+          "platform": "repository, upstream-link",
+          "subcat": "",
+          "note": "n8n 节点文档与工作流校验 MCP（npm n8n-mcp），帮助 Agent 构建/校验 n8n 工作流。",
+          "stars": null,
+          "installs": null,
+          "verified": "2026-10-30",
+          "vmethod": "",
+          "purpose": "通过 MCP 搜索 n8n 节点、读取属性、校验节点与工作流结构。",
+          "classification": {
+            "category": "plugins",
+            "subtype": null,
+            "domains": [
+              "software-engineering"
+            ],
+            "formats": [
+              "typescript",
+              "json"
+            ],
+            "conventions": [
+              "mcp"
+            ],
+            "rationale": "主体是可安装的 MCP 服务器分发单元；MCP 记在 components，不是独立主类。"
+          },
+          "provenance": {
+            "relation": "curated",
+            "content_source": "czlonkowski.n8n-mcp",
+            "discovered_via": [
+              "discover.github"
+            ],
+            "upstream": {
+              "kind": "git",
+              "url": "https://github.com/czlonkowski/n8n-mcp",
+              "path": "package.json",
+              "selector": "n8n-mcp",
+              "ref": {
+                "kind": "commit",
+                "value": "09611fd663f17fe6976a0e027178421abbb2f041"
+              }
+            },
+            "derives_from": [],
+            "changes": null
+          },
+          "license": {
+            "status": "verified",
+            "expression": "MIT",
+            "scope": "repository-root",
+            "evidence": [
+              {
+                "locator": "https://github.com/czlonkowski/n8n-mcp/blob/09611fd663f17fe6976a0e027178421abbb2f041/LICENSE",
+                "claim": "根 LICENSE 为 MIT；package.json license=MIT。"
+              }
+            ],
+            "redistribution": "allowed"
+          },
+          "distribution": [
+            {
+              "kind": "repository",
+              "channel_source": "czlonkowski.n8n-mcp",
+              "url": "https://github.com/czlonkowski/n8n-mcp"
+            },
+            {
+              "kind": "upstream-link",
+              "channel_source": "czlonkowski.n8n-mcp",
+              "url": "https://www.npmjs.com/package/n8n-mcp/v/2.99.2"
+            }
+          ],
+          "previews": [],
+          "compatibility": {
+            "hosts": [
+              "MCP-compatible client"
+            ],
+            "runtimes": [
+              {
+                "name": "Node.js",
+                "version": "^22.23.4 || ^24.22.1 || >=26.12.1",
+                "status": "declared"
+              }
+            ],
+            "dependencies": [],
+            "constraints": [
+              "本轮仅验证 MCP initialize 与 tools/list；documentation 模式，未接 live n8n 实例。",
+              "钉死 git commit 09611fd6… 与 npm n8n-mcp@2.99.2；tip≠后续未测版本。"
+            ]
+          },
+          "components": [
+            {
+              "id": "n8n-mcp-server",
+              "type": "mcp-server",
+              "resource_id": null,
+              "upstream": {
+                "kind": "git",
+                "url": "https://github.com/czlonkowski/n8n-mcp",
+                "path": "dist/mcp/stdio-wrapper.js",
+                "selector": "n8n-mcp",
+                "ref": {
+                  "kind": "commit",
+                  "value": "09611fd663f17fe6976a0e027178421abbb2f041"
+                }
+              },
+              "subtype": null,
+              "delivery": "contained"
+            }
+          ],
+          "lifecycle": {
+            "state": "candidate",
+            "reason": "安装/MCP 握手已实测；维护者审核后可议 usable；未做 live n8n 实例核证。",
+            "replacement_id": null
+          },
+          "review": {
+            "status": "pending",
+            "by": null,
+            "at": null,
+            "evidence": []
+          },
+          "verification": {
+            "level": "usage-tested",
+            "tested_hosts": [
+              "mcp-stdio"
+            ],
+            "checked_at": "2026-10-30",
+            "by": "Grok Bot catalog sweep",
+            "evidence": [
+              {
+                "locator": "docs/evidence/sweep-20261030/n8n-mcp-smoke.md",
+                "claim": "npx n8n-mcp@2.99.2 完成 initialize（serverInfo n8n-documentation-mcp 2.99.2）与 tools/list（7 tools，含 search_nodes/get_node/validate_workflow）；随后清理 npx 缓存。"
+              }
+            ],
+            "limits": [
+              "documentation MCP 模式；未接 live n8n 实例或部署工作流。",
+              "未在 Cursor/Claude Desktop 等宿主内长期配置验证。"
+            ]
+          },
+          "tested_hosts": [
+            "mcp-stdio"
+          ],
+          "usable_for_hosts": [],
+          "authors": {
+            "status": "known",
+            "identities": [
+              {
+                "name": "Romuald Czlonkowski",
+                "url": "https://www.aiadvisors.pl/en"
+              }
+            ],
+            "evidence": [
+              {
+                "locator": "https://github.com/czlonkowski/n8n-mcp/blob/09611fd663f17fe6976a0e027178421abbb2f041/package.json",
+                "claim": "package.json author 字段为 Romuald Czlonkowski @ www.aiadvisors.pl/en。"
+              }
+            ]
+          },
+          "publisher": {
+            "status": "known",
+            "identities": [
+              {
+                "name": "Romuald Czlonkowski",
+                "url": "https://github.com/czlonkowski/n8n-mcp"
+              }
+            ],
+            "evidence": [
+              {
+                "locator": "https://github.com/czlonkowski/n8n-mcp/blob/09611fd663f17fe6976a0e027178421abbb2f041/LICENSE",
+                "claim": "根 LICENSE Copyright (c) 2024 Romuald Czlonkowski；仓库所有者为 czlonkowski。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -63570,7 +64937,8 @@ const DATA = {
           "content source or exact upstream path is unverified",
           "author and license were not independently verified",
           "historical entry does not establish a real plugin manifest or install boundary"
-        ]
+        ],
+        "mapped_resource_id": "chromedevtools.chrome-devtools-mcp"
       },
       {
         "id": "discovery.legacy.015880f889a192a0",
@@ -65885,7 +67253,8 @@ const DATA = {
           "content source or exact upstream path is unverified",
           "author and license were not independently verified",
           "component type is only an expectation from the historical category; no real component manifest was verified"
-        ]
+        ],
+        "mapped_resource_id": "upstash.context7-mcp"
       },
       {
         "id": "discovery.legacy.75b9cf5da56663bc",
@@ -76451,7 +77820,8 @@ const DATA = {
           "content source or exact upstream path is unverified",
           "author and license were not independently verified",
           "component type is only an expectation from the historical category; no real component manifest was verified"
-        ]
+        ],
+        "mapped_resource_id": "czlonkowski.n8n-mcp"
       },
       {
         "id": "discovery.legacy.9c57e6b07273f6cc",
@@ -79169,7 +80539,8 @@ const DATA = {
           "content source or exact upstream path is unverified",
           "author and license were not independently verified",
           "component type is only an expectation from the historical category; no real component manifest was verified"
-        ]
+        ],
+        "mapped_resource_id": "microsoft.playwright-mcp"
       },
       {
         "id": "discovery.legacy.d449e9388513907e",
@@ -93041,9 +94412,9 @@ const DATA = {
         },
         {
           "legacy_key": "mcp/context7",
-          "target_id": "discovery.legacy.857b5e7dfaaec5d0",
-          "disposition": "discovery",
-          "reason": "retained as a discovery entry with provenance and usability gaps disclosed"
+          "target_id": "upstash.context7-mcp",
+          "disposition": "mapped",
+          "reason": "matches an existing canonical resource"
         },
         {
           "legacy_key": "mcp/cultural-intelligence",
@@ -93467,9 +94838,9 @@ const DATA = {
         },
         {
           "legacy_key": "mcp/n8n-mcp",
-          "target_id": "discovery.legacy.8ac70800fec7cdbe",
-          "disposition": "discovery",
-          "reason": "retained as a discovery entry with provenance and usability gaps disclosed"
+          "target_id": "czlonkowski.n8n-mcp",
+          "disposition": "mapped",
+          "reason": "matches an existing canonical resource"
         },
         {
           "legacy_key": "mcp/nausika",
@@ -93569,9 +94940,9 @@ const DATA = {
         },
         {
           "legacy_key": "mcp/playwright-mcp",
-          "target_id": "discovery.legacy.f2b14f1d9f94b27e",
-          "disposition": "discovery",
-          "reason": "retained as a discovery entry with provenance and usability gaps disclosed"
+          "target_id": "microsoft.playwright-mcp",
+          "disposition": "mapped",
+          "reason": "matches an existing canonical resource"
         },
         {
           "legacy_key": "mcp/postgres",
@@ -94205,9 +95576,9 @@ const DATA = {
         },
         {
           "legacy_key": "plugins/chrome-devtools-mcp",
-          "target_id": "discovery.legacy.907b4823d2bd5fa8",
-          "disposition": "discovery",
-          "reason": "retained as a discovery entry with provenance and usability gaps disclosed"
+          "target_id": "chromedevtools.chrome-devtools-mcp",
+          "disposition": "mapped",
+          "reason": "matches an existing canonical resource"
         },
         {
           "legacy_key": "plugins/chronograph-gp",

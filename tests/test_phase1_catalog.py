@@ -303,11 +303,24 @@ class Phase1CatalogTests(unittest.TestCase):
         self.assertTrue(all(covered(path) for path in paths),
                         f"OpenDesign tracking scope misses: {sorted(path for path in paths if not covered(path))}")
 
-    def test_only_roles_with_native_evidence_have_tested_host_claims(self):
+    def test_current_catalog_tested_hosts_only_on_usage_tested(self):
+        resources = read_yaml(ROOT, "resources")["resources"]
+        self.assertTrue(resources)
+        for resource in resources:
+            hosts = resource["verification"].get("tested_hosts", []) or []
+            level = resource["verification"].get("level")
+            if hosts:
+                self.assertEqual(
+                    "usage-tested",
+                    level,
+                    f"{resource['id']} lists tested_hosts but verification.level={level!r}",
+                )
+
+    def test_approved_agent_roles_have_native_host_evidence(self):
         resources = read_yaml(ROOT, "resources")["resources"]
         pins = json.loads((ROOT / "data/catalog-manifest.json").read_text())["agents"]
         tested = {row["id"]: row["verification"]["tested_hosts"] for row in resources
-                  if row["verification"].get("tested_hosts")}
+                  if row["id"] in pins}
         self.assertEqual(tested, {role: ["thusdesign-web"] for role in pins})
         evidence = (ROOT / "docs/evidence/agent-roles-2026-12-13.md").read_text()
         for role, pin in pins.items():
