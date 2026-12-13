@@ -428,3 +428,40 @@ test('an unavailable public source keeps the original owned asset management act
     assert.equal(ui.container.querySelector('[data-remove-resource]'), null);
   } finally { ui.close(); }
 });
+
+test('roles use the same category, localized search, publisher filter and host action on the detail route', async () => {
+  const host = hostWithLibrary(async () => [], async () => {});
+  const role = catalog.resources.resources.find(item => item.id === 'agent_aa_ui_designer')!;
+  const ui = await mount({ catalog, host, experience: 'consumer', locale:'zh-CN' }, '#/browse?category=agents&source=agency-agents');
+  try {
+    assert.equal(ui.container.querySelectorAll('[data-resource-card]').length, 5);
+    assert.equal(ui.container.querySelector<HTMLSelectElement>('select[name=source]')?.value, 'agency-agents');
+    assert.match(ui.container.textContent!, /界面设计师/);
+    assert.equal(filterBrowseResources(catalog,{category:'agents',query:'界面设计师'})[0]?.id,role.id);
+    assert.equal(filterBrowseResources(catalog,{category:'agents',query:'UI Designer'})[0]?.id,role.id);
+    assert.equal(filterBrowseResources(catalog,{category:'agents',query:'ブランド管理者'})[0]?.id,'agent_aa_brand_guardian');
+    assert.equal(ui.container.querySelectorAll('[data-agent-avatar]').length,5);
+  } finally { ui.close(); }
+  const full = {...catalog, availability:{ ...catalog.availability, [role.id]:[host.hostId] }};
+  const detail = await mount({ catalog:full, host, experience:'consumer', locale:'zh-CN',
+    renderResourceSupplement: (item) => React.createElement('button',null,'Recruit '+item.id)
+  }, '#/resource/'+role.id);
+  try {
+    assert.match(detail.container.textContent!, /Recruit agent_aa_ui_designer/);
+    assert.match(detail.container.textContent!, /Agency Agents/);
+    assert.match(detail.container.textContent!, /MIT License/);
+    assert.match(detail.container.textContent!, /Your Core Mission/);
+    assert.equal(detail.container.querySelector('[data-action=install],[data-action=apply],[data-action=add]'),null);
+  } finally { detail.close(); }
+});
+
+test('withdrawn and summary-only roles cannot expose recruitment', async () => {
+  const role = catalog.resources.resources.find(item => item.id === 'agent_oc_product_manager')!;
+  for (const copy of [{...role, lifecycle:{...role.lifecycle,state:'withdrawn' as const}}, {...role,agent:{...role.agent!,instructions:undefined}}]){
+    const feed={...catalog, resources:{...catalog.resources,resources:[copy]},availability:{[role.id]:['consumer-test']}};
+    const ui=await mount({catalog:feed,host:hostWithLibrary(async()=>[],async()=>{}),experience:'consumer',
+      renderResourceSupplement:()=>React.createElement('button',null,'recruit-invalid')
+    },'#/resource/'+role.id);
+    try { assert.doesNotMatch(ui.container.textContent!,/recruit-invalid/); } finally {ui.close();}
+  }
+});

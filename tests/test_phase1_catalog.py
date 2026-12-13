@@ -113,7 +113,7 @@ class Phase1CatalogTests(unittest.TestCase):
     def test_taxonomy_has_the_requested_phase_one_categories_and_subtypes(self):
         doc = yaml.safe_load((ROOT / "data" / "categories.yaml").read_text(encoding="utf-8"))
         categories = {category["id"]: category for category in doc["categories"]}
-        self.assertEqual({"templates", "design-systems", "skills", "prompts", "plugins"}, set(categories))
+        self.assertEqual(["templates", "design-systems", "skills", "prompts", "plugins", "agents"], list(categories))
         self.assertEqual(
             {"prototype", "deck", "three-d", "dashboard", "motion-graphics", "document", "custom"},
             {subtype["id"] for subtype in categories["templates"]["subtypes"]},

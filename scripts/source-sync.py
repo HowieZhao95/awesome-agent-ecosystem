@@ -14,6 +14,7 @@ import requests
 import yaml
 
 from source_tools.core import LOCKED_SOURCES, SnapshotError, review_diff, snapshot_archive, snapshot_directory, snapshot_discovery, validate_locked_ref
+from source_tools.agents import agency_candidates, openclaw_snapshot
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -54,7 +55,7 @@ def catalog_paths(source: str, resources_file: Path) -> list[dict]:
     if source == "legacy":
         return []
     resources = _load_yaml(resources_file)["resources"]
-    source_id = {"opendesign": "opendesign", "remotion": "remotion-dev.skills"}[source]
+    source_id = "remotion-dev.skills" if source == "remotion" else source
     rows = []
     for item in resources:
         upstream = item.get("provenance", {}).get("upstream", {})
@@ -72,7 +73,7 @@ def catalog_paths(source: str, resources_file: Path) -> list[dict]:
 
 
 def source_record(source: str, sources_file: Path) -> dict:
-    source_id = {"opendesign": "opendesign", "remotion": "remotion-dev.skills", "legacy": "discover.awesome-agent-ecosystem"}[source]
+    source_id = {"remotion": "remotion-dev.skills", "legacy": "discover.awesome-agent-ecosystem"}.get(source, source)
     for record in _load_yaml(sources_file)["sources"]:
         if record["id"] == source_id:
             return record
@@ -108,6 +109,11 @@ def _download_archive(url: str, ref: str, repo: str, directory: Path) -> Path:
 
 
 def run(args) -> dict:
+    if args.source == "openclaw":
+        if args.archive or args.discovery_id or not (args.directory or args.url):
+            raise SnapshotError("use the official feed or a directory of pinned template archives")
+        snapshot = openclaw_snapshot(source_record(args.source, args.sources), args.ref, args.url, args.directory)
+        return {"snapshot": snapshot, "diff": _compare_with_baseline(args.baseline, snapshot) if args.baseline else None}
     if args.source not in LOCKED_SOURCES:
         raise SnapshotError("only selected public content sources are supported")
     ref = validate_locked_ref(args.ref)
@@ -138,15 +144,21 @@ def run(args) -> dict:
     catalog = catalog_paths(args.source, args.resources)
     patterns = source_scope(args.source, args.sources)
     if args.directory:
+        if args.source == "agency-agents":
+            raise SnapshotError("agency roles require a pinned GitHub archive")
         snapshot = snapshot_directory(args.directory, args.source, ref, patterns)
         snapshot["ref_binding"] = "caller-supplied SHA; local directory content is fingerprinted, commit identity is unverified"
     elif args.archive:
         snapshot = snapshot_archive(args.archive, args.source, ref, patterns)
+        if args.source == "agency-agents":
+            agency_candidates(snapshot, args.archive, patterns)
         snapshot["ref_binding"] = "archive root matched repository name and full commit SHA"
     else:
         with tempfile.TemporaryDirectory(prefix="source-sync-") as temp:
             archive = _download_archive(args.url, ref, repo, Path(temp))
             snapshot = snapshot_archive(archive, args.source, ref, patterns)
+            if args.source == "agency-agents":
+                agency_candidates(snapshot, archive, patterns)
             snapshot["ref_binding"] = "official GitHub URL and archive root matched repository name and full commit SHA"
     paths = snapshot["files"]
     linked = []
@@ -176,12 +188,12 @@ def run(args) -> dict:
 
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--source", required=True, choices=sorted(LOCKED_SOURCES))
-    parser.add_argument("--ref", required=True, help="full immutable commit SHA")
+    parser.add_argument("--source", required=True, choices=[*sorted(LOCKED_SOURCES), "openclaw"])
+    parser.add_argument("--ref", required=True, help="full commit SHA or exact OpenClaw package version")
     inputs = parser.add_mutually_exclusive_group()
     inputs.add_argument("--directory", type=Path)
     inputs.add_argument("--archive", type=Path)
-    inputs.add_argument("--url", help="official GitHub archive URL at --ref")
+    inputs.add_argument("--url", help="official GitHub archive URL or ClawHub official template feed")
     parser.add_argument("--baseline", type=Path, help="prior metadata snapshot; never overwritten")
     parser.add_argument("--resources", type=Path, default=ROOT / "data/resources.yaml")
     parser.add_argument("--discovery", type=Path, default=ROOT / "data/discovery/legacy-v2.yaml")

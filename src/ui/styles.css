@@ -180,7 +180,7 @@
 .pas-home-search .pas-search { min-height: 52px; padding-left: 14px; }
 .pas-home-search .pas-search button { min-width: 40px; min-height: 40px; padding: 4px; border-color: transparent; background: var(--pas-accent); color: var(--pas-accent-on); }
 .pas-home-search > .pas-text-button { justify-self: end; }
-.pas-consumer-categories { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+.pas-consumer-categories { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(142px, 100%), 1fr)); gap: 12px; }
 .pas-consumer-categories button { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 10px; min-height: 64px; padding: 12px; text-align: left; }
 .pas-consumer-categories button small { color: var(--pas-muted); font-size: 10px; }
 .pas-consumer-categories .pas-type-mark { color: var(--pas-ink); background: var(--pas-surface-soft); }
@@ -507,3 +507,30 @@
 .pas-style-palette > div > div { display:grid; gap:7px; min-width:64px; }
 .pas-style-palette span { height:44px; border-radius:8px; box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--pas-muted) 14%,transparent); }
 .pas-style-palette small { font-size:10px; color:var(--pas-muted); text-align:center; }
+
+/* Agent is the sixth catalog category. Reuse consumer surfaces and theme tokens. */
+.pas-agent-card { position: relative; }
+.pas-agent-card [data-agent-avatar], .pas-agent-detail [data-agent-avatar] {
+  display: inline-grid; place-items: center; width: 46px; height: 46px; flex: none;
+  background: var(--pas-accent-wash); color: var(--pas-ink); border-radius: 30%; overflow: hidden;
+  font-size: 20px; font-weight: 600;
+}
+.pas-agent-card .pas-consumer-card-copy { display: flex; flex-direction: column; min-height: 205px; gap: 10px; }
+.pas-agent-card .pas-consumer-card-copy h3, .pas-agent-card .pas-consumer-card-copy p { margin: 0; }
+.pas-agent-card .pas-consumer-card-copy h3 a::after { position:absolute; inset:0; content:""; }
+.pas-agent-card:focus-within { outline: 2px solid var(--pas-accent); outline-offset:2px; }
+.pas-agent-byline { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center;
+  gap:8px; font-size:12px; color:var(--pas-muted); margin-top:auto; overflow-wrap:anywhere; }
+.pas-agent-byline a { color:var(--pas-ink); text-decoration:none; }
+.pas-agent-detail .pas-detail-heading { display:flex; align-items:center; justify-content:flex-start; gap:18px; }
+.pas-agent-detail [data-agent-avatar] { width:72px; height:72px; font-size:30px; }
+.pas-agent-detail .pas-detail-heading h2 { margin:6px 0; overflow-wrap:anywhere; }
+.pas-agent-detail .pas-detail-summary { margin:0; max-width:60ch; }
+.pas-agent-detail details, .pas-agent-detail .pas-agent-byline { border-top:1px solid var(--pas-line); padding:16px 0; }
+.pas-agent-detail summary { cursor:pointer; font-size:14px; font-weight:500; }
+.pas-agent-detail pre { max-height:50vh; overflow:auto; padding:16px; border-radius:10px;
+  background:var(--pas-surface-soft); white-space:pre-wrap; overflow-wrap:anywhere; font:inherit; font-size:13px; line-height:1.75; }
+@media(max-width:720px) {
+  .pas-agent-detail .pas-consumer-detail-actions { order:-1; }
+  .pas-agent-detail .pas-detail-heading { align-items:flex-start; }
+}

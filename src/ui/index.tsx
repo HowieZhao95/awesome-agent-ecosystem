@@ -1,6 +1,7 @@
 import React, { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import type { BrowseResource, Catalog, DesignSystemProfile, HostAdapter, ProfileFile, Resource, TemplateProfile } from '../contracts.js';
 import { filterBrowseResources, getBrowseResource, getBrowseResources, getResource, isAvailableForHost } from '../catalog.js';
+import { AgentCard, AgentDetail, AgentDisplayContext, type AgentDisplay } from './agent-role.js';
 import { TextContext, type Translator, useText } from './text-context.js';
 import { externalRawUrl } from './preview-url.js';
 import { AssetSkeleton } from './consumer-content.js';
@@ -10,7 +11,7 @@ import { ConsumerCardPreview, cardPreview } from './consumer-card-preview.js';
 import { readPreviewText, safeExternalUrl } from './preview-document.js';
 import { ConsumerResourceDetail, ConsumerDiscoveryDetail, type ConsumerDetailTab, consumerTitle, consumerSummary } from './consumer-resource-detail.js';
 
-export interface CatalogAppProps {
+export interface CatalogAppProps extends AgentDisplay {
   catalog?: Catalog;
   host?: HostAdapter;
   accountKey?: string | null;
@@ -165,7 +166,7 @@ function routeFromHash(hash: string, experience: 'directory' | 'consumer' = 'dir
 function filtersFromConsumerHash(hash: string): Filters {
   const query = hash.split('?')[1] ?? '';
   const params = new URLSearchParams(query);
-  return { ...EMPTY_FILTERS, category: params.get('category') ?? '', subtype: params.get('subtype') ?? '', domain: params.get('domain') ?? '', query: params.get('q') ?? '' };
+  return { ...EMPTY_FILTERS, category: params.get('category') ?? '', source: params.get('category') === 'agents' ? params.get('source') ?? '' : '', subtype: params.get('subtype') ?? '', domain: params.get('domain') ?? '', query: params.get('q') ?? '' };
 }
 
 function pageFromConsumerHash(hash: string) {
@@ -175,8 +176,9 @@ function pageFromConsumerHash(hash: string) {
 
 function consumerBrowseHash(filters: Filters, page = 1, previousHash = '') {
   const params = new URLSearchParams(previousHash.startsWith('#/browse?') ? previousHash.split('?')[1] : '');
-  for (const key of ['category', 'subtype', 'domain', 'q', 'page']) params.delete(key);
+  for (const key of ['category', 'source', 'subtype', 'domain', 'q', 'page']) params.delete(key);
   if (filters.category) params.set('category', filters.category);
+  if (filters.category === 'agents' && filters.source) params.set('source', filters.source);
   if (filters.subtype) params.set('subtype', filters.subtype);
   if (filters.domain) params.set('domain', filters.domain);
   if (filters.query) params.set('q', filters.query);
@@ -203,7 +205,7 @@ function linkButtonLabel(operation: string) {
   return ({ add: '添加到宿主', install: '安装', apply: '应用', configure: '配置' } as Record<string, string>)[operation] ?? operation;
 }
 
-export function CatalogApp({ catalog, host, accountKey, status = catalog ? 'ready' : 'loading', error, locale, messages = {}, theme = 'system', accent, pageSize = 12, onRetry, experience = 'directory', featuredResourceIds = [], resourceStatistics, githubUrl, browseControls, libraryControls, browsePage, transformBrowseResources, renderResourceSupplement, categoryCounts }: CatalogAppProps) {
+export function CatalogApp({ catalog, host, accountKey, status = catalog ? 'ready' : 'loading', error, locale, messages = {}, theme = 'system', accent, pageSize = 12, onRetry, experience = 'directory', featuredResourceIds = [], resourceStatistics, githubUrl, browseControls, libraryControls, browsePage, transformBrowseResources, renderResourceSupplement, categoryCounts, renderAgentPortrait }: CatalogAppProps) {
   const [route, setRoute] = useState<Route>(() => typeof window === 'undefined' ? { type: experience === 'consumer' ? 'discover' : 'catalog' } : routeFromHash(window.location.hash, experience));
   const [filters, setFilters] = useState<Filters>(() => experience === 'consumer' && typeof window !== 'undefined' ? filtersFromConsumerHash(window.location.hash) : EMPTY_FILTERS);
   const [page, setPage] = useState(() => experience === 'consumer' && typeof window !== 'undefined' ? pageFromConsumerHash(window.location.hash) : 1);
@@ -403,7 +405,7 @@ export function CatalogApp({ catalog, host, accountKey, status = catalog ? 'read
 
   function selectCategory(category: string) {
     setPage(1);
-    const next = { ...filters, category, subtype: '' };
+    const next = { ...filters, category, source: '', subtype: '' };
     setFilters(next);
     if (experience === 'consumer') syncConsumerBrowseHash(next);
     if (route.type !== 'catalog') {
@@ -535,7 +537,7 @@ export function CatalogApp({ catalog, host, accountKey, status = catalog ? 'read
               const next = event.target.value as 'light' | 'dark'; setThemeValue(next); host?.theme.set(next);
             }}><option value="light">{t('theme.light', '浅色')}</option><option value="dark">{t('theme.dark', '深色')}</option></select>
           </div>;
-  return <TextContext.Provider value={t}><div className="pas-app" data-theme={themeValue} data-experience={experience} data-locale={locale ?? host?.i18n.locale} style={rootStyle}>
+  return <TextContext.Provider value={t}><AgentDisplayContext.Provider value={{locale:locale ?? host?.i18n.locale,renderAgentPortrait}}><div className="pas-app" data-theme={themeValue} data-experience={experience} data-locale={locale ?? host?.i18n.locale} style={rootStyle}>
     <a className="pas-skip-link" href="#main-content">{t('skip.main', '跳到主要内容')}</a>
     <div className="pas-layout">
       {consumer ? <header className="pas-consumer-header">
@@ -585,7 +587,7 @@ export function CatalogApp({ catalog, host, accountKey, status = catalog ? 'read
               <input type="search" aria-label={t('search.label', '搜索资源')} placeholder={t('search.placeholder', '搜索名称、用途或简介…')} value={filters.query} onInput={(event) => setFilter('query', event.currentTarget.value)} />
             </label>
             <div className="pas-filter-grid">
-              <FilterSelect label={t('filter.subtype', '子类型')} name="subtype" value={filters.subtype} options={subtypeOptions.map((item) => [item.id, item.label])} onChange={(value) => setFilter('subtype', value)} />
+              {consumer && filters.category === 'agents' ? <FilterSelect label={t('filter.source','来源')} name="source" value={filters.source} options={sourceRecords.filter(item => item.agent_source).map(item => [item.id, item.id === 'community' ? t('agent.community','社区') : item.name])} onChange={value=>setFilter('source',value)} /> : <FilterSelect label={t('filter.subtype', '子类型')} name="subtype" value={filters.subtype} options={subtypeOptions.map((item) => [item.id, item.label])} onChange={(value) => setFilter('subtype', value)} />}
               <FilterSelect label={t('filter.domain', '领域')} name="domain" value={filters.domain} options={domainOptions.map((item) => [item.id, item.label])} onChange={(value) => setFilter('domain', value)} />
               {!consumer && <>
                 <FilterSelect label={t('filter.source', '来源')} name="source" value={filters.source} options={unique([...browseResources.map((item) => item.provenance.content_source), ...browseResources.map((item) => item.discovery?.channel_source), ...browseResources.flatMap((item) => item.discovery_aliases?.map((entry) => entry.channel_source) ?? [])]).map((id) => [id, sourceRecords.find((item) => item.id === id)?.name ?? id])} onChange={(value) => setFilter('source', value)} />
@@ -612,7 +614,7 @@ export function CatalogApp({ catalog, host, accountKey, status = catalog ? 'read
         </>}
       </main>
     </div>
-  </div></TextContext.Provider>;
+  </div></AgentDisplayContext.Provider></TextContext.Provider>;
 }
 
 function FilterSelect({ label, name, value, options, onChange }: { label: string; name: string; value: string; options: [string, string][]; onChange: (value: string) => void }) {
@@ -726,6 +728,7 @@ function FeaturedCarousel({ resources, statistics, locale, onLinkClick }: { reso
 function ConsumerResourceFeed({ resources, categories, statistics, locale, onLinkClick }: { resources: BrowseResource[]; categories: Catalog['categories']['categories']; statistics?: CatalogAppProps['resourceStatistics']; locale?: string; onLinkClick: (event: React.MouseEvent<HTMLAnchorElement>, url: string) => void }) {
   const t = useText();
   return <div className="pas-consumer-feed">{resources.map((resource) => {
+    if (resource.agent) return <AgentCard key={resource.id} resource={resource} href={stableRoute('resource',resource.id)} />;
     const preview = cardPreview(resource);
     const category = categories.find((item) => item.id === resource.classification.category);
     return <article className="pas-consumer-card" data-resource-card data-resource-id={resource.id} data-category={resource.classification.category} key={resource.id}>
@@ -924,6 +927,10 @@ function ResourceDetail({ consumer, resource, discoveryAliases, sourceRecords, h
       setAccountState(nextAccount);
       return nextAsset;
     } catch (cause) { if (!mountedRef.current) return; setHostStatusError(t('detail.hostStatusFailed', '宿主状态读取失败：{error}').replace('{error}', cause instanceof Error ? cause.message : String(cause))); }
+  }
+  if (resource.agent) {
+    const available = !withdrawn && availableForHost && Boolean(resource.agent.instructions);
+    return <AgentDetail resource={resource} available={available} action={available ? renderResourceSupplement?.(resource, 'overview') : null} />;
   }
   const source = sourceRecords.find((item) => item.id === resource.provenance.content_source);
   const templateProfile = resource.template;

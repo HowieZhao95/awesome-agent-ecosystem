@@ -14,6 +14,13 @@ export interface BrowseFilters extends CatalogFilters { origin?: string; channel
 export interface Page<T> { items: T[]; page: number; pageSize: number; total: number; pageCount: number }
 export interface RelatedComponent { component: Resource['components'][number]; resource: Resource | undefined }
 
+function agentTerms(resource: Pick<Resource, 'agent'>) {
+  const agent = resource.agent;
+  if (!agent) return [];
+  return [...Object.values(agent.translations).flatMap(item => [item.title, item.summary]),
+    ...(agent.skillNames ?? []), ...(agent.connectorNames ?? [])];
+}
+
 export function filterResources(catalog: Catalog, filters: CatalogFilters = {}): Resource[] {
   const query = filters.query?.trim().toLocaleLowerCase();
   return catalog.resources.resources.filter((resource) => {
@@ -24,7 +31,7 @@ export function filterResources(catalog: Catalog, filters: CatalogFilters = {}):
       && (!filters.source || resource.provenance.content_source === filters.source)
       && (!filters.lifecycle || resource.lifecycle.state === filters.lifecycle)
       && (!filters.verification || resource.verification.level === filters.verification)
-      && (!query || [resource.id, resource.title, resource.summary, resource.purpose].some((text) => text.toLocaleLowerCase().includes(query)));
+      && (!query || [resource.id, resource.title, resource.summary, resource.purpose, ...agentTerms(resource)].some((text) => text.toLocaleLowerCase().includes(query)));
   });
 }
 
@@ -90,7 +97,7 @@ export function filterBrowseResources(catalog: Catalog, filters: BrowseFilters =
       && (!filters.verification || resource.verification.level === filters.verification)
       && (!filters.origin || resource.directory_origin === filters.origin || (filters.origin === 'discovery' && aliases.length > 0))
       && (!filters.channel || discovery?.channel_source === filters.channel || aliases.some((entry) => entry.channel_source === filters.channel))
-      && (!query || [resource.id, resource.title, resource.summary, resource.purpose, ...(discovery?.legacy_keys ?? []), ...aliases.flatMap((entry) => [entry.id, entry.title, entry.summary, entry.source_url ?? '', ...entry.legacy_keys, entry.legacy.category, entry.legacy.subcat ?? '', entry.legacy.platform ?? '', entry.legacy.source_label ?? ''])].some((text) => text.toLocaleLowerCase().includes(query)));
+      && (!query || [resource.id, resource.title, resource.summary, resource.purpose, ...agentTerms(resource), ...(discovery?.legacy_keys ?? []), ...aliases.flatMap((entry) => [entry.id, entry.title, entry.summary, entry.source_url ?? '', ...entry.legacy_keys, entry.legacy.category, entry.legacy.subcat ?? '', entry.legacy.platform ?? '', entry.legacy.source_label ?? ''])].some((text) => text.toLocaleLowerCase().includes(query)));
   });
 }
 

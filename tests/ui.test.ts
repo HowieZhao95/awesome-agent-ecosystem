@@ -27,12 +27,12 @@ async function mount(props: CatalogAppProps, hash = '') {
   return { dom, container, root, close: () => { act(() => root.unmount()); dom.window.close(); } };
 }
 
-test('shows all five resource categories and filters cards when a category is selected', async () => {
+test('shows six resource categories and filters cards when a category is selected', async () => {
   const ui = await mount({ catalog });
   try {
     const nav = ui.container.querySelector('[aria-label="资源类别"]');
     assert.ok(nav);
-    for (const label of ['设计模板', '设计系统', 'Skills', '提示词', '插件']) {
+    for (const label of ['设计模板', '设计系统', 'Skills', '提示词', '插件', 'Agent']) {
       assert.ok([...nav.querySelectorAll('button')].some((button) => button.textContent?.includes(label)), `missing category ${label}`);
     }
     const button = [...nav.querySelectorAll('button')].find((item) => item.dataset.category === 'plugins')!;
@@ -45,8 +45,10 @@ test('shows all five resource categories and filters cards when a category is se
 test('labels registered resources, discovery entries, and total directory items separately', async () => {
   const ui = await mount({ catalog });
   try {
-    assert.ok(ui.container.textContent?.includes('1166 个目录条目'));
-    assert.ok(ui.container.textContent?.includes('367 个已登记资源 · 799 条发现线索'));
+    const registered = catalog.resources.resources.length;
+    const discovered = 799; // Distinct directory entries exclude mapped discovery aliases.
+    assert.ok(ui.container.textContent?.includes(`${registered + discovered} 个目录条目`));
+    assert.ok(ui.container.textContent?.includes(`${registered} 个已登记资源 · ${discovered} 条发现线索`));
     assert.ok(ui.container.textContent?.includes('个关联发现入口'));
     assert.ok(!ui.container.textContent?.includes('26 个平台来源'), 'platform records are shown on their source page, not counted as browse items');
   } finally { ui.close(); }

@@ -1,5 +1,5 @@
 // Generated from data/categories.yaml; do not edit.
-export const CategoryIdValues = ["templates", "design-systems", "skills", "prompts", "plugins"] as const;
+export const CategoryIdValues = ["templates", "design-systems", "skills", "prompts", "plugins", "agents"] as const;
 export type CategoryId = typeof CategoryIdValues[number];
 export const SubtypeIdValues = ["prototype", "deck", "three-d", "dashboard", "motion-graphics", "document", "custom", "image", "video", "principle"] as const;
 export type SubtypeId = typeof SubtypeIdValues[number];

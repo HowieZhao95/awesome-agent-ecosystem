@@ -19,12 +19,25 @@ export interface Resource {
   previews: { kind: string; url: string; status: 'reference' | 'verified'; evidence: Evidence[] }[];
   compatibility: { hosts: string[]; runtimes: { name: string; version: string | null; status: 'declared' | 'verified' | 'unknown' }[]; dependencies: { kind: string; name: string; version: string | null; source_id: string | null }[]; constraints: string[] };
   components: Component[];
+  agent?: AgentProfile;
   template?: TemplateProfile;
   design_system?: DesignSystemProfile;
   lifecycle: { state: LifecycleState; reason: string; replacement_id: string | null };
   review: { status: ReviewStatus; by: string | null; at: string | null; evidence: Evidence[] };
   verification: { level: VerificationLevel; tested_hosts: string[]; checked_at: string | null; by: string | null; evidence: Evidence[]; limits: string[] };
 }
+/** Bodies and license text are hydrated only on detail pages. No runtime permissions. */
+export type AgentProfile = {
+  version: string;
+  sha256: string;
+  instructions?: string;
+  notice?: string;
+  translations: Record<string, { title: string; summary: string }>;
+  skillNames?: string[];
+  connectorNames?: string[];
+  avatarPresetId?: number | null;
+  avatarStoragePath?: string | null;
+};
 export type ProfileFile = { role: string; path: string; url: string };
 export type TemplateProfile = {
   files: { role: 'instructions' | 'framework' | 'example' | 'support'; path: string; url: string }[];
@@ -80,6 +93,7 @@ export type BrowseResource = Omit<Resource, 'provenance'> & {
   discovery_aliases?: DiscoveryEntry[];
 };
 export interface Source {
+  agent_source?: boolean;
   id: string; name: string; url: string | null;
   roles: ('content-upstream' | 'discovery-channel' | 'distribution-channel' | 'specification')[];
   access: 'public' | 'restricted' | 'unknown';

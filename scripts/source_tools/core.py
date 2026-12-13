@@ -16,6 +16,7 @@ class SnapshotError(RuntimeError):
 
 
 LOCKED_SOURCES = {
+    "agency-agents": {"repo": "msitarzewski/agency-agents"},
     "opendesign": {"repo": "nexu-io/open-design"},
     "remotion": {"repo": "remotion-dev/skills"},
     "legacy": {"repo": "HowieZhao95/awesome-agent-ecosystem"},

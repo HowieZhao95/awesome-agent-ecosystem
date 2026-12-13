@@ -56,3 +56,17 @@ Each file record contains its path, size, SHA-256, a fingerprint of extracted me
 Diffs identify additions, content changes, removals, and renames. A rename is paired first by stable manifest/Skill identity and then by equal content hash; duplicate-content matches are paired deterministically one-to-one by sorted path. An incomplete read still emits a candidate report with failures. In that case possible removals and renames are listed under `suppressed_incomplete_removals`, not proposed as changes. Exit codes are `0` for a complete snapshot, `2` for a partial snapshot, and `1` for an input or validation failure. The supplied baseline is read-only in all cases.
 
 The legacy queue mode requires explicit `CATEGORY/NAME` selectors and emits only those entries' public discovery metadata. It omits stars and install counts. The report hashes the local queue input; its `--ref` is the legacy source's recorded baseline pointer, not proof that the working file came from that historical commit.
+
+## Agent roles
+
+Maintain the manual allowlists in `data/sources.yaml`. Use the same candidate reports and PR review as other sources. The following commands create review files only. Replace the commit or version after reviewing the upstream change.
+
+```sh
+ref=dca2ec4dfad654e7e0b355786aa79566ecdeb7d1
+python scripts/source-sync.py --source agency-agents --ref "$ref" --url "https://codeload.github.com/msitarzewski/agency-agents/tar.gz/$ref" --output /tmp/agency-review.json
+python scripts/source-sync.py --source openclaw --ref 0.1.5 --url https://clawhub.ai/v1/feeds/templates --output /tmp/openclaw-review.json
+```
+
+An existing report can be compared with `--baseline`. For offline checking use the original Agency archive with `--archive`, or an unexpired official feed saved as `feed.json` beside the exact npm tarballs named `<slug>.tgz` with `--directory`. The legacy zip download is a different artifact. A changed package scope, incomplete source, digest mismatch or unknown license requires inspection. Never promote a partial result.
+
+Review the role excerpts under `snapshot.agents`, compare the pinned file and license digests in `data/catalog-manifest.json`, and update only the affected entries in `data/resources.yaml`. Keep resource IDs stable. Reset changed profiles to candidates pending permission and host verification. No background installation, author credentials or runtime configuration belong in this catalog.
