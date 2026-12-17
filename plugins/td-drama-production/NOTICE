@@ -1,0 +1,27 @@
+ThusDesign short drama production plugin
+Copyright (c) 2026 ThusDesign
+
+The MIT license in LICENSE applies to ThusDesign's contributions to this
+plugin. Third-party materials retain the licenses identified below. The host
+application, its services, models and user projects are outside this package.
+
+Seedance Camera Codec
+Copyright (c) 2026 Seedance Prompt Skill Contributors
+https://github.com/MapleShaw/seedance2.0-prompt-skill/blob/a2ab7fd9b73e1d531fabd7f59f390e8d39dc57a5/references/camera-codec.md
+MIT. The original license is included in LICENSES/LICENSE-Seedance-MIT.txt.
+ThusDesign adapted the camera vocabulary and examples for multiple models
+in skills/td-ref-camera-direction/references/camera-codec.md.
+
+Replicate prompt-videos
+Copyright 2025 Replicate, Inc.
+https://github.com/replicate/skills/blob/main/skills/prompt-videos/SKILL.md
+Apache License 2.0. The original license and attribution are included in
+LICENSES/LICENSE-Replicate-Apache-2.0.txt.
+ThusDesign adapted the prompting structure, terminology and examples to
+its Camera Plan in skills/td-ref-camera-direction/references/prompt-structure.md.
+Source copy checked at https://github.com/vikurochkin/replicas-skills/tree/2f36e415965ae63baa1c9f6635888092bcd771d3
+No separate upstream NOTICE was present in that tree.
+
+The prompt diagnosis notes summarize general techniques and acknowledge
+research in skills/td-ref-prompt-doctor/README.md. This package does not
+include the cited papers, source videos or their media assets.
