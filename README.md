@@ -452,7 +452,7 @@ Design-system profiles link the actual manifest, design rules and token CSS file
 
 | Resource | Subtype | Relation | Lifecycle | Verification | 可使用宿主 | License |
 |---|---|---|---|---|---|---|
-| [td-drama-production](https://github.com/HowieZhao95/my-apps/blob/33a1feabbcd5129fc9c7f4a676e80c632f44bce1/packages/td-plugins/td-drama-production/plugin.json) (`thusdesign.td-drama-production`) | — | curated | candidate | source-inspected | — | unknown |
+| [td-drama-production](https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/main/plugins/td-drama-production/plugin.json) (`thusdesign.td-drama-production`) | — | curated | candidate | source-inspected | — | verified |
 | [@thusdesign/cli](https://github.com/HowieZhao95/my-apps/blob/33a1feabbcd5129fc9c7f4a676e80c632f44bce1/apps/aigc-cli/package.json) (`thusdesign.cli`) | — | curated | candidate | source-inspected | — | unknown |
 | [Playwright MCP](https://github.com/microsoft/playwright-mcp) (`microsoft.playwright-mcp`) | — | curated | candidate | usage-tested | — | verified |
 | [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) (`chromedevtools.chrome-devtools-mcp`) | — | curated | candidate | usage-tested | — | verified |
@@ -464,10 +464,12 @@ Design-system profiles link the actual manifest, design rules and token CSS file
 
 | Component ID | Type | Delivery | Resource reference |
 |---|---|---|---|
+| `td-00-production-director` | `skill` | `contained` | `—` |
 | `td-01-screenwriter` | `skill` | `contained` | `—` |
 | `td-02-asset-breakdown` | `skill` | `contained` | `—` |
 | `td-03-director-desk` | `skill` | `contained` | `—` |
 | `td-04-shot-production` | `skill` | `contained` | `—` |
+| `td-05-post-production` | `skill` | `contained` | `—` |
 | `td-ref-camera-direction` | `skill` | `contained` | `—` |
 | `td-ref-prompt-doctor` | `skill` | `contained` | `—` |
 | `td-ref-sound-design` | `skill` | `contained` | `—` |

@@ -463,6 +463,31 @@
         }
       },
       {
+        "id": "thusdesign.official-plugins",
+        "name": "ThusDesign 官方开源业务插件",
+        "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/tree/main/plugins/td-drama-production",
+        "roles": [
+          "content-upstream",
+          "distribution-channel"
+        ],
+        "access": "public",
+        "tracking": {
+          "scope": [
+            "plugins/td-drama-production/**",
+            "data/plugin-releases/thusdesign.td-drama-production.json"
+          ],
+          "exclude": [],
+          "baseline": "sha256:44fb5ab644cd69acd008424d71813c387a0edd0ba0907b7b92d9eb305bbd2048",
+          "cadence": "manual",
+          "method": "逐版本复核包清单、文件摘要、声明、版权、许可及第三方 NOTICE。发布器使用审核合并提交。",
+          "promotion": "通过目录 PR 审查后再按目标环境授权冻结内容。目录合并不等于产品上架。",
+          "last_checked": "2026-12-18",
+          "limitations": [
+            "仅含插件文件。宿主实现和运行授权独立。"
+          ]
+        }
+      },
+      {
         "id": "thusdesign.product-source",
         "name": "ThusDesign 产品内受限 Skill/插件/CLI 源",
         "url": "https://github.com/HowieZhao95/my-apps/tree/33a1feabbcd5129fc9c7f4a676e80c632f44bce1",
@@ -471,7 +496,7 @@
         ],
         "access": "restricted",
         "tracking": {
-          "scope": "Metadata-only inventory: packages/ai/skills/{aigc-generation,canvas-programming,inspiration-scout,research-report,scape-render-skill}/SKILL.md (5 product Skills); packages/td-plugins/td-drama-production/plugin.json plus skills/td-{01-screenwriter,02-asset-breakdown,03-director-desk,04-shot-production,ref-camera-direction,ref-prompt-doctor,ref-sound-design}/ (7 plugin Skills); apps/aigc-cli/package.json and src entrypoint metadata; packages/asset-library/src/design-styles/official.ts (6 style presets) and community-catalog.json (28 community entries). Inventory counts are not catalogued resource counts. No private content copied.",
+          "scope": "Metadata-only inventory: packages/ai/skills/{aigc-generation,canvas-programming,inspiration-scout,research-report,scape-render-skill}/SKILL.md (5 product Skills); apps/aigc-cli/package.json and src entrypoint metadata; packages/asset-library/src/design-styles/official.ts (6 style presets) and community-catalog.json (28 community entries). Inventory counts are not catalogued resource counts. No private content copied.",
           "exclude": [],
           "baseline": "commit:33a1feabbcd5129fc9c7f4a676e80c632f44bce1; confirmed tracked by git show for named paths",
           "cadence": "manual; re-check at product-source commit updates",
@@ -3434,7 +3459,7 @@
       {
         "id": "thusdesign.td-drama-production",
         "title": "td-drama-production",
-        "summary": "产品 plugin.json 声明的制作工作流插件元数据，含 7 个技能、宿主 director-desk 模块和 tdcanvas CLI 命令。",
+        "summary": "短剧制作 1.2.1，含 9 个技能，串联剧本、资产、分镜、逐镜制作和剪辑交接。",
         "purpose": "组合使用剧本、拆解、导演台与镜头制作工作流。",
         "classification": {
           "category": "plugins",
@@ -3453,16 +3478,16 @@
         },
         "provenance": {
           "relation": "curated",
-          "content_source": "thusdesign.product-source",
+          "content_source": "thusdesign.official-plugins",
           "discovered_via": [],
           "upstream": {
-            "kind": "product",
-            "url": "https://github.com/HowieZhao95/my-apps/blob/33a1feabbcd5129fc9c7f4a676e80c632f44bce1/packages/td-plugins/td-drama-production/plugin.json",
-            "path": "packages/td-plugins/td-drama-production/plugin.json",
+            "kind": "catalog",
+            "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/main/plugins/td-drama-production/plugin.json",
+            "path": "plugins/td-drama-production/plugin.json",
             "selector": "td-drama-production",
             "ref": {
-              "kind": "commit",
-              "value": "33a1feabbcd5129fc9c7f4a676e80c632f44bce1"
+              "kind": "content-hash",
+              "value": "sha256:44fb5ab644cd69acd008424d71813c387a0edd0ba0907b7b92d9eb305bbd2048"
             }
           },
           "derives_from": [],
@@ -3483,19 +3508,34 @@
           ],
           "evidence": [
             {
-              "locator": "product-source:33a1feabbcd5129fc9c7f4a676e80c632f44bce1:packages/td-plugins/td-drama-production/plugin.json#td-drama-production",
-              "claim": "受限产品源码中的包/目录元数据属于 ThusDesign 产品维护范围；只登记发布者，不推断作者或公共分发许可。"
+              "locator": "plugins/td-drama-production/LICENSE",
+              "claim": "ThusDesign 按 MIT 许可提供本包原创内容。"
             }
           ]
         },
         "license": {
-          "status": "unknown",
-          "expression": null,
-          "scope": null,
-          "evidence": [],
-          "redistribution": "unknown"
+          "status": "verified",
+          "expression": "MIT",
+          "scope": "ThusDesign contributions to td-drama-production 1.2.1. The two adapted references retain MIT and Apache-2.0 notices. Host and services are excluded.",
+          "evidence": [
+            {
+              "locator": "plugins/td-drama-production/LICENSE",
+              "claim": "权利人授权本版插件按 MIT 发布。"
+            },
+            {
+              "locator": "plugins/td-drama-production/NOTICE",
+              "claim": "两份改编文件注明变更及来源，随包附 Seedance MIT 和 Replicate Apache-2.0 许可原文。"
+            }
+          ],
+          "redistribution": "allowed"
         },
-        "distribution": [],
+        "distribution": [
+          {
+            "kind": "repository",
+            "channel_source": "thusdesign.official-plugins",
+            "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/tree/main/plugins/td-drama-production"
+          }
+        ],
         "previews": [],
         "compatibility": {
           "hosts": [
@@ -3517,23 +3557,39 @@
             }
           ],
           "constraints": [
-            "构建期 Skill bundle；director-desk 宿主模块及 CLI 必须由产品提供。",
-            "组件清单不表示已实现用户动态安装、升级或卸载；当前版本兼容未实测。"
+            "导演台和 CLI 由宿主提供。项目安装、设备授权、工具审批及收费确认独立检查。"
           ]
         },
         "components": [
+          {
+            "id": "td-00-production-director",
+            "type": "skill",
+            "resource_id": null,
+            "upstream": {
+              "kind": "catalog",
+              "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/main/plugins/td-drama-production/skills/td-00-production-director/SKILL.md",
+              "path": "plugins/td-drama-production/skills/td-00-production-director/SKILL.md",
+              "selector": "td-00-production-director",
+              "ref": {
+                "kind": "content-hash",
+                "value": "sha256:f9762a273baad252232001c5e91709899de0b3c37926d53a5c6a06837d66ce4e"
+              }
+            },
+            "subtype": null,
+            "delivery": "contained"
+          },
           {
             "id": "td-01-screenwriter",
             "type": "skill",
             "resource_id": null,
             "upstream": {
-              "kind": "product",
-              "url": "https://github.com/HowieZhao95/my-apps/blob/33a1feabbcd5129fc9c7f4a676e80c632f44bce1/packages/td-plugins/td-drama-production/skills/td-01-screenwriter/SKILL.md",
-              "path": "packages/td-plugins/td-drama-production/skills/td-01-screenwriter/SKILL.md",
+              "kind": "catalog",
+              "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/main/plugins/td-drama-production/skills/td-01-screenwriter/SKILL.md",
+              "path": "plugins/td-drama-production/skills/td-01-screenwriter/SKILL.md",
               "selector": "td-01-screenwriter",
               "ref": {
-                "kind": "commit",
-                "value": "33a1feabbcd5129fc9c7f4a676e80c632f44bce1"
+                "kind": "content-hash",
+                "value": "sha256:2db4eaafe1ca4a977be0ea8d4c7ee1015207071d22e45a78567c587ec8de8739"
               }
             },
             "subtype": null,
@@ -3544,13 +3600,13 @@
             "type": "skill",
             "resource_id": null,
             "upstream": {
-              "kind": "product",
-              "url": "https://github.com/HowieZhao95/my-apps/blob/33a1feabbcd5129fc9c7f4a676e80c632f44bce1/packages/td-plugins/td-drama-production/skills/td-02-asset-breakdown/SKILL.md",
-              "path": "packages/td-plugins/td-drama-production/skills/td-02-asset-breakdown/SKILL.md",
+              "kind": "catalog",
+              "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/main/plugins/td-drama-production/skills/td-02-asset-breakdown/SKILL.md",
+              "path": "plugins/td-drama-production/skills/td-02-asset-breakdown/SKILL.md",
               "selector": "td-02-asset-breakdown",
               "ref": {
-                "kind": "commit",
-                "value": "33a1feabbcd5129fc9c7f4a676e80c632f44bce1"
+                "kind": "content-hash",
+                "value": "sha256:a9b13a72ef275c46cc87cd8ca6e35e1ad5a95ae18693d73f10512bcab20a5274"
               }
             },
             "subtype": null,
@@ -3561,13 +3617,13 @@
             "type": "skill",
             "resource_id": null,
             "upstream": {
-              "kind": "product",
-              "url": "https://github.com/HowieZhao95/my-apps/blob/33a1feabbcd5129fc9c7f4a676e80c632f44bce1/packages/td-plugins/td-drama-production/skills/td-03-director-desk/SKILL.md",
-              "path": "packages/td-plugins/td-drama-production/skills/td-03-director-desk/SKILL.md",
+              "kind": "catalog",
+              "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/main/plugins/td-drama-production/skills/td-03-director-desk/SKILL.md",
+              "path": "plugins/td-drama-production/skills/td-03-director-desk/SKILL.md",
               "selector": "td-03-director-desk",
               "ref": {
-                "kind": "commit",
-                "value": "33a1feabbcd5129fc9c7f4a676e80c632f44bce1"
+                "kind": "content-hash",
+                "value": "sha256:174cbd69a364f1c0c0bce86c344164122961319b679c1b410aea815157364472"
               }
             },
             "subtype": null,
@@ -3578,13 +3634,30 @@
             "type": "skill",
             "resource_id": null,
             "upstream": {
-              "kind": "product",
-              "url": "https://github.com/HowieZhao95/my-apps/blob/33a1feabbcd5129fc9c7f4a676e80c632f44bce1/packages/td-plugins/td-drama-production/skills/td-04-shot-production/SKILL.md",
-              "path": "packages/td-plugins/td-drama-production/skills/td-04-shot-production/SKILL.md",
+              "kind": "catalog",
+              "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/main/plugins/td-drama-production/skills/td-04-shot-production/SKILL.md",
+              "path": "plugins/td-drama-production/skills/td-04-shot-production/SKILL.md",
               "selector": "td-04-shot-production",
               "ref": {
-                "kind": "commit",
-                "value": "33a1feabbcd5129fc9c7f4a676e80c632f44bce1"
+                "kind": "content-hash",
+                "value": "sha256:794a3bf5b96c2d501e7d8b4b3da18c172246a580298650875a4286e11054f109"
+              }
+            },
+            "subtype": null,
+            "delivery": "contained"
+          },
+          {
+            "id": "td-05-post-production",
+            "type": "skill",
+            "resource_id": null,
+            "upstream": {
+              "kind": "catalog",
+              "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/main/plugins/td-drama-production/skills/td-05-post-production/SKILL.md",
+              "path": "plugins/td-drama-production/skills/td-05-post-production/SKILL.md",
+              "selector": "td-05-post-production",
+              "ref": {
+                "kind": "content-hash",
+                "value": "sha256:7c215a6518def962108925f6a01367ab8e98d1bc25d8b2b449658e7d94b70fe8"
               }
             },
             "subtype": null,
@@ -3595,13 +3668,13 @@
             "type": "skill",
             "resource_id": null,
             "upstream": {
-              "kind": "product",
-              "url": "https://github.com/HowieZhao95/my-apps/blob/33a1feabbcd5129fc9c7f4a676e80c632f44bce1/packages/td-plugins/td-drama-production/skills/td-ref-camera-direction/SKILL.md",
-              "path": "packages/td-plugins/td-drama-production/skills/td-ref-camera-direction/SKILL.md",
+              "kind": "catalog",
+              "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/main/plugins/td-drama-production/skills/td-ref-camera-direction/SKILL.md",
+              "path": "plugins/td-drama-production/skills/td-ref-camera-direction/SKILL.md",
               "selector": "td-ref-camera-direction",
               "ref": {
-                "kind": "commit",
-                "value": "33a1feabbcd5129fc9c7f4a676e80c632f44bce1"
+                "kind": "content-hash",
+                "value": "sha256:959210329c08c37d366561bea463abde11cde8e3def5b40f31166a7084b33657"
               }
             },
             "subtype": null,
@@ -3612,13 +3685,13 @@
             "type": "skill",
             "resource_id": null,
             "upstream": {
-              "kind": "product",
-              "url": "https://github.com/HowieZhao95/my-apps/blob/33a1feabbcd5129fc9c7f4a676e80c632f44bce1/packages/td-plugins/td-drama-production/skills/td-ref-prompt-doctor/SKILL.md",
-              "path": "packages/td-plugins/td-drama-production/skills/td-ref-prompt-doctor/SKILL.md",
+              "kind": "catalog",
+              "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/main/plugins/td-drama-production/skills/td-ref-prompt-doctor/SKILL.md",
+              "path": "plugins/td-drama-production/skills/td-ref-prompt-doctor/SKILL.md",
               "selector": "td-ref-prompt-doctor",
               "ref": {
-                "kind": "commit",
-                "value": "33a1feabbcd5129fc9c7f4a676e80c632f44bce1"
+                "kind": "content-hash",
+                "value": "sha256:b69865a82cb4b8408186162ca0bd6086d381bd6b44ed073412c712cd81e42c24"
               }
             },
             "subtype": null,
@@ -3629,13 +3702,13 @@
             "type": "skill",
             "resource_id": null,
             "upstream": {
-              "kind": "product",
-              "url": "https://github.com/HowieZhao95/my-apps/blob/33a1feabbcd5129fc9c7f4a676e80c632f44bce1/packages/td-plugins/td-drama-production/skills/td-ref-sound-design/SKILL.md",
-              "path": "packages/td-plugins/td-drama-production/skills/td-ref-sound-design/SKILL.md",
+              "kind": "catalog",
+              "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/main/plugins/td-drama-production/skills/td-ref-sound-design/SKILL.md",
+              "path": "plugins/td-drama-production/skills/td-ref-sound-design/SKILL.md",
               "selector": "td-ref-sound-design",
               "ref": {
-                "kind": "commit",
-                "value": "33a1feabbcd5129fc9c7f4a676e80c632f44bce1"
+                "kind": "content-hash",
+                "value": "sha256:19c73e90f63437af52575f54dde89b407dcb7e3e475067f299d83361b400931b"
               }
             },
             "subtype": null,
@@ -3646,13 +3719,13 @@
             "type": "host-module",
             "resource_id": null,
             "upstream": {
-              "kind": "product",
-              "url": "https://github.com/HowieZhao95/my-apps/blob/33a1feabbcd5129fc9c7f4a676e80c632f44bce1/packages/td-plugins/td-drama-production/plugin.json",
-              "path": "packages/td-plugins/td-drama-production/plugin.json",
+              "kind": "catalog",
+              "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/main/plugins/td-drama-production/plugin.json",
+              "path": "plugins/td-drama-production/plugin.json",
               "selector": "canvasModules[id=director-desk] provider=host",
               "ref": {
-                "kind": "commit",
-                "value": "33a1feabbcd5129fc9c7f4a676e80c632f44bce1"
+                "kind": "content-hash",
+                "value": "sha256:db4c3ab5cd1bbd8d258cbb660bab531345e27b85f77d9fe230b6daccb2ae1e5b"
               }
             },
             "subtype": null,
@@ -3663,13 +3736,13 @@
             "type": "cli",
             "resource_id": null,
             "upstream": {
-              "kind": "product",
-              "url": "https://github.com/HowieZhao95/my-apps/blob/33a1feabbcd5129fc9c7f4a676e80c632f44bce1/packages/td-plugins/td-drama-production/plugin.json",
-              "path": "packages/td-plugins/td-drama-production/plugin.json",
-              "selector": "cli[\"tdcanvas director-desk\"]",
+              "kind": "catalog",
+              "url": "https://github.com/HowieZhao95/awesome-agent-ecosystem/blob/main/plugins/td-drama-production/plugin.json",
+              "path": "plugins/td-drama-production/plugin.json",
+              "selector": "extensions.ai.thusdesign.agent.cli",
               "ref": {
-                "kind": "commit",
-                "value": "33a1feabbcd5129fc9c7f4a676e80c632f44bce1"
+                "kind": "content-hash",
+                "value": "sha256:db4c3ab5cd1bbd8d258cbb660bab531345e27b85f77d9fe230b6daccb2ae1e5b"
               }
             },
             "subtype": null,
@@ -3678,7 +3751,7 @@
         ],
         "lifecycle": {
           "state": "candidate",
-          "reason": "发布者字段由产品仓库声明；作者/许可、公开分发入口、宿主版本兼容需核验。",
+          "reason": "目录候选。公开包与宿主安装、收费生产分别验收。",
           "replacement_id": null
         },
         "review": {
@@ -3690,18 +3763,21 @@
         "verification": {
           "level": "source-inspected",
           "tested_hosts": [],
-          "checked_at": "2026-10-07",
+          "checked_at": "2026-12-18",
           "by": "ThusDesign cataloguer",
           "evidence": [
             {
-              "locator": "product-source:working-tree:packages/td-plugins/td-drama-production/plugin.json#id+version+skills+canvasModules+cli",
-              "claim": "只读插件 manifest 的 ID、版本和组件字段；不复制组件正文。"
+              "locator": "plugins/td-drama-production/plugin.json",
+              "claim": "核对版本、9 个技能、Studio、宿主导演台及命令声明。"
+            },
+            {
+              "locator": "plugins/td-drama-production/NOTICE",
+              "claim": "核对分发边界及上游许可。"
             }
           ],
           "limits": [
-            "受限产品 metadata-only 记录。",
-            "不表示插件可独立安装或宿主模块已包含。",
-            "七个技能是否对外分发以及各组件作者/许可未知。"
+            "合并前公开路径仅标示目标位置。包内容以核验的文件摘要为准。",
+            "组件作者未逐一核实。宿主实现、模型和服务未随包分发。"
           ]
         }
       },

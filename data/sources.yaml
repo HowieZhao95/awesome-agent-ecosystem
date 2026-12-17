@@ -50,13 +50,26 @@ sources:
       from weekly sync #7 to_ref (docs/evidence/source-sync/remotion.json).', cadence: weekly, method: 'Resolve the live main ref to a full Git SHA first; compare only named
       SKILL.md and referenced assets, frontmatter/version declarations, root/per-file license and auxiliary files; npx CLI and frontmatter version are not substitutes for a pinned commit.', promotion: 发现或差异只进入人工审核；不得自动批准、标记
       usable 或覆盖已核证基线。, last_checked: '2026-10-28', limitations: [已锁定本轮文件基线；文件声明版本以 to_ref 快照为准，不代表执行兼容验证；tip 可能已超前于本钉。, 根许可与逐文件许可尚未确认；不继承 Remotion 软件许可。, 本机历史安装目录版本不明，不作为当前固定版本证据。]}
+- id: thusdesign.official-plugins
+  name: ThusDesign 官方开源业务插件
+  url: https://github.com/HowieZhao95/awesome-agent-ecosystem/tree/main/plugins/td-drama-production
+  roles: [content-upstream, distribution-channel]
+  access: public
+  tracking:
+    scope: [plugins/td-drama-production/**, data/plugin-releases/thusdesign.td-drama-production.json]
+    exclude: []
+    baseline: 'sha256:44fb5ab644cd69acd008424d71813c387a0edd0ba0907b7b92d9eb305bbd2048'
+    cadence: manual
+    method: 逐版本复核包清单、文件摘要、声明、版权、许可及第三方 NOTICE。发布器使用审核合并提交。
+    promotion: 通过目录 PR 审查后再按目标环境授权冻结内容。目录合并不等于产品上架。
+    last_checked: '2026-12-18'
+    limitations: [仅含插件文件。宿主实现和运行授权独立。]
 - id: thusdesign.product-source
   name: ThusDesign 产品内受限 Skill/插件/CLI 源
   url: https://github.com/HowieZhao95/my-apps/tree/33a1feabbcd5129fc9c7f4a676e80c632f44bce1
   roles: [content-upstream]
   access: restricted
-  tracking: {scope: 'Metadata-only inventory: packages/ai/skills/{aigc-generation,canvas-programming,inspiration-scout,research-report,scape-render-skill}/SKILL.md (5 product Skills); packages/td-plugins/td-drama-production/plugin.json
-      plus skills/td-{01-screenwriter,02-asset-breakdown,03-director-desk,04-shot-production,ref-camera-direction,ref-prompt-doctor,ref-sound-design}/ (7 plugin Skills); apps/aigc-cli/package.json and src
+  tracking: {scope: 'Metadata-only inventory: packages/ai/skills/{aigc-generation,canvas-programming,inspiration-scout,research-report,scape-render-skill}/SKILL.md (5 product Skills); apps/aigc-cli/package.json and src
       entrypoint metadata; packages/asset-library/src/design-styles/official.ts (6 style presets) and community-catalog.json (28 community entries). Inventory counts are not catalogued resource counts.
       No private content copied.', exclude: [], baseline: 'commit:33a1feabbcd5129fc9c7f4a676e80c632f44bce1; confirmed tracked by git show for named paths', cadence: manual; re-check at product-source commit
       updates, method: 'At each product source commit, verify tracked metadata paths and diffs; publish only explicitly approved public metadata fields, keep bodies/context private, and separately review
