@@ -316,3 +316,22 @@ sources:
     promotion: Review the portable role body and the package-specific license before publishing.
     last_checked: '2026-12-13'
     limitations: [Only the text body of CLAW.md. Workspace files and runtime integrations are not included.]
+- id: acedatacloud.skills
+  name: Ace Data Cloud Skills 公开上游
+  url: https://github.com/AceDataCloud/Skills
+  roles:
+  - content-upstream
+  - distribution-channel
+  access: public
+  tracking:
+    scope:
+    - skills/seedance-video/**
+    - LICENSE
+    exclude: []
+    baseline: commit:e7c79bfe129fbef0b78e416d93fb372ffb8811ca
+    cadence: manual
+    method: 比较固定提交的 Skill 说明、安装文档和许可变动，获取失败时保留上次证据。
+    promotion: 提交目录 PR 供人工核对来源、费用和兼容性。
+    last_checked: '2026-12-21'
+    limitations:
+    - 当前仅索引 Seedance Video 技能，不表示已核对仓库全部技能。
