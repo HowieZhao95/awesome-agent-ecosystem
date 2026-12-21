@@ -57445,6 +57445,154 @@ const DATA = {
             "identities": [],
             "evidence": []
           }
+        },
+        {
+          "id": "acedatacloud.seedance-video",
+          "name": "Seedance Video via Ace Data Cloud",
+          "url": "https://github.com/AceDataCloud/Skills/blob/e7c79bfe129fbef0b78e416d93fb372ffb8811ca/skills/seedance-video/SKILL.md",
+          "source": "curated",
+          "relation": "curated",
+          "platform": "repository",
+          "subcat": "",
+          "note": "准备文字、参考图或音视频素材，设置镜头时长，再用任务 ID 回查短片生成结果。",
+          "stars": null,
+          "installs": null,
+          "verified": "2026-12-21",
+          "vmethod": "",
+          "purpose": "用 Agent 组装商品短片的参考输入，并从已提交任务取回成片。",
+          "classification": {
+            "category": "skills",
+            "subtype": null,
+            "domains": [
+              "motion-video"
+            ],
+            "formats": [
+              "markdown"
+            ],
+            "conventions": [
+              "skill-md"
+            ],
+            "rationale": "以 SKILL.md 定义镜头准备、提交和任务查回的可复用步骤。"
+          },
+          "provenance": {
+            "relation": "curated",
+            "content_source": "acedatacloud.skills",
+            "discovered_via": [],
+            "upstream": {
+              "kind": "git",
+              "url": "https://github.com/AceDataCloud/Skills/blob/e7c79bfe129fbef0b78e416d93fb372ffb8811ca/skills/seedance-video/SKILL.md",
+              "path": "skills/seedance-video/SKILL.md",
+              "selector": null,
+              "ref": {
+                "kind": "commit",
+                "value": "e7c79bfe129fbef0b78e416d93fb372ffb8811ca"
+              }
+            },
+            "derives_from": [],
+            "changes": null
+          },
+          "license": {
+            "status": "verified",
+            "expression": "Apache-2.0",
+            "scope": "仅为固定提交下的 seedance-video Skill 文档。",
+            "evidence": [
+              {
+                "locator": "https://github.com/AceDataCloud/Skills/blob/e7c79bfe129fbef0b78e416d93fb372ffb8811ca/skills/seedance-video/SKILL.md",
+                "claim": "frontmatter 声明 Apache-2.0。"
+              },
+              {
+                "locator": "https://github.com/AceDataCloud/Skills/blob/e7c79bfe129fbef0b78e416d93fb372ffb8811ca/LICENSE",
+                "claim": "固定提交的许可文件指向 Apache License 2.0 并署名 Ace Data Cloud。"
+              }
+            ],
+            "redistribution": "unknown"
+          },
+          "distribution": [
+            {
+              "kind": "repository",
+              "channel_source": "acedatacloud.skills",
+              "url": "https://github.com/AceDataCloud/Skills/tree/e7c79bfe129fbef0b78e416d93fb372ffb8811ca/skills/seedance-video"
+            }
+          ],
+          "previews": [],
+          "compatibility": {
+            "hosts": [
+              "Agent Skills compatible clients"
+            ],
+            "runtimes": [],
+            "dependencies": [
+              {
+                "kind": "service",
+                "name": "Ace Data Cloud Seedance API",
+                "version": null,
+                "source_id": null
+              }
+            ],
+            "constraints": [
+              "生成需要 Ace Data Cloud 账户、具有 Seedance 权限的 API 密钥及联网，按量计费。",
+              "提示词和选定的参考素材会发送到服务端。"
+            ]
+          },
+          "components": [],
+          "lifecycle": {
+            "state": "candidate",
+            "reason": "来源与许可已核对，等待维护者审核和目标宿主验证。",
+            "replacement_id": null
+          },
+          "review": {
+            "status": "pending",
+            "by": null,
+            "at": null,
+            "evidence": []
+          },
+          "verification": {
+            "level": "source-inspected",
+            "tested_hosts": [],
+            "checked_at": "2026-12-21",
+            "by": "Ace Data Cloud",
+            "evidence": [
+              {
+                "locator": "https://github.com/AceDataCloud/Skills/blob/e7c79bfe129fbef0b78e416d93fb372ffb8811ca/skills/seedance-video/SKILL.md",
+                "claim": "核对固定提交的安装、参考输入和异步结果查询说明。"
+              }
+            ],
+            "limits": [
+              "本条未执行视频生成或验证 ThusDesign 宿主。",
+              "目录仅索引元数据，未转存上游文档、参考素材或输出视频。"
+            ]
+          },
+          "tested_hosts": [],
+          "usable_for_hosts": [],
+          "authors": {
+            "status": "known",
+            "identities": [
+              {
+                "name": "Ace Data Cloud",
+                "url": "https://github.com/AceDataCloud"
+              }
+            ],
+            "evidence": [
+              {
+                "locator": "https://github.com/AceDataCloud/Skills/blob/e7c79bfe129fbef0b78e416d93fb372ffb8811ca/skills/seedance-video/SKILL.md",
+                "claim": "该 Skill 的 frontmatter 将 author 声明为 acedatacloud。"
+              }
+            ]
+          },
+          "publisher": {
+            "status": "known",
+            "identities": [
+              {
+                "name": "Ace Data Cloud",
+                "url": "https://github.com/AceDataCloud"
+              }
+            ],
+            "evidence": [
+              {
+                "locator": "https://github.com/AceDataCloud/Skills",
+                "claim": "由 AceDataCloud 公开仓库发布该 Skill。"
+              }
+            ]
+          }
         }
       ]
     },
