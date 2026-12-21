@@ -3,7 +3,7 @@
   "resource_id": "opendesign.web-prototype",
   "source_id": "opendesign",
   "repository": "nexu-io/open-design",
-  "source_commit": "26d60298f8129e229a1c10aab4df7ca25b1e9ad3",
+  "source_commit": "7f5c0c0d96313388847a0a3aa66a87b7fb6b020d",
   "root": "plugins/_official/examples/web-prototype",
   "title": "Web Prototype",
   "author": "OpenDesign",
