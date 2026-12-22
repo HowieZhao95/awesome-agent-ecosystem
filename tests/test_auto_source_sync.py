@@ -27,11 +27,30 @@ class Response:
 
 
 class AutoSourceSyncTests(unittest.TestCase):
+    def test_v2_candidate_refreshes_all_selected_resources_before_writing(self):
+        legacy = json.loads((ROOT / 'tests/fixtures/catalog-manifest-v1.json').read_text())
+        report = json.loads((ROOT / 'tests/fixtures/catalog-source-v1.json').read_text())
+        resource = dict(legacy, kind='template', archive_sha256='e' * 64,
+                        entrypoint=legacy['root'] + '/SKILL.md', catalog_resource={'id': legacy['resource_id']},
+                        dependencies=[], dependency_paths=[])
+        previous = {'schema_version': 2, 'resources': [resource]}
+        report['snapshot']['ref'] = 'f' * 40
+        report['snapshot']['archive_sha256'] = 'd' * 64
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            target = root / 'catalog-manifest.json'
+            target.write_text(json.dumps(previous))
+            self.assertEqual(auto.write_catalog_candidates({'opendesign': report}, root / 'reports', target), ['opendesign', 'catalog-manifest'])
+            result = json.loads(target.read_text())
+            self.assertEqual(result['resources'][0]['source_commit'], 'f' * 40)
+            self.assertEqual(result['resources'][0]['archive_sha256'], 'd' * 64)
+            self.assertEqual(auto.write_catalog_candidates({'opendesign': report}, root / 'reports', target), [])
+
     def test_catalog_candidate_and_snapshot_are_updated_together_without_duplicate_writes(self):
         writer = getattr(auto, 'write_catalog_candidates', None)
         self.assertTrue(callable(writer), 'catalog candidate writer must be implemented')
-        manifest = json.loads((ROOT / 'data/catalog-manifest.json').read_text())
-        report = json.loads((ROOT / 'docs/evidence/source-sync/opendesign.json').read_text())
+        manifest = json.loads((ROOT / 'tests/fixtures/catalog-manifest-v1.json').read_text())
+        report = json.loads((ROOT / 'tests/fixtures/catalog-source-v1.json').read_text())
         report['snapshot']['ref'] = 'f' * 40
         with tempfile.TemporaryDirectory() as td:
             root = Path(td)
@@ -48,8 +67,8 @@ class AutoSourceSyncTests(unittest.TestCase):
     def test_invalid_catalog_candidate_does_not_replace_existing_source_report(self):
         writer = getattr(auto, 'write_catalog_candidates', None)
         self.assertTrue(callable(writer), 'catalog candidate writer must be implemented')
-        manifest = json.loads((ROOT / 'data/catalog-manifest.json').read_text())
-        report = json.loads((ROOT / 'docs/evidence/source-sync/opendesign.json').read_text())
+        manifest = json.loads((ROOT / 'tests/fixtures/catalog-manifest-v1.json').read_text())
+        report = json.loads((ROOT / 'tests/fixtures/catalog-source-v1.json').read_text())
         report['snapshot']['complete'] = False
         with tempfile.TemporaryDirectory() as td:
             root = Path(td)

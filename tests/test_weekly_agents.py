@@ -27,6 +27,7 @@ class WeeklyAgentTests(unittest.TestCase):
         self.output = self.root / 'docs/evidence/source-sync'
         self.manifest = self.root / 'data/catalog-manifest.json'
         self.manifest.parent.mkdir()
+        (self.manifest.parent / "agent-pins.json").write_text("{}\n")
         self.manifest.write_text('{"agents": {}}\n')
         self.sources = self.root / 'data/sources.yaml'
         self.sources.write_text(yaml.safe_dump({'sources': [

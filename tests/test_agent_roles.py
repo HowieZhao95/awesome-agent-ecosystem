@@ -36,6 +36,15 @@ def package(body="Review text", *, slug="reviewer", version="1.2.3", license="MI
 
 
 class AgentTests(unittest.TestCase):
+    def test_content_release_and_role_pins_are_independent(self):
+        manifest = json.loads((ROOT / "data/catalog-manifest.json").read_text())
+        self.assertEqual(set(manifest), {"schema_version", "resources"})
+        self.assertEqual(manifest["schema_version"], 2)
+        self.assertTrue(manifest["resources"])
+        self.assertTrue((ROOT / "data/agent-pins.json").is_file())
+        self.assertEqual(validate.validate_catalog(ROOT), [])
+
+
     def test_imports_only_locked_portable_role_text(self):
         entry, raw = package()
         role = agents.openclaw_role(entry, raw)
@@ -77,7 +86,7 @@ class AgentTests(unittest.TestCase):
                                           for key in ("categories","sources","resources")]
         roles = [r for r in resources["resources"] if r["classification"]["category"] == "agents"]
         self.assertEqual({r["provenance"]["content_source"] for r in roles}, {"openclaw","agency-agents"})
-        pins = json.loads((ROOT / "data/catalog-manifest.json").read_text())["agents"]
+        pins = json.loads((ROOT / "data/agent-pins.json").read_text())
         self.assertEqual({r["id"] for r in roles}, set(pins))
         self.assertEqual(validate_data(categories, sources, resources), [])
         for r in roles:
@@ -93,7 +102,7 @@ class AgentTests(unittest.TestCase):
     def test_release_pins_bind_the_approved_source_version_path_and_package(self):
         items = json.loads((ROOT / "site/catalog.json").read_text())["resources"]["resources"]
         roles = {item["id"]: item for item in items if "agent" in item}
-        pins = json.loads((ROOT / "data/catalog-manifest.json").read_text())["agents"]
+        pins = json.loads((ROOT / "data/agent-pins.json").read_text())
         self.assertEqual(validate.validate_agent_pins(roles, pins), [])
         for role, field, value in [
             ("agent_aa_ui_designer", "path", "design/other.md"),

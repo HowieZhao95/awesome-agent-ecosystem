@@ -1,0 +1,88 @@
+{
+  "agent_aa_ui_designer": {
+    "source": "agency-agents",
+    "version": "dca2ec4dfad654e7e0b355786aa79566ecdeb7d1",
+    "path": "design/design-ui-designer.md",
+    "size": 13436,
+    "mime": "text/markdown",
+    "fileSha256": "4dc51255ffcb47e2bf4289a7d49a7cc224238af759f9e6e3c56771c698575d6d",
+    "instructionsSha256": "34d61c35d04769dcead5b418e9a9fb1cf1ab31234d1d5b078a2114e83ed4c0c3",
+    "licenseSha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f"
+  },
+  "agent_aa_ux_researcher": {
+    "source": "agency-agents",
+    "version": "dca2ec4dfad654e7e0b355786aa79566ecdeb7d1",
+    "path": "design/design-ux-researcher.md",
+    "size": 13030,
+    "mime": "text/markdown",
+    "fileSha256": "25f59c4333df2d0f1170ff7a1b11ea8415fd3d0ef80c3e0985209aeb4018680f",
+    "instructionsSha256": "888a661444e11da07b7a2e22a30401848839841ea137be1a9129bf39ead4cd8e",
+    "licenseSha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f"
+  },
+  "agent_aa_brand_guardian": {
+    "source": "agency-agents",
+    "version": "dca2ec4dfad654e7e0b355786aa79566ecdeb7d1",
+    "path": "design/design-brand-guardian.md",
+    "size": 11641,
+    "mime": "text/markdown",
+    "fileSha256": "d1d5c78af85d4d35be94b93d5c011d17e3cf5dcb69b2037a3ebf3059803b893e",
+    "instructionsSha256": "9950bdb8e02ccffe3ac2a948f7457ba180b38e3c2f9bd2c19c891fa97e0684d0",
+    "licenseSha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f"
+  },
+  "agent_aa_visual_storyteller": {
+    "source": "agency-agents",
+    "version": "dca2ec4dfad654e7e0b355786aa79566ecdeb7d1",
+    "path": "design/design-visual-storyteller.md",
+    "size": 7416,
+    "mime": "text/markdown",
+    "fileSha256": "f4950c9d65b5d105ec48ebce4b7621154e3bf89871dbbf07af245476930eb4dd",
+    "instructionsSha256": "ff6fc2bdc05af3f524e7fba26f061e9b8c9205699c8be54171605a5f927201e4",
+    "licenseSha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f"
+  },
+  "agent_aa_image_prompt": {
+    "source": "agency-agents",
+    "version": "dca2ec4dfad654e7e0b355786aa79566ecdeb7d1",
+    "path": "design/design-image-prompt-engineer.md",
+    "size": 11160,
+    "mime": "text/markdown",
+    "fileSha256": "63a564d01dc5812c494cd8aa034ce1217031d8fe8b3eca1323316879769ff13f",
+    "instructionsSha256": "d22c3c1791370a952bc2ee3679798a3bb6547ff6ebc22f4562d9883b17ba90f7",
+    "licenseSha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f"
+  },
+  "agent_oc_accessibility": {
+    "source": "openclaw",
+    "version": "0.1.5",
+    "path": "CLAW.md",
+    "size": 2626,
+    "mime": "text/markdown",
+    "fileSha256": "26c4f155aead55dcb30a015fc1bb3652934326be857cb63c260ff3c83dfde69a",
+    "instructionsSha256": "5e0cc82d64de2a9d9eae1bdb0f8bac5b3f427010950ee51a4918338bf628ced2",
+    "licenseSha256": "bb20b29831d2b66d603441793c40a17345211b52e14eecccc742ca609181023c",
+    "package": "@openclaw/accessibility-review-coordinator",
+    "packageSha256": "2475d005b14970d24a3a1dc50b2b4d11138c39e34a598362cef4190a22b44f7b"
+  },
+  "agent_oc_content_operations": {
+    "source": "openclaw",
+    "version": "0.1.5",
+    "path": "CLAW.md",
+    "size": 3859,
+    "mime": "text/markdown",
+    "fileSha256": "8b26ccec661cbb0d190691a026ecbb2c85523146ed180230c27e6bec1c759779",
+    "instructionsSha256": "2091af8ad539c8e2a688f54a3373c14b41b787c29c7cc1f14e85dfe3a711153a",
+    "licenseSha256": "85578852e446e311769c705da6088b3433ce2896579f02726f201e27a68cd197",
+    "package": "@openclaw/content-operations",
+    "packageSha256": "f3f33606b9cbe10dee5806dbe45bc51bb478046685ac4158d69891d6a167abb2"
+  },
+  "agent_oc_product_manager": {
+    "source": "openclaw",
+    "version": "0.1.5",
+    "path": "CLAW.md",
+    "size": 2531,
+    "mime": "text/markdown",
+    "fileSha256": "7cb6a4498dbbbe4b9a17f093cbf55008d57e43bb48f82e3c70206d0cac200416",
+    "instructionsSha256": "88610eb8fd92219116b5a627eabd84d615c595b366218738e7eef337e35d126c",
+    "licenseSha256": "00d71128e61d8d753e77a933d0918347ce64bf4fcb3942f72f6fd1d93c2cf48c",
+    "package": "@openclaw/product-manager",
+    "packageSha256": "e6b27db9d81fb006757ed85a175cc03167b06ba37c4e5bad7fae06a1ea7f68e8"
+  }
+}

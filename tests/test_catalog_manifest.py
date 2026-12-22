@@ -67,8 +67,8 @@ class CatalogManifestTests(unittest.TestCase):
         self.assertTrue(any('source' in error for error in self.validate()))
 
     def test_real_web_prototype_manifest_preserves_all_files_and_both_license_claims(self):
-        manifest = json.loads((ROOT / 'data/catalog-manifest.json').read_text())
-        snapshot = json.loads((ROOT / 'docs/evidence/source-sync/opendesign.json').read_text())['snapshot']
+        manifest = json.loads((ROOT / 'tests/fixtures/catalog-manifest-v1.json').read_text())
+        snapshot = json.loads((ROOT / 'tests/fixtures/catalog-source-v1.json').read_text())['snapshot']
         self.assertEqual(manifest['resource_id'], 'opendesign.web-prototype')
         self.assertEqual(len(manifest['files']), 7)
         self.assertEqual({item['declared'] for item in manifest['license_evidence']}, {'MIT', 'Apache-2.0'})
@@ -118,7 +118,8 @@ class CatalogManifestTests(unittest.TestCase):
             shutil.copytree(ROOT / 'docs/evidence/source-sync', root / 'docs/evidence/source-sync')
             manifest_path = root / 'data/catalog-manifest.json'
             manifest = json.loads(manifest_path.read_text())
-            manifest['files'][0]['sha256'] = '0' * 64
+            selected = manifest['resources'][0] if manifest.get('schema_version') == 2 else manifest
+            selected['files'][0]['sha256'] = '0' * 64
             manifest_path.write_text(json.dumps(manifest))
             errors = validator.validate_catalog(root)
             self.assertTrue(any('digest' in error for error in errors), errors)
