@@ -509,23 +509,32 @@ def validate_catalog(root=ROOT):
         return errors
     errors = validate_data(*docs)
     agents = {r["id"]: r for r in docs[2].get("resources", []) if isinstance(r.get("agent"), dict)}
+    pins_path = root / "data/agent-pins.json"
+    if agents or pins_path.exists():
+        try:
+            errors.extend(validate_agent_pins(agents, json.loads(pins_path.read_text())))
+        except (OSError, ValueError, KeyError, TypeError, AttributeError) as exc:
+            errors.append(f"agent pins cannot be verified: {type(exc).__name__}")
     manifest_path = root / "data/catalog-manifest.json"
     if manifest_path.exists():
         from source_tools.core import validate_catalog_manifest
         try:
             manifest = json.loads(manifest_path.read_text())
-            errors.extend(validate_agent_pins(agents, manifest.get("agents", {})))
-            source_id = manifest.get("source_id", "")
+            release_rows = manifest.get("resources", []) if manifest.get("schema_version") == 2 else [manifest]
+            source_ids = {row.get("source_id", "") for row in release_rows}
+            if len(source_ids) != 1:
+                raise ValueError("catalog batch must identify one locked source")
+            source_id = next(iter(source_ids))
             if not isinstance(source_id, str) or not IDENTIFIER.fullmatch(source_id):
                 raise ValueError("invalid manifest source identity")
             snapshot = json.loads((root / f"docs/evidence/source-sync/{source_id}.json").read_text())["snapshot"]
             errors.extend(validate_catalog_manifest(manifest, snapshot))
-            if manifest.get("resource_id") not in {entry["id"] for entry in docs[2].get("resources", [])}:
-                errors.append("catalog manifest resource must exist in the catalog")
+            catalog_ids = {entry["id"] for entry in docs[2].get("resources", [])}
+            for row in release_rows:
+                if row.get("resource_id") not in catalog_ids:
+                    errors.append("catalog manifest resource must exist in the catalog")
         except (OSError, ValueError, KeyError, TypeError, AttributeError) as exc:
             errors.append(f"catalog manifest cannot be verified: {type(exc).__name__}")
-    elif agents:
-        errors.append("agent profiles require a pinned manifest")
     return errors
 
 

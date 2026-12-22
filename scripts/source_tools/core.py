@@ -221,6 +221,9 @@ def validate_catalog_manifest(manifest: dict, snapshot: dict) -> list[str]:
     This validates provenance and integrity, not redistribution permission.
     The protected-branch PR remains the human publication gate.
     """
+    if manifest.get("schema_version") == 2:
+        from opendesign_content_supply import validate_content_manifest
+        return validate_content_manifest(manifest, snapshot)
     errors = []
     if manifest.get("schema_version") != 1:
         errors.append("unsupported catalog manifest schema")
@@ -275,6 +278,12 @@ def validate_catalog_manifest(manifest: dict, snapshot: dict) -> list[str]:
 
 def refresh_catalog_manifest(previous: dict, snapshot: dict) -> dict:
     """Prepare a versioned PR candidate without changing the resource identity."""
+    if previous.get("schema_version") == 2:
+        from opendesign_content_supply import refresh_content_manifest
+        try:
+            return refresh_content_manifest(previous, snapshot)
+        except ValueError as exc:
+            raise SnapshotError(str(exc)) from exc
     if previous.get("source_id") != snapshot.get("source") or previous.get("repository") != snapshot.get("repository"):
         raise SnapshotError("catalog manifest source identity mismatch")
     if snapshot.get("complete") is not True or snapshot.get("failures"):

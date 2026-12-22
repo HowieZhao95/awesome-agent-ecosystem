@@ -318,7 +318,7 @@ class Phase1CatalogTests(unittest.TestCase):
 
     def test_approved_agent_roles_have_native_host_evidence(self):
         resources = read_yaml(ROOT, "resources")["resources"]
-        pins = json.loads((ROOT / "data/catalog-manifest.json").read_text())["agents"]
+        pins = json.loads((ROOT / "data/agent-pins.json").read_text())
         tested = {row["id"]: row["verification"]["tested_hosts"] for row in resources
                   if row["id"] in pins}
         self.assertEqual(tested, {role: ["thusdesign-web"] for role in pins})

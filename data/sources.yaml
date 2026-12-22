@@ -11,6 +11,7 @@ sources:
       - design-templates/html-ppt-pitch-deck/**
       - design-templates/html-ppt/templates/full-decks/pitch-deck/index.html
       - design-templates/live-dashboard/**
+      - apps/daemon/src/live-artifacts/render.ts
       - design-templates/motion-frames/**
       - design-templates/docs-page/**
       - design-templates/social-carousel/**
@@ -32,13 +33,13 @@ sources:
       - design-templates/**
       - skills/**
     exclude: []
-    baseline: 'commit:26d60298f8129e229a1c10aab4df7ca25b1e9ad3; from weekly sync #7 to_ref (docs/evidence/source-sync/opendesign.json)'
+    baseline: 'commit:ed27ee546ea8a3a99e8842dbf118c4ecce8073e1; 对照本地归档 open-design-ed27ee546ea8a3a99e8842dbf118c4ecce8073e1.tar.gz'
     cadence: weekly
     method: 'Resolve candidate upstream commits and compare every scoped path, including per-example manifests, skills, seeds, examples, assets, references, design-system manifests/tokens/CSS/previews/source, craft guidance, and root license/agent instructions. Inspect per-item author and license claims; preserve old evidence if fetch fails and submit a review proposal without auto-promotion.'
     promotion: 发现或差异只进入人工审核；不得自动批准、标记 usable 或覆盖已核证基线。
-    last_checked: '2026-10-28'
+    last_checked: '2026-12-20'
     limitations:
-      - 本轮完整盘点固定提交下114个design-template指令入口、163个Skill入口和152套设计系统；按实际框架、方法或发现参考登记，不纳入执行内核，不推导许可和宿主实测。
+      - 本轮完整盘点固定提交下115个design-template入口和152套设计系统，并保留10项来自skills的框架；按实际框架、方法或发现参考登记，不纳入执行内核，不推导许可和宿主实测。
       - 归档根 LICENSE 存在；根 NOTICE 不存在。根许可不足以确认外部素材、嵌入品牌资产或逐项授权。
       - 作者与单项许可须逐条检查 manifest/源证据；未完成项维持 unknown。
 - id: remotion-dev.skills

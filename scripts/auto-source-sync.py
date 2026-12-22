@@ -9,6 +9,7 @@ a PR for one-person review; this script never publishes asset content.
 from __future__ import annotations
 
 import argparse
+import hashlib
 from collections import Counter
 import importlib.util
 import json
@@ -104,9 +105,9 @@ def agent_report(snapshot: dict, root: Path) -> dict:
         if baseline["files"] == snapshot["files"]:
             return prior  # Never open another PR for timestamps or unrelated Git commits.
     else:
-        manifest = json.loads((root / "data/catalog-manifest.json").read_text())
+        pins = json.loads((root / "data/agent-pins.json").read_text())
         files = {}
-        for pin in manifest.get("agents", {}).values():
+        for pin in pins.values():
             if pin["source"] != source:
                 continue
             key = pin.get("package", pin["path"])
@@ -159,6 +160,8 @@ def run_one(
             output=root / "docs/evidence/source-sync" / f"{source_key}.json",
         )
         report = SOURCE_SYNC.run(args)
+        if source_key == "opendesign":
+            report["snapshot"]["archive_sha256"] = hashlib.sha256(archive.read_bytes()).hexdigest()
         return report if baseline else agent_report(report["snapshot"], root)
 
 
@@ -191,8 +194,9 @@ def write_catalog_candidates(reports: dict[str, dict], output_dir: Path, manifes
     candidate = None
     if manifest_path.is_file():
         previous = json.loads(manifest_path.read_text(encoding="utf-8"))
+        source_ids = {resource["source_id"] for resource in previous["resources"]} if previous.get("schema_version") == 2 else {previous.get("source_id")}
         snapshot = next((report["snapshot"] for report in reports.values()
-                         if report["snapshot"].get("source") == previous.get("source_id")), None)
+                         if report["snapshot"].get("source") in source_ids), None)
         if snapshot is not None:
             # Validate all candidate content before replacing any existing report.
             candidate = refresh_catalog_manifest(previous, snapshot)
