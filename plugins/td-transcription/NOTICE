@@ -1,0 +1,7 @@
+ThusDesign Transcription 1.0.0
+Copyright (c) 2026 ThusDesign
+
+The MIT license covers the declarative plugin files in this package.
+The host workbench, audio capture, inference engines, model weights, paid
+services and user files are not distributed with this package.
+Installation does not grant microphone, device, workspace or billing access.

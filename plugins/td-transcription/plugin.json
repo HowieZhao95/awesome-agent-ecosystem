@@ -1,0 +1,13 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "td-transcription",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "内容转写 · Transcription。录音、实时转写、重点标记、原声回听与字幕导出。需连接已授权的执行电脑，云端多人分析单独计费。",
+  "extensions": {
+    "ai.thusdesign": {
+      "schemaVersion": 1,
+      "provides": ["audio.transcription.v1"]
+    }
+  }
+}

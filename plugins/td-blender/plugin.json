@@ -1,0 +1,39 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "td-blender",
+  "version": "0.2.0",
+  "license": "MIT",
+  "description": "连接获准的 Blender 视口，查看场景、调整对象、灯光、阵列、扭转和收窄、截取画面。",
+  "extensions": {
+    "ai.thusdesign": {
+      "schemaVersion": 1,
+      "contributes": {
+        "nodes": [
+          {
+            "id": "blender-view",
+            "title": "Blender",
+            "configVersion": 1,
+            "executor": "live-viewport",
+            "provider": "blender",
+            "protocolMajor": 1,
+            "defaultProfile": "balanced",
+            "capabilities": [
+              "view.stream",
+              "view.navigate",
+              "scene.inspect",
+              "object.setTransform",
+              "light.setPower",
+              "modifier.setArray",
+              "modifier.setTwist",
+              "modifier.setTaper",
+              "snapshot.create"
+            ]
+          }
+        ]
+      },
+      "agent": {
+        "cli": ["viewport.inspect", "viewport.apply", "viewport.capture"]
+      }
+    }
+  }
+}
