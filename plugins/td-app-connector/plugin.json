@@ -1,0 +1,89 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "td-app-connector",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "TD 应用连接器。在同一画布中连接 Blender、Unity、Rhino 和 SketchUp。原生扩展按需安装，各软件单独配对与授权。",
+  "extensions": {
+    "ai.thusdesign": {
+      "schemaVersion": 1,
+      "contributes": {
+        "nodes": [
+          {
+            "id": "blender-view",
+            "title": "Blender",
+            "configVersion": 1,
+            "executor": "live-viewport",
+            "provider": "blender",
+            "protocolMajor": 1,
+            "defaultProfile": "balanced",
+            "capabilities": [
+              "view.stream",
+              "view.navigate",
+              "scene.inspect",
+              "object.setTransform",
+              "light.setPower",
+              "modifier.setArray",
+              "modifier.setTwist",
+              "modifier.setTaper",
+              "snapshot.create"
+            ]
+          },
+          {
+            "id": "unity-view",
+            "title": "Unity",
+            "configVersion": 1,
+            "executor": "live-viewport",
+            "provider": "unity",
+            "protocolMajor": 1,
+            "defaultProfile": "balanced",
+            "capabilities": [
+              "view.stream",
+              "view.navigate",
+              "scene.inspect",
+              "object.setTransform",
+              "unity.design",
+              "snapshot.create"
+            ]
+          },
+          {
+            "id": "rhino-view",
+            "title": "Rhino",
+            "configVersion": 1,
+            "executor": "live-viewport",
+            "provider": "rhino",
+            "protocolMajor": 1,
+            "defaultProfile": "balanced",
+            "capabilities": [
+              "view.stream",
+              "view.navigate",
+              "snapshot.create"
+            ]
+          },
+          {
+            "id": "sketchup-view",
+            "title": "SketchUp",
+            "configVersion": 1,
+            "executor": "live-viewport",
+            "provider": "sketchup",
+            "protocolMajor": 1,
+            "defaultProfile": "balanced",
+            "capabilities": [
+              "view.stream",
+              "view.navigate",
+              "snapshot.create"
+            ]
+          }
+        ]
+      },
+      "agent": {
+        "cli": [
+          "viewport.inspect",
+          "viewport.apply",
+          "viewport.connect",
+          "viewport.capture"
+        ]
+      }
+    }
+  }
+}
